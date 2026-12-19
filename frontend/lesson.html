@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dars — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="container" style="max-width:880px;padding-top:20px;padding-bottom:56px;">
+    <div id="lesson-root">
+      <div class="card">Dars yuklanmoqda...</div>
+    </div>
+  </main>
+
+  <script src="/static/js/common.js"></script>
+  <script>
+    const LETTERS = ["A", "B", "C", "D"];
+    let quizAnswers = {};
+    let currentLessonData = null;
+
+    function renderQuizQuestions(quiz, reviewMap = null) {
+      return quiz.questions.map((qItem, idx) => {
+        const rev = reviewMap ? reviewMap[qItem.id] : null;
+        const selectedIdx = rev ? rev.selected_index : quizAnswers[qItem.id];
+
+        const optsHtml = qItem.options.map((optText, optIdx) => {
+          let cls = "option-label";
+          if (rev) {
+            if (optIdx === rev.correct_index) cls += " correct";
+            else if (selectedIdx === optIdx && !rev.is_correct) cls += " wrong";
+          } else if (selectedIdx === optIdx) {
+            cls += " selected";
+          }
+
+          return `
+            <label class="${cls}" data-qid="${qItem.id}" data-oidx="${optIdx}">
+              <input type="radio" name="q_${qItem.id}" value="${optIdx}"
+                ${selectedIdx === optIdx ? "checked" : ""}
+                ${rev ? "disabled" : ""}
+                style="margin-top:3px;">
+              <span><strong>${LETTERS[optIdx]})</strong> ${OM.escapeHtml(optText)}</span>
+            </label>
+          `;
+        }).join("");
+
+        const expHtml = rev
+          ? `<div class="alert ${rev.is_correct ? "alert-success" : "alert-error"}" style="margin-top:12px;margin-bottom:0;">
+               <strong>${rev.is_correct ? "✓ To‘g‘ri!" : `✗ Xato. To‘g‘ri javob: ${LETTERS[rev.correct_index]})`}</strong>
+               ${rev.explanation ? `<div style="margin-top:4px;">${OM.escapeHtml(rev.explanation)}</div>` : ""}
+             </div>`
+          : "";
+
+        return `
+          <div class="question-card">
+            <div style="font-weight:700;font-size:1rem;">
+              ${idx + 1}-savol. ${OM.escapeHtml(qItem.question_text)}
+            </div>
+            <div>${optsHtml}</div>
+            ${expHtml}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function bindQuizInputs() {
+      document.querySelectorAll("#quiz-questions-slot .option-label").forEach((lbl) => {
+        lbl.addEventListener("click", () => {
+          const input = lbl.querySelector("input");
+          if (input.disabled) return;
+          const qid = lbl.getAttribute("data-qid");
+          const oidx = Number(lbl.getAttribute("data-oidx"));
+          quizAnswers[qid] = oidx;
+          document.querySelectorAll(`.option-label[data-qid="${qid}"]`).forEach((el) => el.classList.remove("selected"));
+          lbl.classList.add("selected");
+          input.checked = true;
+        });
+      });
+    }
+
+    (async () => {
+      const auth = await OM.requireAuth({ requireOnboarded: true });
+      if (!auth) return;
+      OM.renderNavbar("dashboard", auth.user);
+
+      const params = new URLSearchParams(window.location.search);
+      const lessonId = Number(params.get("id"));
+      const root = document.getElementById("lesson-root");
+
+      if (!lessonId) {
+        root.innerHTML = `<div class="alert alert-error">Dars identifikatori topilmadi.</div>`;
+        return;
+      }
+
+      try {
+        const data = await OM.api(`/api/lessons/${lessonId}`);
+        currentLessonData = data;
+        const ls = data.lesson;
+        const subj = data.subject;
+        const ch = data.chapter;
+        const nav = data.navigation;
+        document.title = `${ls.title} — ${subj.name} (${subj.grade_number}-sinf)`;
+
+        const statusBadge = data.progress.is_completed
+          ? `<span class="badge badge-success" id="lesson-top-status">✓ Mavzu tugatilgan (${data.progress.quiz_score_percent}%)</span>`
+          : `<span class="badge badge-primary" id="lesson-top-status">📖 O‘qilmoqda • Yakunlash uchun savollarni ishlang</span>`;
+
+        const prevBtn = nav.prev_lesson
+          ? `<a href="/lesson?id=${nav.prev_lesson.id}" class="btn btn-outline">← Oldingi dars</a>`
+          : `<span></span>`;
+        const nextBtn = nav.next_lesson
+          ? `<a href="/lesson?id=${nav.next_lesson.id}" class="btn btn-primary">Keyingi dars →</a>`
+          : `<a href="/subject?id=${subj.id}" class="btn btn-primary">Fan mundarijasiga qaytish →</a>`;
+
+        root.innerHTML = `
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+            <a href="/subject?id=${subj.id}" class="btn btn-outline btn-sm">
+              ← ${subj.grade_number}-sinf «${OM.escapeHtml(subj.name)}» mundarijasi
+            </a>
+            <span style="font-size:0.86rem;color:var(--text-muted);font-weight:700;">
+              ${nav.lesson_position} / ${nav.total_subject_lessons}-mavzu • Fan o‘zlashtirilishi: <strong id="subj-pct-live">${subj.mastery_percent}%</strong>
+            </span>
+          </div>
+
+          <article class="card" style="padding:26px;margin-bottom:22px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+              <span class="badge badge-primary">${OM.escapeHtml(ch.title)}</span>
+              ${statusBadge}
+            </div>
+            <h1 style="margin:4px 0 8px;font-size:1.6rem;">${OM.escapeHtml(ls.title)}</h1>
+            <div style="font-size:0.87rem;color:var(--text-muted);margin-bottom:18px;">
+              ⏱ Taxminiy o‘qish vaqti: ${ls.estimated_minutes} daqiqa
+              ${ls.summary ? ` • ${OM.escapeHtml(ls.summary)}` : ""}
+            </div>
+            <hr style="border:none;border-top:1px solid var(--border-light);margin-bottom:20px;">
+
+            <div class="lesson-content">
+              ${ls.content_html}
+            </div>
+          </article>
+
+          ${data.quiz ? `
+            <section class="card" style="padding:24px;margin-bottom:22px;" id="quiz-section">
+              <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
+                <h2 style="margin:0;font-size:1.25rem;">🧠 Mavzuni mustahkamlash savollari</h2>
+                <span class="badge badge-primary">${data.quiz.questions.length} ta savol • O‘tish: ${data.quiz.passing_percent}%</span>
+              </div>
+              <p style="margin:0 0 16px;color:var(--text-secondary);font-size:0.91rem;">
+                Mavzuni to‘liq tugatilgan deb belgilash va o‘zlashtirish foizini oshirish uchun quyidagi savollarga javob bering.
+              </p>
+
+              <div id="quiz-result-banner" style="display:none;"></div>
+              <div id="quiz-questions-slot">${renderQuizQuestions(data.quiz)}</div>
+
+              <div style="display:flex;gap:12px;flex-wrap:wrap;" id="quiz-actions">
+                <button type="button" class="btn btn-success" id="submit-quiz-btn">Javoblarni tekshirish</button>
+                <button type="button" class="btn btn-outline" id="retry-quiz-btn" style="display:none;">Qaytadan ishlash</button>
+              </div>
+            </section>
+          ` : ""}
+
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+            ${prevBtn}
+            ${nextBtn}
+          </div>
+        `;
+
+        if (data.quiz) {
+          bindQuizInputs();
+          const submitBtn = document.getElementById("submit-quiz-btn");
+          const retryBtn = document.getElementById("retry-quiz-btn");
+          const banner = document.getElementById("quiz-result-banner");
+
+          submitBtn.addEventListener("click", async () => {
+            if (Object.keys(quizAnswers).length < data.quiz.questions.length) {
+              banner.style.display = "block";
+              banner.className = "alert alert-error";
+              banner.textContent = "Iltimos, tekshirishdan oldin barcha savollarga javob belgilang.";
+              return;
+            }
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Tekshirilmoqda...";
+            try {
+              const res = await OM.api(`/api/lessons/${lessonId}/quiz`, {
+                method: "POST",
+                body: { answers: quizAnswers },
+              });
+              const reviewMap = {};
+              res.review.forEach((r) => { reviewMap[r.question_id] = r; });
+              document.getElementById("quiz-questions-slot").innerHTML = renderQuizQuestions(data.quiz, reviewMap);
+
+              document.getElementById("subj-pct-live").textContent = `${res.subject_mastery_percent}%`;
+              if (res.lesson_completed) {
+                const topBadge = document.getElementById("lesson-top-status");
+                topBadge.className = "badge badge-success";
+                topBadge.textContent = `✓ Mavzu tugatilgan (${res.score_percent}%)`;
+              }
+
+              banner.style.display = "block";
+              banner.className = `alert ${res.passed ? "alert-success" : "alert-error"}`;
+              let extraCta = "";
+              if (res.passed && res.chapter_midterm_unlocked && res.chapter_midterm_id) {
+                extraCta = `
+                  <div style="margin-top:10px;">
+                    <a href="/test?id=${res.chapter_midterm_id}" class="btn btn-midterm btn-sm">
+                      📝 Bob yakunlandi! Oraliq nazorat testiga o‘tish →
+                    </a>
+                  </div>
+                `;
+              }
+              banner.innerHTML = `
+                <strong>${res.passed ? "Barakalla! Mavzu muvaffaqiyatli o‘zlashtirildi!" : "Yetarli ball to‘planmadi, izohlarni o‘qib qayta urinib ko‘ring."}</strong>
+                <div style="margin-top:4px;">
+                  Natija: <strong>${res.correct_answers} / ${res.total_questions}</strong> (${res.score_percent}%) •
+                  Fan o‘zlashtirilishi: <strong>${res.subject_mastery_percent}%</strong> •
+                  Umumiy sinf ko‘rsatkichi: <strong>${res.grade_overall_percent}%</strong>
+                </div>
+                ${extraCta}
+              `;
+
+              submitBtn.style.display = "none";
+              retryBtn.style.display = "inline-flex";
+              banner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            } catch (err) {
+              banner.style.display = "block";
+              banner.className = "alert alert-error";
+              banner.textContent = err.message;
+            } finally {
+              submitBtn.disabled = false;
+              submitBtn.textContent = "Javoblarni tekshirish";
+            }
+          });
+
+          retryBtn.addEventListener("click", () => {
+            quizAnswers = {};
+            banner.style.display = "none";
+            document.getElementById("quiz-questions-slot").innerHTML = renderQuizQuestions(data.quiz);
+            bindQuizInputs();
+            retryBtn.style.display = "none";
+            submitBtn.style.display = "inline-flex";
+          });
+        }
+      } catch (err) {
+        root.innerHTML = `<div class="alert alert-error">${OM.escapeHtml(err.message)}</div>`;
+      }
+    })();
+  </script>
+</body>
+</html>

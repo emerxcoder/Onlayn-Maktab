@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.db-wal
+*.db-shm
+.env
+1-sinf/
+2-sinf/
+3-sinf/
+4-sinf/
+5-sinf/

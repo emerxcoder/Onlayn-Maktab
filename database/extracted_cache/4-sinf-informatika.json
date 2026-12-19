@@ -1,0 +1,212 @@
+{
+  "grade": 4,
+  "subject": "Informatika",
+  "slug": "4-sinf-informatika",
+  "pdf_path": "4-sinf/informatika-4-sinf-uz.pdf",
+  "size_mb": 21.99,
+  "page_count": 38,
+  "text_pages_count": 38,
+  "total_chars": 26139,
+  "avg_chars_per_page": 687.9,
+  "extraction_status": "full_text",
+  "script_info": {
+    "script": "latin",
+    "latin_letters": 7216,
+    "cyrillic_letters": 0,
+    "weird_chars": 0
+  },
+  "embedded_toc": [],
+  "mundarija_pages": [],
+  "pages": [
+    {
+      "page": 1,
+      "chars": 225,
+      "text": "M. R. Zakirova\n4-sinf\nInformatika va axborot \ntexnologiyalari\nUmumiy o‘rta ta’lim maktablari uchun darslik\nYangi nashr\nTaʼlimni rivojlantirish markazi huzuridagi\nIlmiy-metodik kengash tomonidan tavsiya etilgan\nToshkent – 2026"
+    },
+    {
+      "page": 2,
+      "chars": 637,
+      "text": "Shartli belgilar\nMantiqiy \ntopshiriq\nUO‘K:\nKBK\nISBN 978-9943-9683-4-9\n004(075.3)\n32.81ya72\nZ 18\n© M. R. Zakirova\n© “Novda Edutainment”, 2026\nTaqrizchilar:\nN. M. Usmanova –\nO. Sh. Yevstafeva –\nToshkent shahridagi 190-maktabning oliy toifali \nboshlang‘ich sinf o‘qituvchisi;\nToshkent shahridagi 190-maktabning oliy toifali \nboshlang‘ich sinf o‘qituvchisi.\nZakirova M. R.\nInformatika va axborot texnologiyalari. Umumiy oʻrta taʼlim \nmaktablarining 4-sinfi uchun darslik / M. R. Zakirova. ‒ Toshkent: \n“Novda Edutainment”, 2026. ‒ 128 b.\nDars \nyakuni\nGuruh bo‘lib \nishlang\nUyga \nvazifa\nSavollarga \njavob bering\nBu qiziq!\nKompyuterda \nishlang"
+    },
+    {
+      "page": 3,
+      "chars": 707,
+      "text": "Salom, aziz bolajonlar!\nMening ismim Quvnoq robot. Biz siz bilan informatika \nolamiga allaqachon ilk qadamlarni qo‘yib bo‘ldik, axborot \nturlari va uni qayta ishlash usullari haqida bilib oldik. Endi \nesa bizni yangi qiziqarli sayohat kutmoqda!\nUshbu darslikda biz texnologiyalar va kompyuterlarning \nhayratlanarli olami bilan tanishamiz, zamonaviy atamalarni \no‘rganamiz va algoritmlar tuzishni davom ettiramiz. Bu bilan \nsiz mantiqiy fikrlashni rivojlantirasiz, mulohaza yuritishni, \nyechim topishni va bilimlarni tartibga solishni o‘rganasiz.\nDarslik sahifalarida sizni qiziqarli hikoyalar, maroqli \ntopshiriqlar va ko‘plab kashfiyotlar kutmoqda. Informatika \nolamiga sayohatga tayyormisiz?\nUnda olg‘a!\n3"
+    },
+    {
+      "page": 4,
+      "chars": 433,
+      "text": "Ushbu belgi bilan men \nsizga matnda yodda tutishingiz \nkerak bo‘lgan yangi atamalar va \ntushunchalar borligini ma’lum qilaman.\nUshbu blokda men sizga izohlashingiz \nyoki yechimini topishingiz kerak bo‘lgan \nvaziyatlar va vazifalarni taklif qilaman.\nMen sizni xavfsizlik qoidalari \nhaqida shunday ogohlantiraman!\nUshbu blokda men sizga \nqiziqarli faktlarni bayon qilaman.\nBu qiziq!\nO‘ylab ko‘r!\nOgoh bo‘l!\nYodda tut!\nMuhim \nbelgilar\n4"
+    },
+    {
+      "page": 5,
+      "chars": 108,
+      "text": "I bob\nboshlanishi\ntugashi\nshart\nyo‘q\nha\n3-harakat\n2-harakat\n1-harakat \nAlgoritmlar va dasturlash \nasoslari\n5"
+    },
+    {
+      "page": 6,
+      "chars": 530,
+      "text": "6\nAlgoritmlar va dasturlash asoslari\n• Algoritmlar haqida nimalarni bilasiz?\n• Har qanday harakatlar ketma-ketligini \nalgoritm deb atash mumkinmi?\n• Algoritmlar nima uchun kerak?\nAlgoritmlar\n1-dars\nO‘quvchi har kuni turli ishlar bilan shug‘ullanadi: maktabga \nborish uchun tayyorlanadi, do‘sti bilan telefon orqali \ngaplashadi, vaqtida ovqatlanadi yoki uyga berilgan vazifalarni \nbajaradi. Buning uchun u ishlarni to‘g‘ri ketma-ketlikda \nbajarishi kerak.\n1. Rasmlarga qarang. Smaylik chizish bosqichlarini \nketma-ket aytib bering."
+    },
+    {
+      "page": 7,
+      "chars": 868,
+      "text": "7\nAlgoritmlar va dasturlash asoslari\n1-dars\nUmidning ukasi ayrim bosqichlarning o‘rnini almashtirib \nyubordi va akasi ko‘rsatganidek natijaga erisha olmadi.\n1) Bog‘ichlarni ikki \nqo‘lingizga oling.\n2) Bog‘ichlarni chalishtiring.\n3) Halqa hosil qiling.\n4) Ikkinchi bog‘ichni halqa \natrofidan aylantiring.\n5) Bog‘ichni teshikdan \no‘tkazing.\n6) Bog‘ichlarni tortib, bant \nhosil qiling.\nSizningcha:\n• Nima uchun natija noto‘g‘ri chiqdi?\n• Barcha harakatlarni tartib bilan bajarish kerakmi?\n• Harakatlar ketma-ketligidagi ayrim bosqichlarni \no‘tkazib yuborish mumkinmi?\nBir-biri bilan bog‘liq bo‘lgan, ma’lum \ntartibda bajariladigan va muayyan natijaga \nolib keladigan harakatlar harakatlar \nketma-ketligi deb ataladi.\n2. Umid ukasiga oyoq kiyimining bog‘ichlarini \nbog‘lashni o‘rgatmoqchi bo‘ldi. U harakatlarni \nqanday bajarish kerakligini bosqichma-bosqich \ntushuntirdi:"
+    },
+    {
+      "page": 8,
+      "chars": 892,
+      "text": "8\nAlgoritmlar va dasturlash asoslari\n1-dars\nHarakatlar ketma-ketligi algoritm hisoblanishi uchun \nquyidagi qoidalarga mos kelishi kerak:\n• har bir harakat aniq va tushunarli bayon etilishi kerak;\n• algoritm ma’lum sondagi bosqichlardan iborat bo‘lishi \nkerak;\n• algoritmni bajarish belgilangan natijaga olib kelishi kerak.\nKo‘pgina ishlarda harakatlarni to‘g‘ri ketma-ketlikda \nbajarish juda muhim. Harakatlarning o‘rnini almashtirish \nyoki biror bosqichni o‘tkazib yuborish vazifaning noto‘g‘ri \nbajarilishiga olib kelishi mumkin.\nHarakatlar ketma-ketligi vazifani bajarish \nva kerakli natijaga erishishga yordam bersa, \nu algoritm deb ataladi.\nAlgoritmdagi har bir alohida harakat \nalgoritmning bosqichi deb ataladi.\nDemak, har qanday harakatlar ketma-\nketligi algoritm hisoblanadimi?\nAlbatta, yo‘q! Harakatlar ketma-ketligi algoritm \nbo‘lishi uchun bir qator shartlarga amal qilish \nkerak."
+    },
+    {
+      "page": 9,
+      "chars": 624,
+      "text": "9\nAlgoritmlar va dasturlash asoslari\n1-dars\nAlgoritmlar turli usullarda ifodalanishi mumkin.\n1. Telefonni olish.\n2. Kamerani ochish.\n3. Old kamerani yoqish.\n4. Tabassum qilish.\n5. Suratga olish tugmasini \nbosish.\n6. Fotosuratni ko‘rish.\nAlgoritmni ifodalash usullari\nso‘zlar \nyordamida\nrasmlar \nyordamida\nblok-sxema \nyordamida\nSo‘zlar yordamida \nifodalangan algoritm\nRasmlar yordamida \nifodalangan algoritm\n1\n3\n2\n4\nBlok-sxema yordamida \nifodalangan algoritm\nBoshlanishi\nTugashi\ntelefonni olish\ntelefonni qulfdan chiqarish\nfonarik belgisini bosish\ntezkor sozlamalar \npanelini ochish\nfonarik bilan yoritish\nfonarikni o‘chirish"
+    },
+    {
+      "page": 10,
+      "chars": 455,
+      "text": "10\nAlgoritmlar va dasturlash asoslari\n1-dars\n3. Algoritmni qaysi hollarda so‘zlar yordamida, qaysi \nhollarda esa rasmlar yoki blok-sxema yordamida \nifodalash qulayroq ekaniga misollar keltiring.\n4. Qutini omborga yetkazishda robotga yordam \nbering. Uning harakatlanish algoritmini tuzing.\nRobot quyidagi buyruqlarni bajara oladi:\noldinga bir qadam\nqutini oling\norqaga bir qadam\neshikni oching\nchapga bir qadam\nsakrab o‘ting\no‘ngga bir qadam\nqutini qo‘ying"
+    },
+    {
+      "page": 11,
+      "chars": 786,
+      "text": "11\nAlgoritmlar va dasturlash asoslari\n1-dars\n6. Savollarga javob bering.\n• Qanday harakatlar ketma-ketligi algoritm \nhisoblanadi?\n• Algoritmdagi bosqich nima?\n• Nima uchun algoritmda bosqichlarning tartibi \nmuhim?\n• Algoritmlarni ifodalashning qanday usullari mavjud?\n• O‘z hayotingizdan algoritmga misol keltiring.\n5. Masalani yechish algoritmini tuzing. Faqat 3 litrli \nva 5 litrli idishlardan foydalanib, 1 litr suvni qanday \no‘lchab olish mumkin?\n“Algoritm” so‘zi mashhur \nolim Al-Xorazmiy nomi bilan \nbog‘liq. U IX asrda yashagan va \nmatematika hamda hisoblash \nusullarini o‘rgangan. Uning ismi \nlotin tilida “Algoritmi” shaklida \naytilgan. Keyinchalik bu ismdan \n“algoritm” so‘zi paydo bo‘lgan. \nBugungi kunda algoritmlardan \nkompyuterlar, telefonlar va robotlarda \nfoydalaniladi."
+    },
+    {
+      "page": 12,
+      "chars": 494,
+      "text": "12\nAlgoritmlar va dasturlash asoslari\n2-dars\nMasalani bosqichlarga ajratish\nAkmal bilan Aziza katta konstruktor yig‘ishyapti. \nYo‘riqnomada modelni birdaniga emas, balki qismlarga bo‘lib \nyig‘ish ko‘rsatilgan.\nMurakkab masalalarni qanday \nyechganingizni eslang. Masalani \nyechish rejasini tuzganmisiz? Masalani \namallar bo‘yicha yechganmisiz yoki \nyechimni darhol bitta ifoda ko‘rinishida \nyozganmisiz?\n1. Rasmga qarang. Akmal bilan Aziza avval nimani, \nkeyin nimani yig‘ishganini aytib bering."
+    },
+    {
+      "page": 13,
+      "chars": 906,
+      "text": "13\nAlgoritmlar va dasturlash asoslari\n2-dars\nOdamlarning murakkab vazifani bajarishda uni kichik \nharakatlar yoki qismlarga ajratishlari qulay.\n• vazifani tushunarliroq qilishga;\n• turli qismlarni navbat bilan yoki bir vaqtda bajarishga;\n• xatolarni osonroq topish va tuzatishga;\n• o‘z harakatlarini yaxshiroq rejalashtirishga.\n• Sinfdoshlaringiz bilan bayramni tashkil qilish uchun nimalar \nqilish kerakligini muhokama qiling.\n• Katta vazifani kichik bosqichlarga ajrating.\n• Bosqichlarni to‘g‘ri tartibda yozing.\nBu quyidagilarga yordam beradi:\nInformatikada murakkab vazifani oddiy \nqismlarga ajratish dekompozitsiya deb \nataladi. \nDekompozitsiya harakatlarning to‘g‘ri \nketma-ketligini tuzish va aniq algoritm \nyaratishga yordam beradi.\n2. Sinfingizda bayram o‘tkazish kerakligini tasavvur \nqiling. Bunday katta vazifani birdaniga bajarish \nqiyin, shuning uchun uni kichik harakatlarga \najratish kerak."
+    },
+    {
+      "page": 14,
+      "chars": 613,
+      "text": "14\nAlgoritmlar va dasturlash asoslari\n2-dars\n• Nima uchun vazifani bosqichma-bosqich bajarish \nqulayroq?\n• Uni birdaniga bajarish mumkinmi?\n• Agar biror bosqichda xato qilinsa, nima bo‘ladi?\nMuhokama qiling:\n3. Murakkab vazifani oddiy qismlarga ajratadigan \nholatlarga misollar keltiring. Yordamchi rasmdan \nfoydalaning.\n4. Bu vazifani alohida, sodda bosqichlarga qanday \najratish mumkinligi haqida o‘ylab ko‘ring.\nUchburchakning har bir \ntomonidagi son o‘ziga \nqo‘shni ikkita doiradagi sonlar \nyig‘indisiga teng bo‘lishi \nuchun doiralar ichiga qanday \nsonlar yozilishi kerak?\nxomaki chizma\n1\n2\n3\nbo‘yash\ndetallar"
+    },
+    {
+      "page": 15,
+      "chars": 837,
+      "text": "15\nAlgoritmlar va dasturlash asoslari\n2-dars\n5. Savollarga javob bering.\n• Dekompozitsiya nima?\n• Nima uchun murakkab vazifani kichik harakatlarga \najratish qulay?\n• Agar murakkab vazifa bosqichlarga ajratilmasa, \nnima bo‘lishi mumkin?\n• Dekompozitsiyaga uydagi yoki maktabdagi \nishlaringizdan misol keltiring.\n“Xanoy minoralari” deb nomlangan mashhur \nmantiqiy masala bor. Uning nomi Vetnamdagi \nXanoy shahri bilan bog‘liq. Bu masala haqida \nbir afsona mavjud: rohiblar oltin disklarni qat’iy \nqoidalarga amal qilgan holda bir minoradan \nboshqa minoraga o‘tkazishar ekan. Ular ishni \ntugatganida, oxirzamon kelar ekan.\nAslida, bu masalani XIX asrda fransuz \nmatematigi Eduard Lyuka o‘ylab topgan. \nBu boshqotirma murakkab vazifani algoritm \nva dekompozitsiya yordamida asta-sekin, \nbosqichma-bosqich hal qilish mumkinligini \nko‘rsatadi."
+    },
+    {
+      "page": 16,
+      "chars": 779,
+      "text": "16\nAlgoritmlar va dasturlash asoslari\nA o‘quvchi – algoritm muallifi\n• Oddiy rasm o‘ylab toping.\n• Uni sherigingizga ko‘rsatmang.\n• Rasm chizish uchun aniq \nbuyruqlarni yozing.\nB o‘quvchi – ijrochi\n• Sherigingizning buyruqlarini \ndiqqat bilan bajaring.\n• Qo‘shimcha savollar bermang.\n3-dars\nAlgoritmni bajarish\n• Bir xil buyruqni odamga, robotga va \nitga berib, bir xil natijaga erishish \nmumkinmi?\n• Nima uchun batafsil tushuntirilganidan \nkeyin ham odam topshiriqni noto‘g‘ri \nbajarishi mumkin?\n1. “Algoritm asosida rasm chizamiz” o‘yinini juft \nbo‘lib o‘ynang.\nMuhokama qiling:\n• Rasm muallif o‘ylaganidek chiqdimi?\n• Qaysi buyruqlar yaxshi, qaysilari unchalik yaxshi \nbo‘lmadi?\n• Nima uchun ijrochiga aniq buyruqlar juda muhim?\n• Ijrochi harakatni o‘zicha bajarishi mumkinmi?"
+    },
+    {
+      "page": 17,
+      "chars": 673,
+      "text": "17\nAlgoritmlar va dasturlash asoslari\n3-dars\nAlgoritm – muayyan ijrochi uchun mo‘ljallangan aniq \nharakatlar ketma-ketligi. Bir xil algoritm bir ijrochiga tushunarli \nbo‘lishi, boshqa ijrochiga esa tushunarsiz bo‘lishi mumkin.\nIt o‘tir, oldimga kel \nbuyruqlarini tushunadi.\nPult bilan boshqariladigan \nmashina faqat oldinga, orqaga, \nchapga, o‘ngga buyruqlarini \ntushunadi.\n2. Rasmga qarang. Rasmdagilardan qaysilari \nbuyruqlarni bajaradi? Ularning har biri qanday \nbuyruqlarni tushunadi?\nIjrochi – buyruqlarni bajara oladigan \nodam, hayvon, kompyuter, mashina \nyoki robot. Har bir ijrochi faqat ma’lum \nbuyruqlarni tushunadi.\noldinga\norqaga\no‘ngga\nchapga\noldimga kel\no‘tir"
+    },
+    {
+      "page": 18,
+      "chars": 879,
+      "text": "18\nAlgoritmlar va dasturlash asoslari\n3-dars\nDemak, har bir ijrochi uchun o‘zi bajara \noladigan alohida algoritm tuzish kerakmi?\nAynan shunday! Ijrochi faqat o‘zining \nbuyruqlar tizimiga kiradigan buyruqlarni \ntushunadi.\nIjrochi algoritmni to‘g‘ri bajarishi uchun buyruqlar \nquyidagicha berilgan bo‘lishi kerak:\nAgar buyruq noaniq yoki tushunarsiz bo‘lsa, ijrochi \ntopshiriqni to‘g‘ri bajara olmaydi.\n• ijrochi uchun tushunarli;\n• aniq;\n• to‘g‘ri tartibda.\n3. Kvadrat chizish algoritmini quyidagi ijrochilar \nuchun tuzing: \na) har qanday so‘z va imo-ishoralarni \ntushunadigan odam uchun; \nb) “chizishni boshla”, “yuqoriga”, “pastga”, \n“chapga”, “o‘ngga”, “chizishni tugat” buyruqlarini \ntushunadigan kompyuter uchun.\nIjrochi tushunadigan buyruqlar to‘plami \nijrochining buyruqlar tizimi deb ataladi. \nOdam so‘zlar va imo-ishoralarni, kompyuter \nesa dastur buyruqlarini tushunadi."
+    },
+    {
+      "page": 19,
+      "chars": 761,
+      "text": "19\nAlgoritmlar va dasturlash asoslari\n3-dars\nBugungi kunda odamlarga robotlar va kompyuterlar \nyordam beradi. Robot – insonning buyruqlarini bajaradigan \nmashina. Robot uchun ham, kompyuter uchun ham algoritm \nva dasturni to‘g‘ri tuzish juda muhim.\n5. Savollarga javob bering.\n• Kim yoki nima algoritm ijrochisi bo‘lishi mumkin? \nMisollar keltiring.\n• Ijrochining buyruqlar tizimi nima deb ataladi?\n• Nima uchun ijrochiga beriladigan buyruqlar aniq \nva tushunarli bo‘lishi kerak? Noaniq buyruq \nnoto‘g‘ri natijaga olib kelishi mumkin bo‘lgan \nholatga misol keltiring.\n4. Robot uchun tuzilgan algoritmni ko‘rib chiqing. \nBu algoritm bajarilganda, tarvuz yashik ichida \nbo‘ladimi?\nBoshlanishi\no‘ngga 3 qadam \nyuring\npastga 4 qadam \nyuring\nTugashi\ntarvuzni qo‘ying"
+    },
+    {
+      "page": 20,
+      "chars": 516,
+      "text": "20\nAlgoritmlar va dasturlash asoslari\n4-dars\nTakrorlanuvchi algoritmlar\nHayotimizda ko‘plab harakatlar qayta-\nqayta takrorlanadi. Shunday harakatlarga \nmisollar keltiring.\nKun va tun qanday almashinadi?\nHar kuni ertalab Quyosh chiqadi – kun boshlanadi. \nKechqurun Quyosh botadi – tun boshlanadi. Bu harakatlar \nhar kuni takrorlanadi.\nTakrorlanishlarni nafaqat tabiatda, balki insonning \nharakatlarida ham uchratish mumkin.\nHar kuni ertalab Quyosh \nchiqadi – kun boshlanadi.\nKechqurun Quyosh botadi – \ntun boshlanadi."
+    },
+    {
+      "page": 21,
+      "chars": 1020,
+      "text": "21\nAlgoritmlar va dasturlash asoslari\n4-dars\nMasalan, odam yurganda takrorlanadigan harakatlarni \nbajaradi: o‘ng oyoq bilan, keyin chap oyoq bilan, so‘ng yana \no‘ng oyoq bilan qadam tashlaydi. Bunday takrorlanishlar \nkundalik hayotda ham uchraydi: yuz yuvishda, ovqatlanishda, \nishlashda.\nHarakatlar rejasini tuzishda ayrim harakatlarni bir necha \nmarta bajarish kerakligini ko‘rsatishga to‘g‘ri keladi. Bir \nxil buyruqlarni ko‘p marta yozish o‘rniga, takrorlashdan \nfoydalanish mumkin.\n1) Tik turing.\n2) 4 marta takrorlang:\n• oldinga bir qadam tashlang;\n• o‘ngga buriling.\n3) To‘xtang.\n1. Algoritmni bajaring:\nBa’zan algoritmlarda ayrim harakatlar bir \nnecha marta takrorlanadi. Bunday takrorlanadi-\ngan harakatlar ketma-ketligi sikl deb ataladi. \nSiklni o‘z ichiga olgan algoritmlar siklik \nalgoritmlar deb ataladi.\n• Algoritm oxirida qayerda bo‘lasiz?\n• Agar sikldagi qadamlarning o‘rnini \n almashtirsangiz, ya’ni avval “o‘ngga \n buriling”, keyin “oldinga bir qadam \n tashlang” deb buyruq berilsa, qayerda \n bo‘lasiz?"
+    },
+    {
+      "page": 22,
+      "chars": 567,
+      "text": "22\nAlgoritmlar va dasturlash asoslari\n4-dars\nAlgoritmda takrorlashdan foydalanish quyidagilarga yordam \nberadi:\n• algoritm yozuvini qisqartirish;\n• algoritmni tushunarliroq qilish;\n• bir xil buyruqlarni ko‘p marta takrorlamaslik.\n2. 3 – 4 ta mashqni tanlang, har bir mashqni necha \nmarta bajarish kerakligini belgilang va ertalabki \nbadantarbiya mashqlarini bajarish uchun o‘z \nalgoritmingizni tuzing.\nErtalabki badantarbiya mashqlari\no‘tirib-turish\nqo‘llarga tayanib, \ngavdani ko‘tarib-\ntushirish\ngavdani burish\nyon tomonga egilish\noldinga egilish\noldinga tashlanish"
+    },
+    {
+      "page": 23,
+      "chars": 858,
+      "text": "23\nAlgoritmlar va dasturlash asoslari\n4-dars\nSiklik algoritmlar kompyuter dasturlarida bir xil harakatni \nko‘p marta takrorlash uchun ishlatiladi.\n3. Naqsh chizish uchun o‘z siklik algoritmingizni \no‘ylab toping.\n4. Savollarga javob bering.\n• Sikl deb nimaga aytiladi?\n• Qanday algoritmlar siklik algoritmlar deb ataladi?\n• Nima uchun takrorlash algoritmni \nsoddalashtirishga yordam beradi?\n• Hayotda takrorlanadigan harakatlarni qayerlarda \nuchratish mumkin?\n1) Boshlanishi.\n2) Mo‘yqalamni ko‘k rangga o‘rnating.\n3) Ekranning yuqori chetiga o‘ting.\n4) 8 marta takrorlang:\n• tomoni 1 cm bo‘lgan kvadrat chizing;\n• mo‘yqalamni qizil rangga o‘rnating;\n• kvadrat ichiga qizil romb chizing;\n• mo‘yqalamni ko‘k rangga o‘rnating;\n• ko‘k kvadratdan pastga uzunligi 5 mm \n bo‘lgan chiziq chizing;\n• ko‘k chiziqning oxiriga o‘ting.\n5) Tugashi.\nNaqsh chizish algoritmi"
+    },
+    {
+      "page": 24,
+      "chars": 515,
+      "text": "24\nAlgoritmlar va dasturlash asoslari\n5-dars\nAlgoritmdagi xatolarni aniqlash va \ntuzatish\n• Siz ko‘rsatmaga amal qilsangiz ham, \nnatija kutganingizdek bo‘lmay qolishi \nmumkinmi?\n• To‘g‘ri natijaga erishishga ko‘pincha \nnima xalaqit beradi?\nAlgoritm tuzishda uning to‘g‘ri ishlashiga ishonch hosil \nqilish muhim. Buning uchun algoritm tuzuvchilar algoritmdagi \nbarcha harakatlarni o‘zlari ketma-ket bajarib chiqadilar.\nMuhokama qiling.\nBu ko‘rsatma bo‘yicha ovozli xabar yuborish mumkinmi? \nNima uchun?\n1\n5\n2\n3\n6\n4\n7"
+    },
+    {
+      "page": 25,
+      "chars": 549,
+      "text": "25\nAlgoritmlar va dasturlash asoslari\n5-dars\n1. Algoritmlarni berilgan qadamlar asosida bajaring. \nSizda ham xuddi shunday natija hosil bo‘ldimi?\nBa’zan algoritm noto‘g‘ri ishlaydi. Bunga harakatlar tartibi \nbuzilgani, buyruqlar chalkashib ketgani yoki muhim qadam \ntushirib qoldirilgani sabab bo‘lishi mumkin.\nAgar harakatlar noaniq yozilgan bo‘lsa ham, algoritm \nnoto‘g‘ri ishlashi mumkin.\nAlgoritm to‘g‘ri bajarilishi uchun uni \ntekshirish va xatolarni tuzatish kerak. Bunday \njarayon algoritmdagi xatolarni aniqlash va \ntuzatish deb ataladi.\n1\n2"
+    },
+    {
+      "page": 26,
+      "chars": 278,
+      "text": "26\nAlgoritmlar va dasturlash asoslari\nHatto kichik xato ham noto‘g‘ri natijaga olib kelishi \nmumkin. Barcha ishni qaytadan bajarmaslik uchun xatoni \noldindan topgan ma’qul.\n2. Barcha xatolarni toping va bodroq tayyorlashning \nto‘g‘ri algoritmini tuzing.\n5-dars\n1\n4\n7\n2\n5\n8\n3\n6\n9"
+    },
+    {
+      "page": 27,
+      "chars": 1164,
+      "text": "27\nAlgoritmlar va dasturlash asoslari\n5-dars\n3. Tadqiqot o‘tkazing.\n• Kichik algoritm o‘ylab toping va yozing.\n• Unga ataylab xatolar kiriting.\n• Xatolar kiritilgan algoritmingizni sinfdoshingiz bilan \no‘zaro almashing.\n• Sinfdoshingizning algoritmini bajarishga harakat \nqilib ko‘ring.\n• Algoritmdagi barcha xatolarni toping, ularni tuzating \nva algoritmning to‘g‘ri variantini yozing.\n• Natijalarni muhokama qiling: qaysi xatolarni topish \nosonroq, qaysilarini topish qiyinroq bo‘lganini ayting.\nHatto tajribali dasturchilar ham ba’zan \nxatoga yo‘l qo‘yadilar. Shuning uchun dasturlar \nishlatilishidan oldin ko‘p marta tekshiriladi va \nsinovdan o‘tkaziladi.\nDasturlardagi xatolar “bag” deb ataladi.\n“Bag” so‘zi ingliz tilidan tarjima qilinganda \n“qo‘ng‘iz” degan ma’noni anglatadi. Tarixiy \nma’lumotlarga ko‘ra, eski kompyuter ichiga bir \nkuni rostdan ham kichkina kuya kirib qoladi va \nuning ishlashiga xalaqit beradi.\n4. Savollarga javob bering.\n• Algoritmdagi xatolarni aniqlash va tuzatish \ndeganda nimani tushunasiz?\n• Algoritmlarda qanday xatolar uchrashi mumkin?\n• Nima uchun harakatlar tartibiga rioya qilish muhim?\n• Algoritmni qanday tekshirish mumkin?"
+    },
+    {
+      "page": 28,
+      "chars": 834,
+      "text": "28\nAlgoritmlar va dasturlash asoslari\n6-dars\n“Scratch” dasturlash muhiti\nInsonni kompyuterlar, robot-changyutkichlar, \nkir yuvish mashinalari, mobil telefonlar \nva boshqa ko‘plab avtomatlashtirilgan \nqurilmalar o‘rab turadi. Bu qurilmalar \nbuyruq va ko‘rsatmalarni qanday \ntushunadi?\nHar bir avtomatlashtirilgan qurilmaning ichida algoritmlarni \njuda aniq va tez bajara oladigan kichik kompyuter joylashgan.\nKompyuter dasturlarini dasturlash tillarini biladigan \nmutaxassislar yaratadi. Bunday mutaxassislar dasturchilar \ndeb ataladi.\nScratch dasturlash tillaridan biridir. Scratch dasturida \nbuyruqlarni qo‘lda yozish shart emas. Dastur pazl yoki \nkonstruktor kabi turli rangdagi bloklardan yig‘iladi.\nKompyuter tushunadigan tilda yozilgan \nalgoritm dastur deb ataladi.\nKompyuter tushunadigan maxsus til \ndasturlash tili deb ataladi."
+    },
+    {
+      "page": 29,
+      "chars": 422,
+      "text": "29\nAlgoritmlar va dasturlash asoslari\n6-dars\nScratch tilida dastur yozish uchun Scratch \ndasturlash muhitini ochish kerak.\nScratch dasturining oynasi uchta sohaga bo‘lingan:\n• Buyruqlar;\n• Ishchi soha;\n• Sahna.\nBuyruqlar\nIshchi soha\nSahna\nСцена\nScratch muhitidagi qahramonlardan biri – \nSprayt ismli mushukcha. Qahramonlar o‘z-\no‘zidan harakat qila olmaydi. Ular faqat biz \nberadigan buyruqlarni bajaradi.\nmushukcha Sprayt"
+    },
+    {
+      "page": 30,
+      "chars": 820,
+      "text": "30\nAlgoritmlar va dasturlash asoslari\n6-dars\nQahramonlar tushunadigan barcha \nbuyruqlar chap tomondagi Buyruqlar \nblokida joylashgan.\nBuyruqlar ranglariga ko‘ra guruhlangan:\nko‘k rangdagilar – harakat buyruqlari;\nbinafsharangdagilar – ko‘rinish \nbuyruqlari;\npushti rangdagilar – tovush buyruqlari;\nsariq rangdagilar – hodisa buyruqlari.\nBu buyruqlardan qahramonlar \nuchun algoritmlar tuzamiz. Buning \nuchun buyruq bloklarini Ishchi \nsohaga olib o‘tib, ularni to‘g‘ri \ntartibda joylashtirish kerak.\nIshchi sohada yozilgan algoritmlar \nskriptlar deb ataladi.\n– skriptni ishga \ntushirish\n– skriptni to‘xtatish\nSahna – qahramoningiz siz bergan \nbuyruqlarni bajaradigan joy. Dastlab \nSahnada Sprayt ismli mushukcha \nbo‘ladi.\nDasturni ishga tushirish uchun Sahna oynasida maxsus \ntugmalar mavjud:\nBuyruqlar bloki\nSkript \nSahna"
+    },
+    {
+      "page": 31,
+      "chars": 769,
+      "text": "31\nAlgoritmlar va dasturlash asoslari\n6-dars\nQahramonning o‘lchami ekrandagi \nnuqtalar – piksellarda belgilanadi.\nQahramonning joylashuvi ikkita \nkoordinata bilan belgilanadi: \ngorizontal yo‘nalishdagi qiymat \n(x o‘qi) va vertikal yo‘nalishdagi \nqiymat (y o‘qi). Sahna markazining \nkoordinatalari (0; 0).\nSprayt – buyruqlarni bajaradigan qahramon.\nSkript – bitta Sprayt uchun bloklardan \nyig‘ilgan dastur.\nSahna – barcha jarayonlar sodir bo‘ladigan \nfon. \n1. Scratch dasturini oching.\n• Qahramonning nomini o‘zgartiring. Buning uchun \nSahna ostidagi sozlamalar panelini toping, uning \nnomi ustiga sichqoncha bilan bosing va Mushuk \ndeb yozing.\n• Qahramonning joylashuvini (x = 0; y = 0) va \no‘lchamini (200) belgilang.\nQahramon qayerda paydo bo‘ldi? U qanday \no‘zgardi?"
+    },
+    {
+      "page": 32,
+      "chars": 1132,
+      "text": "Algoritmlar va dasturlash asoslari\n32\n6-dars\nIkkinchi buyruqdagi qadamlar sonini o‘zgartirish mumkin. \nBuning uchun sichqoncha ko‘rsatkichini 10 soni ustiga olib \nboring. Bunda ko‘rsatkich qo‘lcha belgisi o‘rniga tik chiziq \nshakliga o‘zgaradi. So‘ng sichqonchaning chap tugmasini \nbosib, klaviatura yordamida qadamlar sonini o‘zgartiring.\nSkriptni ishga tushiring. Nima \nsodir bo‘ldi?\n2. Ishchi sohaga quyidagi \nbuyruqlarni olib o‘ting: \n• \n bosilganda;\n• 10 qadam yuring.\nObyektni harakatlantirish uchun u harakatlanishi kerak \nbo‘lgan hodisani ko‘rsatish kerak.\nBirinchi hodisa skript ishga tushirilganda sodir bo‘ladi. \nShuning uchun obyekt boshidanoq harakatlana boshlashi \nuchun \n bosilganda buyrug‘ini Buyruqlar blokidan Ishchi \nsohaga olib o‘tish kerak. Buyruqni olib o‘tish uchun buyruq \nustiga sichqonchaning chap tugmasini bosib, tugmani qo‘yib \nyubormagan holda uni Ishchi sohaga olib o‘tish kerak.\nKerakli buyruq qaysi ro‘yxatda \njoylashganini qanday bilaman?\nBunda buyruqning rangi yordam beradi. \nAgar buyruq biror hodisa bilan bog‘liq bo‘lsa, \nu sariq rangda, agar harakat bilan bog‘liq \nbo‘lsa, ko‘k rangda bo‘ladi."
+    },
+    {
+      "page": 33,
+      "chars": 748,
+      "text": "33\nAlgoritmlar va dasturlash asoslari\n6-dars\n5. Savollarga javob bering.\n• Scratch nima?\n• Sprayt qanday qahramon?\n• Skript deb nimaga aytiladi?\n• Sahna nima uchun kerak?\n• Scratch dasturida qanday buyruqlar guruhi mavjud?\n3. Scratch dasturida rasmdagi \nkabi skript yarating.\n• Skript ishga tushirilgandan \nso‘ng nima sodir bo‘ladi?\n• Qahramonga yangi nom \no‘ylab toping va uning \nnomini o‘zgartiring.\n• Qahramon boshqa \nburchakka burilishi uchun algoritmni o‘zgartiring.\nSkript kompyuter xotirasida saqlanib qolishi uchun uni \nsaqlash kerak. Menyudan Fayl tugmasini bosing va paydo \nbo‘lgan ro‘yxatdan \nKompyuterga \nsaqlash bandini \ntanlang.\n4. Qahramon kvadrat bo‘ylab harakatlanadigan skript \ntuzing. Skriptingizni “Burilish” nomi bilan saqlang."
+    },
+    {
+      "page": 34,
+      "chars": 1149,
+      "text": "Algoritmlar va dasturlash asoslari\n7-dars\nSpraytlar va obyektlarni boshqarish\n• Ko‘pincha o‘yinlar va multfilmlarda \nbitta qahramon emas, balki bir nechta \nqahramon ishtirok etadi.\n• Qahramonlar qanday qilib birgalikda \nharakat qilishi mumkinligini o‘ylab ko‘ring.\nHaqiqiy teatrni tasavvur qiling. Sahnada turli aktyorlar: \nbosh qahramon, uning do‘stlari va yordamchilari, yovuz \nqahramonlar, hayvonlar, sehrgarlar chiqish qiladi. Har bir \naktyor o‘z rolini ijro etadi va boshqa qahramonlar bilan \nbirgalikda harakat qiladi.\nScratch dasturida bunday teatr tomoshasi “loyiha” deb \nataladi: unda barcha qahramonlar, ularning skriptlari va \nSahnasi jamlangan bo‘ladi. Loyihani saqlash va keyin yana \nochib, ishni davom ettirish mumkin.\nSprayt – harakatlanishi, gapirishi, raqsga tushishi va \nbuyruqlarni bajarishi mumkin bo‘lgan istalgan qahramon. \nScratch dasturida mushukcha Spraytidan tashqari boshqa \nko‘plab qahramonlar ham bor. Bu qahramonlarning barchasi \nbir vaqtning o‘zida bitta Sahnada bo‘lishi mumkin.\nHar bir Sprayt:\n• o‘z hayoti bilan yashaydi;\n• o‘z skriptlar to‘plamiga ega;\n• boshqa Spraytlar bilan birgalikda harakat qila oladi.\n34\n34"
+    },
+    {
+      "page": 35,
+      "chars": 338,
+      "text": "35\nAlgoritmlar va dasturlash asoslari\n7-dars\nYangi Sprayt qo‘shish\nSahnaga yangi Sprayt qo‘shish uchun ekranning \npastki qismidagi “Spraytni tanlash” tugmasi bosiladi. \nShundan so‘ng Spraytlar kutubxonasi ochiladi. Undan \nyangi Sprayt tanlanadi.\nPastdagi ro‘yxatda yangi Sprayt paydo bo‘ladi.\nShu tariqa Sahnaga yangi qahramon qo‘shiladi."
+    },
+    {
+      "page": 36,
+      "chars": 982,
+      "text": "Algoritmlar va dasturlash asoslari\n36\nHar bir Sprayt uchun skript alohida yoziladi.\nKerakli qahramonning skriptini yozish uchun avval ekran-\nning pastki qismidagi ro‘yxatda uning ustiga bosing.\nAgar Spraytlar aktyorlar bo‘lsa, Sahna barcha voqealar \nsodir bo‘ladigan joydir. Biz qahramonlarni Sahnaga qo‘shishni \nva ularga buyruqlar to‘plamini berishni o‘rgandik.\nSahnani teatr dekoratsiyalariga qiyoslash mumkin. U turli \nfonlar yordamida o‘z ko‘rinishini o‘zgartira oladi.\nScratch dasturida Sahnani quyidagicha o‘zgartirish \nmumkin:\n• fonni o‘zgartirish (xona, o‘rmon, kosmos, maktab, dengiz \nva hokazo);\n• Sahnada bir nechta fonni saqlash va dastur davomida \nularni almashtirish;\n• Sahnaning o‘zi ham buyruqlarni bajarishi mumkin (fonni \no‘zgartirish, musiqa ijro etish).\nSahna fonini o‘zgartirish uchun ekranning pastki o‘ng \nqismidagi “Sahna” belgisini bosing. Shundan so‘ng \nfonlar kutubxonasi joylashgan oyna ochiladi. Undan \nkerakli fonni tanlang.\nSahna bilan ishlash\n7-dars"
+    },
+    {
+      "page": 37,
+      "chars": 464,
+      "text": "37\nAlgoritmlar va dasturlash asoslari\n7-dars\nShunda Sahna ko‘rinishi o‘zgaradi.\nBitta Scratch loyihasiga 1000 tagacha Sprayt \nqo‘shish mumkin, ammo dastur tez ishlashi \nuchun 10–15 tadan ko‘p Sprayt ishlatmagan \nma’qul.\nSavollarga javob bering.\n8-dars. 1-nazorat ishi\n9-dars. “Scratch dasturida multfilm \nyaratish” loyihasi\n• Bitta Sahnada nechta Sprayt bo‘lishi mumkin?\n• Turli Spraytlarning skriptlari qayerda joylashadi?\n• Yangi Spraytni qanday qo‘shish mumkin?"
+    },
+    {
+      "page": 38,
+      "chars": 807,
+      "text": "Scratch dasturidagi buyruqlarni bajaradigan qahramon \nSprayt deb atalishini.\nScratch – dasturlar rangli bloklardan tuziladigan blokli \ndasturlash muhiti ekanini;\ninson, robot, kompyuter va Sprayt kabilar algoritmni \nbajaradigan ijrochi ekanini, har bir ijrochining o‘z \nbuyruqlar tizimi mavjudligini va shuning uchun \nbuyruqlar aniq va tushunarli bo‘lishi kerakligini;\ndekompozitsiya murakkab vazifani sodda qismlarga \najratish ekanini, bu to‘g‘ri ketma-ketlikni tuzish va \nalgoritm yaratishga yordam berishini;\nalgoritmdagi xatolarni aniqlash va tuzatish \nmumkinligini;\nbir xil harakatlarning bir necha marta takrorlanishi sikl \ndeb atalishini;\nalgoritm qadami algoritmdagi har bir alohida harakat \nekanini;\nalgoritm kerakli natijaga olib keladigan aniq \nqadamlar ketma-ketligi ekanini;\nBiz bilib oldik:\n38"
+    }
+  ]
+}

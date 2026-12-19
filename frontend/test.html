@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nazorat testi — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="container" style="padding-top:20px;padding-bottom:56px;">
+    <div id="test-root">
+      <div class="card">Test savollari yuklanmoqda...</div>
+    </div>
+  </main>
+
+  <!-- Yakunlashni tasdiqlash modali -->
+  <div class="modal-backdrop" id="confirm-submit-modal">
+    <div class="modal-box" style="max-width:440px;">
+      <h3 style="margin:0 0 8px;">Testni yakunlaysizmi?</h3>
+      <p id="confirm-submit-text" style="margin:0 0 18px;color:var(--text-secondary);font-size:0.94rem;"></p>
+      <div style="display:flex;gap:10px;justify-content:flex-end;">
+        <button type="button" class="btn btn-outline" id="cancel-submit-btn">Davom ettirish</button>
+        <button type="button" class="btn btn-primary" id="confirm-submit-btn">Ha, yakunlash</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/common.js"></script>
+  <script>
+    const LETTERS = ["A", "B", "C", "D"];
+    let examData = null;
+    let currentIdx = 0;
+    let answers = {};
+    let remainingSeconds = 0;
+    let totalDurationSeconds = 0;
+    let timerHandle = null;
+    let isSubmitting = false;
+
+    function renderActiveQuestion() {
+      const q = examData.questions[currentIdx];
+      const total = examData.questions.length;
+      const selected = answers[q.id];
+
+      const optsHtml = q.options.map((opt, oIdx) => `
+        <div class="option-label ${selected === oIdx ? "selected" : ""}" data-oidx="${oIdx}">
+          <input type="radio" name="active_q" ${selected === oIdx ? "checked" : ""} style="margin-top:3px;">
+          <span><strong>${LETTERS[oIdx]})</strong> ${OM.escapeHtml(opt)}</span>
+        </div>
+      `).join("");
+
+      document.getElementById("active-question-box").innerHTML = `
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+          <span class="badge badge-primary">${currentIdx + 1} / ${total}-savol</span>
+          <span style="font-size:0.84rem;color:var(--text-muted);">
+            ${selected !== undefined ? "✓ Javob belgilangan" : "Javob tanlanmagan"}
+          </span>
+        </div>
+        <h2 style="margin:0 0 16px;font-size:1.18rem;line-height:1.45;">
+          ${OM.escapeHtml(q.question_text)}
+        </h2>
+        <div id="active-options-list">${optsHtml}</div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline" id="prev-q-btn" ${currentIdx === 0 ? "disabled" : ""}>
+            ← Oldingi savol
+          </button>
+          ${currentIdx + 1 < total
+            ? `<button type="button" class="btn btn-primary" id="next-q-btn">Keyingi savol →</button>`
+            : `<button type="button" class="btn btn-success" id="finish-from-last-btn">Testni yakunlash ✓</button>`}
+        </div>
+      `;
+
+      document.querySelectorAll("#active-options-list .option-label").forEach((el) => {
+        el.addEventListener("click", () => {
+          const oIdx = Number(el.getAttribute("data-oidx"));
+          answers[q.id] = oIdx;
+          renderActiveQuestion();
+          renderNavGrid();
+        });
+      });
+
+      const prevBtn = document.getElementById("prev-q-btn");
+      if (prevBtn) prevBtn.addEventListener("click", () => { if (currentIdx > 0) { currentIdx--; renderActiveQuestion(); renderNavGrid(); } });
+
+      const nextBtn = document.getElementById("next-q-btn");
+      if (nextBtn) nextBtn.addEventListener("click", () => { if (currentIdx + 1 < total) { currentIdx++; renderActiveQuestion(); renderNavGrid(); } });
+
+      const finLast = document.getElementById("finish-from-last-btn");
+      if (finLast) finLast.addEventListener("click", promptSubmitExam);
+    }
+
+    function renderNavGrid() {
+      const grid = document.getElementById("q-nav-grid");
+      const answeredCount = Object.keys(answers).length;
+      const total = examData.questions.length;
+      document.getElementById("answered-counter").textContent = `${answeredCount} / ${total}`;
+
+      grid.innerHTML = examData.questions.map((q, idx) => {
+        let cls = "q-nav-btn";
+        if (idx === currentIdx) cls += " current";
+        else if (answers[q.id] !== undefined) cls += " answered";
+        return `<button type="button" class="${cls}" data-idx="${idx}">${idx + 1}</button>`;
+      }).join("");
+
+      grid.querySelectorAll(".q-nav-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentIdx = Number(btn.getAttribute("data-idx"));
+          renderActiveQuestion();
+          renderNavGrid();
+        });
+      });
+    }
+
+    function promptSubmitExam() {
+      const total = examData.questions.length;
+      const answeredCount = Object.keys(answers).length;
+      const unanswered = total - answeredCount;
+      const modal = document.getElementById("confirm-submit-modal");
+      const textEl = document.getElementById("confirm-submit-text");
+      textEl.textContent = unanswered > 0
+        ? `Sizda hali javob belgilanmagan ${unanswered} ta savol bor. Shunga qaramay testni topshirishni tasdiqlaysizmi?`
+        : `Barcha ${total} ta savolga javob belgilandi. Testni yakunlab natijani ko‘rasizmi?`;
+      modal.classList.add("open");
+    }
+
+    async function submitExamNow() {
+      if (isSubmitting) return;
+      isSubmitting = true;
+      if (timerHandle) clearInterval(timerHandle);
+      document.getElementById("confirm-submit-modal").classList.remove("open");
+
+      const spent = Math.max(1, totalDurationSeconds - remainingSeconds);
+      const root = document.getElementById("test-root");
+      root.innerHTML = `<div class="card" style="text-align:center;padding:36px;">Natijalar hisoblanmoqda...</div>`;
+
+      try {
+        const res = await OM.api(`/api/tests/${examData.test.id}/submit`, {
+          method: "POST",
+          body: {
+            answers,
+            time_spent_seconds: spent,
+          },
+        });
+        renderExamResult(res);
+      } catch (err) {
+        root.innerHTML = `<div class="alert alert-error">${OM.escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    function renderExamResult(res) {
+      const root = document.getElementById("test-root");
+      const isMidterm = res.test.test_type === "midterm";
+
+      function buildReviewList(filterMode) {
+        const items = res.review.filter((r) => {
+          if (filterMode === "wrong") return !r.is_correct;
+          if (filterMode === "correct") return r.is_correct;
+          return true;
+        });
+
+        if (items.length === 0) {
+          return `<div class="card" style="text-align:center;color:var(--text-muted);">Ushbu bo‘limda savollar yo‘q.</div>`;
+        }
+
+        return items.map((r) => {
+          const opts = r.options.map((opt, oIdx) => {
+            let cls = "option-label";
+            if (oIdx === r.correct_index) cls += " correct";
+            else if (r.selected_index === oIdx && !r.is_correct) cls += " wrong";
+            let tag = "";
+            if (oIdx === r.correct_index) tag = ` <strong style="color:var(--success-dark);">(To‘g‘ri javob)</strong>`;
+            else if (r.selected_index === oIdx && !r.is_correct) tag = ` <strong style="color:var(--danger);">(Sizning javobingiz)</strong>`;
+
+            return `
+              <div class="${cls}" style="cursor:default;">
+                <span><strong>${LETTERS[oIdx]})</strong> ${OM.escapeHtml(opt)}${tag}</span>
+              </div>
+            `;
+          }).join("");
+
+          return `
+            <div class="question-card">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+                <span class="badge ${r.is_correct ? "badge-success" : "badge-danger"}">
+                  ${r.order_index}-savol • ${r.is_correct ? "✓ To‘g‘ri" : (r.selected_index === null ? "✗ Belgilanmagan" : "✗ Xato")}
+                </span>
+              </div>
+              <div style="font-weight:700;margin-bottom:8px;">${OM.escapeHtml(r.question_text)}</div>
+              <div>${opts}</div>
+              ${r.explanation ? `
+                <div class="alert alert-info" style="margin-top:12px;margin-bottom:0;">
+                  <strong>Izoh:</strong> ${OM.escapeHtml(r.explanation)}
+                </div>
+              ` : ""}
+            </div>
+          `;
+        }).join("");
+      }
+
+      root.innerHTML = `
+        <div class="card" style="padding:28px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+            <div style="flex:1;min-width:260px;">
+              <span class="badge ${res.passed ? "badge-success" : "badge-danger"}" style="font-size:0.88rem;margin-bottom:8px;">
+                ${res.passed ? "✓ SINOVDAN MUVAFFAQIYATLI O‘TDINGIZ!" : `✗ O‘TISH BALI YETARLI EMAS (kamida ${res.test.passing_percent}%)`}
+              </span>
+              <h1 style="margin:0 0 6px;font-size:1.55rem;">${OM.escapeHtml(res.test.title)}</h1>
+              <p style="margin:0 0 16px;color:var(--text-secondary);font-size:0.93rem;">
+                ${res.test.grade_number}-sinf • «${OM.escapeHtml(res.test.subject_name)}»
+              </p>
+
+              <div class="stats-grid">
+                <div class="stat-card" style="background:#f8fafc;">
+                  <div class="stat-value" style="color:${res.passed ? "var(--success-dark)" : "var(--danger)"};">${res.score_percent}%</div>
+                  <div class="stat-label">To‘plangan foiz</div>
+                </div>
+                <div class="stat-card" style="background:#ecfdf5;">
+                  <div class="stat-value" style="color:var(--success-dark);">${res.correct_answers} ta</div>
+                  <div class="stat-label">To‘g‘ri javob</div>
+                </div>
+                <div class="stat-card" style="background:#fef2f2;">
+                  <div class="stat-value" style="color:var(--danger);">${res.wrong_answers} ta</div>
+                  <div class="stat-label">Xato javob</div>
+                </div>
+                <div class="stat-card" style="background:#eef2ff;">
+                  <div class="stat-value" style="color:var(--primary);">${OM.formatDuration(res.time_spent_seconds)}</div>
+                  <div class="stat-label">Sarflangan vaqt</div>
+                </div>
+              </div>
+
+              <div style="margin-top:16px;font-size:0.92rem;color:var(--text-secondary);">
+                Fan o‘zlashtirilishi: <strong>${res.subject_mastery_percent}%</strong> •
+                ${res.test.grade_number}-sinf umumiy ko‘rsatkichi: <strong>${res.grade_overall_percent}%</strong>
+              </div>
+
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
+                <a href="/subject?id=${res.test.subject_id}" class="btn btn-primary">Fan sahifasiga qaytish</a>
+                <a href="/results" class="btn btn-outline">Barcha natijalarim</a>
+                ${!res.passed ? `<a href="/test?id=${res.test.id}" class="btn ${isMidterm ? "btn-midterm" : "btn-final"}">Qayta topshirish</a>` : ""}
+              </div>
+            </div>
+
+            <div>${OM.renderCircleProgress(res.score_percent, false)}</div>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">Savollar va xatolar tahlili</h2>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;" id="review-filter-tabs">
+            <button type="button" class="btn btn-primary btn-sm" data-filter="all">Barchasi (${res.total_questions})</button>
+            <button type="button" class="btn btn-outline btn-sm" data-filter="wrong">Xatolar (${res.wrong_answers})</button>
+            <button type="button" class="btn btn-outline btn-sm" data-filter="correct">To‘g‘rilar (${res.correct_answers})</button>
+          </div>
+        </div>
+        <div id="review-list-slot">${buildReviewList("all")}</div>
+      `;
+
+      document.querySelectorAll("#review-filter-tabs button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#review-filter-tabs button").forEach((b) => {
+            b.className = "btn btn-outline btn-sm";
+          });
+          btn.className = "btn btn-primary btn-sm";
+          document.getElementById("review-list-slot").innerHTML = buildReviewList(btn.getAttribute("data-filter"));
+        });
+      });
+    }
+
+    (async () => {
+      const auth = await OM.requireAuth({ requireOnboarded: true });
+      if (!auth) return;
+      OM.renderNavbar("dashboard", auth.user);
+
+      const params = new URLSearchParams(window.location.search);
+      const testId = Number(params.get("id"));
+      const root = document.getElementById("test-root");
+
+      if (!testId) {
+        root.innerHTML = `<div class="alert alert-error">Test identifikatori topilmadi.</div>`;
+        return;
+      }
+
+      document.getElementById("cancel-submit-btn").addEventListener("click", () => {
+        document.getElementById("confirm-submit-modal").classList.remove("open");
+      });
+      document.getElementById("confirm-submit-btn").addEventListener("click", submitExamNow);
+
+      try {
+        examData = await OM.api(`/api/tests/${testId}`);
+        const t = examData.test;
+        const isMid = t.test_type === "midterm";
+        document.title = `${t.title} — Online Maktab`;
+
+        totalDurationSeconds = t.duration_minutes * 60;
+        remainingSeconds = totalDurationSeconds;
+
+        root.innerHTML = `
+          <div class="card" style="padding:18px 22px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+              <div>
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;flex-wrap:wrap;">
+                  <span class="badge ${isMid ? "badge-midterm" : "badge-final"}">
+                    ${isMid ? "Oraliq nazorat testi" : "Yakuniy nazorat testi"}
+                  </span>
+                  <span style="font-size:0.84rem;color:var(--text-muted);font-weight:600;">
+                    ${t.grade_number}-sinf • ${OM.escapeHtml(t.subject_name)} • O‘tish bali: ${t.passing_percent}%
+                  </span>
+                </div>
+                <h1 style="margin:0;font-size:1.3rem;">${OM.escapeHtml(t.title)}</h1>
+              </div>
+
+              <div class="timer-pill" id="live-timer">
+                ⏱ <span id="timer-digits">${OM.formatDuration(remainingSeconds)}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exam-layout">
+            <div class="card" style="padding:24px;" id="active-question-box"></div>
+
+            <aside class="card" style="padding:18px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+                <strong style="font-size:0.94rem;">Savollar navigatsiyasi</strong>
+                <span class="badge badge-primary" id="answered-counter">0 / ${examData.questions.length}</span>
+              </div>
+              <div class="q-nav-grid" id="q-nav-grid"></div>
+              <hr style="border:none;border-top:1px solid var(--border-light);margin:16px 0;">
+              <button type="button" class="btn ${isMid ? "btn-midterm" : "btn-final"} btn-block" id="sidebar-finish-btn">
+                Testni yakunlash
+              </button>
+              <a href="/subject?id=${t.subject_id}" class="btn btn-ghost btn-block btn-sm" style="margin-top:8px;">
+                Bekor qilish va qaytish
+              </a>
+            </aside>
+          </div>
+        `;
+
+        document.getElementById("sidebar-finish-btn").addEventListener("click", promptSubmitExam);
+
+        renderActiveQuestion();
+        renderNavGrid();
+
+        timerHandle = setInterval(() => {
+          remainingSeconds--;
+          const digitsEl = document.getElementById("timer-digits");
+          const pillEl = document.getElementById("live-timer");
+          if (digitsEl) digitsEl.textContent = OM.formatDuration(remainingSeconds);
+          if (pillEl && remainingSeconds <= 120) pillEl.classList.add("warning");
+          if (remainingSeconds <= 0) {
+            clearInterval(timerHandle);
+            submitExamNow();
+          }
+        }, 1000);
+      } catch (err) {
+        root.innerHTML = `
+          <div class="card" style="padding:28px;text-align:center;">
+            <div style="margin-bottom:10px;"><span class="badge badge-danger">Ruxsat berilmadi</span></div>
+            <h2 style="margin:0 0 10px;font-size:1.3rem;">Nazorat testi hali qulflangan</h2>
+            <p style="max-width:520px;margin:0 auto 18px;color:var(--text-secondary);">
+              ${OM.escapeHtml(err.message)}
+            </p>
+            <a href="/dashboard" class="btn btn-primary">Kabinetga qaytish</a>
+          </div>
+        `;
+      }
+    })();
+  </script>
+</body>
+</html>

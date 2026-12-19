@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirish va Ro‘yxatdan o‘tish — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">OM</span>
+        <span>Online Maktab</span>
+      </a>
+      <a href="/" class="btn btn-ghost btn-sm">Bosh sahifa</a>
+    </div>
+  </header>
+
+  <main class="container" style="max-width:480px;padding-top:36px;padding-bottom:48px;">
+    <div class="card" style="padding:26px;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--bg-muted);padding:5px;border-radius:12px;margin-bottom:22px;">
+        <button type="button" id="tab-login" class="btn btn-sm" style="background:#fff;color:var(--primary);">Tizimga kirish</button>
+        <button type="button" id="tab-register" class="btn btn-sm btn-ghost">Ro‘yxatdan o‘tish</button>
+      </div>
+
+      <div id="auth-alert" style="display:none;"></div>
+
+      <!-- Tizimga kirish formasi -->
+      <form id="login-form">
+        <h2 style="margin:0 0 6px;font-size:1.35rem;">Xush kelibsiz!</h2>
+        <p style="margin:0 0 18px;color:var(--text-secondary);font-size:0.9rem;">
+          O‘quvchi kabinetingizga kirish uchun login (yoki telefon raqam) va parolingizni kiriting.
+        </p>
+
+        <div class="form-group">
+          <label class="form-label" for="login-identifier">Login yoki telefon raqam</label>
+          <input class="form-control" id="login-identifier" name="login" type="text" required placeholder="masalan: azizbek01 yoki +998901234567" autocomplete="username">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="login-password">Parol</label>
+          <input class="form-control" id="login-password" name="password" type="password" required placeholder="Parolingizni kiriting" autocomplete="current-password">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="login-submit-btn">
+          Tizimga kirish
+        </button>
+      </form>
+
+      <!-- Ro‘yxatdan o‘tish formasi -->
+      <form id="register-form" style="display:none;">
+        <h2 style="margin:0 0 6px;font-size:1.35rem;">Yangi o‘quvchi hisobi</h2>
+        <p style="margin:0 0 18px;color:var(--text-secondary);font-size:0.9rem;">
+          Telefon raqam, login va parol orqali ro‘yxatdan o‘ting.
+        </p>
+
+        <div class="form-group">
+          <label class="form-label" for="reg-phone">Telefon raqam</label>
+          <input class="form-control" id="reg-phone" name="phone" type="tel" required placeholder="+998 90 123 45 67" autocomplete="tel">
+          <div class="form-hint">Telefon raqam bazada yagona bo‘lishi kerak.</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="reg-username">Login</label>
+          <input class="form-control" id="reg-username" name="username" type="text" required minlength="3" maxlength="30" placeholder="masalan: jasur_2015" autocomplete="username">
+          <div class="form-hint">3–30 ta belgi: lotin harflari, raqamlar yoki ( _ . - ).</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="reg-password">Parol</label>
+          <input class="form-control" id="reg-password" name="password" type="password" required minlength="6" placeholder="Kamida 6 ta belgi" autocomplete="new-password">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="reg-password-confirm">Parolni tasdiqlang</label>
+          <input class="form-control" id="reg-password-confirm" type="password" required minlength="6" placeholder="Parolni qayta kiriting" autocomplete="new-password">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="reg-submit-btn">
+          Ro‘yxatdan o‘tish
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <script src="/static/js/common.js"></script>
+  <script>
+    const tabLogin = document.getElementById("tab-login");
+    const tabRegister = document.getElementById("tab-register");
+    const loginForm = document.getElementById("login-form");
+    const registerForm = document.getElementById("register-form");
+    const alertBox = document.getElementById("auth-alert");
+
+    function showAlert(msg, type = "error") {
+      alertBox.style.display = "block";
+      alertBox.className = `alert alert-${type}`;
+      alertBox.textContent = msg;
+    }
+
+    function clearAlert() {
+      alertBox.style.display = "none";
+      alertBox.textContent = "";
+    }
+
+    function switchTab(mode) {
+      clearAlert();
+      if (mode === "register") {
+        loginForm.style.display = "none";
+        registerForm.style.display = "block";
+        tabRegister.style.background = "#fff";
+        tabRegister.style.color = "var(--primary)";
+        tabRegister.classList.remove("btn-ghost");
+        tabLogin.style.background = "transparent";
+        tabLogin.style.color = "var(--text-secondary)";
+        tabLogin.classList.add("btn-ghost");
+      } else {
+        registerForm.style.display = "none";
+        loginForm.style.display = "block";
+        tabLogin.style.background = "#fff";
+        tabLogin.style.color = "var(--primary)";
+        tabLogin.classList.remove("btn-ghost");
+        tabRegister.style.background = "transparent";
+        tabRegister.style.color = "var(--text-secondary)";
+        tabRegister.classList.add("btn-ghost");
+      }
+    }
+
+    tabLogin.addEventListener("click", () => switchTab("login"));
+    tabRegister.addEventListener("click", () => switchTab("register"));
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("tab") === "register") {
+      switchTab("register");
+    }
+
+    (async () => {
+      try {
+        const me = await OM.api("/api/auth/me");
+        if (me && me.user) {
+          window.location.replace(me.user.is_onboarded ? "/dashboard" : "/onboarding");
+        }
+      } catch (_) {}
+    })();
+
+    loginForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      clearAlert();
+      const btn = document.getElementById("login-submit-btn");
+      btn.disabled = true;
+      btn.textContent = "Tekshirilmoqda...";
+      try {
+        const res = await OM.api("/api/auth/login", {
+          method: "POST",
+          body: {
+            login: document.getElementById("login-identifier").value.trim(),
+            password: document.getElementById("login-password").value,
+          },
+        });
+        OM.setToken(res.token);
+        window.location.href = res.user.is_onboarded ? "/dashboard" : "/onboarding";
+      } catch (err) {
+        showAlert(err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Tizimga kirish";
+      }
+    });
+
+    registerForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      clearAlert();
+      const pw = document.getElementById("reg-password").value;
+      const pw2 = document.getElementById("reg-password-confirm").value;
+      if (pw !== pw2) {
+        showAlert("Parol va uning tasdig‘i bir-biriga mos kelmadi.");
+        return;
+      }
+      const btn = document.getElementById("reg-submit-btn");
+      btn.disabled = true;
+      btn.textContent = "Yaratilmoqda...";
+      try {
+        const res = await OM.api("/api/auth/register", {
+          method: "POST",
+          body: {
+            phone: document.getElementById("reg-phone").value.trim(),
+            username: document.getElementById("reg-username").value.trim(),
+            password: pw,
+          },
+        });
+        OM.setToken(res.token);
+        window.location.href = "/onboarding";
+      } catch (err) {
+        showAlert(err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Ro‘yxatdan o‘tish";
+      }
+    });
+  </script>
+</body>
+</html>

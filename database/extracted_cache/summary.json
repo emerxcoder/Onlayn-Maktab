@@ -1,0 +1,387 @@
+[
+  {
+    "grade": 1,
+    "subject": "Alifbe",
+    "slug": "1-sinf-alifbe",
+    "pdf_path": "1-sinf/Alifbe.pdf",
+    "exists": true,
+    "size_mb": 182.25,
+    "page_count": 80,
+    "text_pages_count": 78,
+    "text_ratio": 0.975,
+    "total_chars": 22821,
+    "avg_chars_per_page": 285.3,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 1720,
+      "cyrillic_letters": 0,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [],
+    "first_sample": "TOSHKENT – 2021\nUmumiy o‘rta ta’lim maktablarining \n1-sinfi uchun darslik\nO‘zbekiston Respublikasi Xalq ta’limi vazirligi \nnashrga tavsiya etgan\nYangi nashr\n@edurtm_uz"
+  },
+  {
+    "grade": 1,
+    "subject": "Matematika",
+    "slug": "1-sinf-matematika",
+    "pdf_path": "1-sinf/Matematika.pdf",
+    "exists": true,
+    "size_mb": 30.64,
+    "page_count": 160,
+    "text_pages_count": 160,
+    "text_ratio": 1.0,
+    "total_chars": 51432,
+    "avg_chars_per_page": 321.4,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 3269,
+      "cyrillic_letters": 3,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [
+      3
+    ],
+    "first_sample": "MATEMATIKA\nUmumiy o‘rta ta’lim maktablarining\n1-sinfi uchun darslik\nO‘zbekiston Respublikasi Xalq ta’limi vazirligi\nnashrga tavsiya etgan\nYangi nashr\n1\nTOSHKENT – 2021\n@edurtm_uz"
+  },
+  {
+    "grade": 1,
+    "subject": "Ona tili va O‘qish",
+    "slug": "1-sinf-ona-tili-va-oqish",
+    "pdf_path": "1-sinf/Ona tili va o‘qish savodxonligi_1-qism.pdf",
+    "exists": true,
+    "size_mb": 35.32,
+    "page_count": 104,
+    "text_pages_count": 3,
+    "text_ratio": 0.029,
+    "total_chars": 4656,
+    "avg_chars_per_page": 44.8,
+    "extraction_status": "partial_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 1729,
+      "cyrillic_letters": 0,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [],
+    "first_sample": "MATNLARDA QO‘LLANGAN SO‘ZLAR LUG‘ATI\nAnhor – katta ariq.\nAxloq – odamning o‘zini tuti­\nshi, odobi.\nBakteriya – ko‘zga ko‘rin-\nmay­digan \nmayda \ntirik \norganizmlar.\nBehad – juda ko‘p, mo‘l.\nBehuda – foydasiz, foydasi \nyo‘q.\nBorliq – bizni o‘rab turgan \nbutun olam.\nBug‘lanmoq – issiqlik ta’siri­\nda su"
+  },
+  {
+    "grade": 1,
+    "subject": "Tarbiya",
+    "slug": "1-sinf-tarbiya",
+    "pdf_path": "1-sinf/logoТарбия 1-синф ПДФ (2).pdf",
+    "exists": true,
+    "size_mb": 24.59,
+    "page_count": 66,
+    "text_pages_count": 63,
+    "text_ratio": 0.955,
+    "total_chars": 25360,
+    "avg_chars_per_page": 384.2,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 3857,
+      "cyrillic_letters": 6,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [
+      65
+    ],
+    "first_sample": "TARBIYA 1\nBAXT VA MUVAFFAQIYAT SIRLARI\nG‘afur G‘ulom nomidagi \nnashriyot-matbaa ijodiy uyi\nTOSHKENT – 2020\nUmumiy o‘rta ta’lim maktablarining \n1-sinf o‘quvchilari uchun darslik \nO‘zbekiston Respublikasi Xalq ta’limi vazirligi \ntomonidan tavsiya etilgan\n@edurtm_uz"
+  },
+  {
+    "grade": 2,
+    "subject": "Matematika",
+    "slug": "2-sinf-matematika",
+    "pdf_path": "2-sinf/Matematika 2-sinf.pdf",
+    "exists": true,
+    "size_mb": 106.95,
+    "page_count": 192,
+    "text_pages_count": 186,
+    "text_ratio": 0.969,
+    "total_chars": 96620,
+    "avg_chars_per_page": 503.2,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 3620,
+      "cyrillic_letters": 0,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [
+      3
+    ],
+    "first_sample": "4\n2\nMATEMATIKA\n0\n9\n5\nToshkent – 2021\n1\nUmumiy o‘rta ta’lim maktablarining\n2-sinfi uchun darslik\nO‘zbekiston Respublikasi \nXalq ta’limi vazirligi\nnashrga tavsiya etgan\nYangi nashr\n@edurtm_uz"
+  },
+  {
+    "grade": 2,
+    "subject": "Ona tili",
+    "slug": "2-sinf-ona-tili",
+    "pdf_path": "2-sinf/Ona tili va o'qish savodxonligi 2-sinf_1-qism.pdf",
+    "exists": true,
+    "size_mb": 74.72,
+    "page_count": 120,
+    "text_pages_count": 120,
+    "text_ratio": 1.0,
+    "total_chars": 92758,
+    "avg_chars_per_page": 773.0,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 7589,
+      "cyrillic_letters": 0,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [],
+    "first_sample": "ONA TILI VA O‘QISH\nSAVODXONLIGI\nToshkent – 2021\nO‘zbekiston Respublikasi Xalq ta’limi vazirligi\nnashrga tavsiya etgan\nYangi nashr\nUmumiy o‘rta ta’lim maktablarining\n2-sinfi uchun darslik\n1-QISM\n@edurtm_uz"
+  },
+  {
+    "grade": 2,
+    "subject": "Tabiiy fanlar",
+    "slug": "2-sinf-tabiiy-fanlar",
+    "pdf_path": "2-sinf/Tabiiy fan_2_31,08,21min.pdf",
+    "exists": true,
+    "size_mb": 33.77,
+    "page_count": 120,
+    "text_pages_count": 109,
+    "text_ratio": 0.908,
+    "total_chars": 67771,
+    "avg_chars_per_page": 564.8,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 6263,
+      "cyrillic_letters": 1,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [],
+    "first_sample": "Umumiy o‘rta ta’lim maktablarining \n2-sinfi uchun darslik\nO‘zbekiston Respublikasi Xalq ta’limi \nvazirligi nashrga tavsiya etgan\nYangi nashr\n@edurtm_uz"
+  },
+  {
+    "grade": 3,
+    "subject": "Matematika",
+    "slug": "3-sinf-matematika",
+    "pdf_path": "3-sinf/MATEM_3 (Uzbek).pdf",
+    "exists": true,
+    "size_mb": 42.53,
+    "page_count": 192,
+    "text_pages_count": 1,
+    "text_ratio": 0.005,
+    "total_chars": 2249,
+    "avg_chars_per_page": 11.7,
+    "extraction_status": "scanned_image_only",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 129,
+      "cyrillic_letters": 2,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [],
+    "first_sample": "Umumiy o'rta ta'lim maktaЬ/arining \n3-sinfi uchun darslik\nO'zbekiston RespuЫikasi \nXalq ta'limi vazirligi \nnashrga tavsiya etgan \nYangi nashr \nToshkent - 2022 \n,,.---.....\ni\\, \n................. \n/ ',.... \n', \n/ \n......... ____) \n/ \n/ \n/ \n/ \n/ \n/ \n/ \n/ \n1- ---\n/ \n\\,, \n.................. \n/ \n........"
+  },
+  {
+    "grade": 3,
+    "subject": "Ona tili",
+    "slug": "3-sinf-ona-tili",
+    "pdf_path": "3-sinf/Ona tili_Darslik (3-sinf)_1-qism.pdf",
+    "exists": true,
+    "size_mb": 43.73,
+    "page_count": 144,
+    "text_pages_count": 144,
+    "text_ratio": 1.0,
+    "total_chars": 283716,
+    "avg_chars_per_page": 1970.2,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 7980,
+      "cyrillic_letters": 0,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [],
+    "first_sample": "Toshkent – 2022\nO‘zbekiston Respublikasi Xalq ta’limi vazirligi\nnashrga tavsiya etgan\nYangi nashr\nUmumiy o‘rta ta’lim maktablarining\n3-sinﬁ uchun darslik\n1-qism\nONA TILI\n3\nVA O‘QISH \nSAVODXONLIGI\n@edurtm_uz"
+  },
+  {
+    "grade": 3,
+    "subject": "Tabiiy fanlar",
+    "slug": "3-sinf-tabiiy-fanlar",
+    "pdf_path": "3-sinf/Tabiiy fan_3 UZB.pdf",
+    "exists": true,
+    "size_mb": 31.58,
+    "page_count": 136,
+    "text_pages_count": 136,
+    "text_ratio": 1.0,
+    "total_chars": 105241,
+    "avg_chars_per_page": 773.8,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 7363,
+      "cyrillic_letters": 1,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [],
+    "first_sample": "3\nUmumiy o‘rta ta’lim maktablarining 3-sinfi uchun darslik\nO‘zbekiston Respublikasi Xalq ta’limi vazirligi \nnashrga tavsiya etgan\nYangi nashr\nToshkent – 2022\nTABIIY\nTABIIY\nFANLAR\nFANLAR\n@edurtm_uz"
+  },
+  {
+    "grade": 4,
+    "subject": "Matematika",
+    "slug": "4-sinf-matematika",
+    "pdf_path": "4-sinf/4-sinf 4-Sinf Matematika (1-qism).pdf",
+    "exists": true,
+    "size_mb": 3.53,
+    "page_count": 130,
+    "text_pages_count": 128,
+    "text_ratio": 0.985,
+    "total_chars": 125816,
+    "avg_chars_per_page": 967.8,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 7329,
+      "cyrillic_letters": 31,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [
+      126
+    ],
+    "first_sample": "I.V.Repyova\nM\na\nt e\nm\na\nt i k a\n4-sinf\nI \nq i s m\nUmumiy o'rta ta’lim maktablari uchun darslik\nTa’limni rivojlantirish markazi huzuridagi ilmiy-metodik \nkengash tomonidan tavsiya etilgan.\nn o v d a\nedutainment\nToshkent-2023"
+  },
+  {
+    "grade": 4,
+    "subject": "Ona tili",
+    "slug": "4-sinf-ona-tili",
+    "pdf_path": "4-sinf/4-sinf 4-Sinf Ona tili (1-qism).pdf",
+    "exists": true,
+    "size_mb": 2.11,
+    "page_count": 90,
+    "text_pages_count": 87,
+    "text_ratio": 0.967,
+    "total_chars": 70622,
+    "avg_chars_per_page": 784.7,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 7611,
+      "cyrillic_letters": 28,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [
+      87
+    ],
+    "first_sample": "M.E.Toirova\nOna tili\n4-sinf\nI qism\nUmumiy o‘rta ta’lim maktablari uchun darslik\nTa’limni rivojlantirish markazi huzuridagi ilmiy-metodik \nkengash tomonidan tavsiya etilgan.\nП .0 Ш 1\ned utainm ent\nToshkent-2023"
+  },
+  {
+    "grade": 4,
+    "subject": "Informatika",
+    "slug": "4-sinf-informatika",
+    "pdf_path": "4-sinf/informatika-4-sinf-uz.pdf",
+    "exists": true,
+    "size_mb": 21.99,
+    "page_count": 38,
+    "text_pages_count": 38,
+    "text_ratio": 1.0,
+    "total_chars": 26139,
+    "avg_chars_per_page": 687.9,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 7216,
+      "cyrillic_letters": 0,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [],
+    "first_sample": "M. R. Zakirova\n4-sinf\nInformatika va axborot \ntexnologiyalari\nUmumiy o‘rta ta’lim maktablari uchun darslik\nYangi nashr\nTaʼlimni rivojlantirish markazi huzuridagi\nIlmiy-metodik kengash tomonidan tavsiya etilgan\nToshkent – 2026"
+  },
+  {
+    "grade": 5,
+    "subject": "Matematika",
+    "slug": "5-sinf-matematika",
+    "pdf_path": "5-sinf/5-sinf 5-Sinf Matematika (1-qism).pdf",
+    "exists": true,
+    "size_mb": 12.83,
+    "page_count": 180,
+    "text_pages_count": 178,
+    "text_ratio": 0.989,
+    "total_chars": 105530,
+    "avg_chars_per_page": 586.3,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 5368,
+      "cyrillic_letters": 26,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [
+      6
+    ],
+    "first_sample": "Erik Chan Chun Ming\nAHA! MATEMATIKA \n5-sinf \nI qism\nUmumiy o‘rta ta’lim maktablari uchun darslik\n0‘zbekiston Respublikasi Maktabgacha va maktab ta’limi vazirligi \nnashrga tavsiya etgan\nMAKTABGACHA \nVA MAKTAB TA’LIMI \nVAZIRLIGI\nToshkent - 2024"
+  },
+  {
+    "grade": 5,
+    "subject": "Ona tili",
+    "slug": "5-sinf-ona-tili",
+    "pdf_path": "5-sinf/5-sinf 5-Sinf Ona tili (1-qism).pdf",
+    "exists": true,
+    "size_mb": 13.25,
+    "page_count": 150,
+    "text_pages_count": 144,
+    "text_ratio": 0.96,
+    "total_chars": 165010,
+    "avg_chars_per_page": 1100.1,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 8584,
+      "cyrillic_letters": 7,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 0,
+    "mundarija_found_on_pages": [
+      146
+    ],
+    "first_sample": "K.Mavlonova,\nS.Qo'Idosheva, N. Hakimova, M.Siddiqov\nOna tili\n5-sinf\n9 qism\nYangi nashr\nUmumiy o‘rta ta’lim maktablari uchun darslik\n0‘zbekiston Respublikasi Maktabgacha va maktab ta’limi vazirligi \nnashrga tavsiya etgan\nedutainment\nMAKTABGACHA\nVA MAKTAB TA’LIMI\nVAZIRLIGI\nToshkent-2024"
+  },
+  {
+    "grade": 5,
+    "subject": "Informatika",
+    "slug": "5-sinf-informatika",
+    "pdf_path": "5-sinf/5-sinf 5-Sinf Informatika va AT.pdf",
+    "exists": true,
+    "size_mb": 7.6,
+    "page_count": 176,
+    "text_pages_count": 176,
+    "text_ratio": 1.0,
+    "total_chars": 232237,
+    "avg_chars_per_page": 1319.5,
+    "extraction_status": "full_text",
+    "script_info": {
+      "script": "latin",
+      "latin_letters": 8927,
+      "cyrillic_letters": 0,
+      "weird_chars": 0
+    },
+    "embedded_toc_count": 9,
+    "mundarija_found_on_pages": [
+      4,
+      101
+    ],
+    "first_sample": "Victoria Ellis \nSarah Lawrey \nDoug Dickinson\nInformatika va \naxborot texnologiyalari\n5-sinf\nToshkent – 2023\nMAKTABGACHA \nVA MAKTAB TA’LIMI \nVAZIRLIGI"
+  }
+]

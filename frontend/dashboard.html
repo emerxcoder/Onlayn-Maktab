@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O‘quvchi kabineti — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="container" style="padding-bottom:48px;">
+    <section class="hero-dashboard" id="hero-section">
+      <div>
+        <span class="badge" style="background:rgba(255,255,255,0.18);color:#fff;margin-bottom:8px;" id="hero-grade-badge">
+          Yuklanmoqda...
+        </span>
+        <h1 style="margin:0;font-size:1.7rem;" id="hero-student-name">...</h1>
+        <div class="hero-user-meta" id="hero-student-meta"></div>
+      </div>
+
+      <div class="hero-progress-box" id="hero-progress-container">
+        <div id="hero-circle-slot"></div>
+        <div style="flex:1;min-width:170px;">
+          <div style="font-weight:700;font-size:0.96rem;margin-bottom:6px;" id="hero-progress-title">
+            Sinf o‘zlashtirilishi
+          </div>
+          <div class="progress-track" style="background:rgba(255,255,255,0.22);margin-bottom:8px;">
+            <div class="progress-fill" id="hero-linear-fill" style="width:0%;"></div>
+          </div>
+          <div style="font-size:0.81rem;color:rgba(255,255,255,0.88);" id="hero-progress-sub">
+            Faol fanlar o‘rtacha ko‘rsatkichi
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1–11-sinflar bo‘yicha ko‘rish tasmasi -->
+    <div style="margin-top:18px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+      <span style="font-size:0.86rem;font-weight:700;color:var(--text-secondary);">
+        Sinflar kesimida darsliklar (1–11-sinf):
+      </span>
+      <a href="/profile" style="font-size:0.84rem;color:var(--primary);font-weight:600;">
+        Doimiy sinfni o‘zgartirish →
+      </a>
+    </div>
+    <div class="grade-strip" id="grade-strip"></div>
+
+    <!-- 6–11-sinflar uchun "Tez orada" banneri -->
+    <div id="grade-coming-soon-banner" style="display:none;"></div>
+
+    <!-- Faol fanlar bo‘limi -->
+    <div id="active-subjects-wrap" style="display:none;">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="active-section-title">Faol fanlar</h2>
+          <div style="font-size:0.86rem;color:var(--text-muted);">
+            PDF darsliklar asosida to‘liq darslar, oraliq va yakuniy nazorat testlari mavjud fanlar
+          </div>
+        </div>
+        <span class="badge badge-success" id="active-count-badge"></span>
+      </div>
+      <div class="subjects-grid" id="active-subjects-grid"></div>
+    </div>
+
+    <!-- "Tez orada" fanlar bo‘limi -->
+    <div id="coming-soon-wrap" style="display:none;">
+      <div class="section-header" style="margin-top:32px;">
+        <div>
+          <h2 class="section-title" style="color:var(--text-secondary);" id="cs-section-title">«Tez orada» qo‘shiladigan fanlar</h2>
+          <div style="font-size:0.85rem;color:var(--text-muted);">
+            Ushbu fanlar umumiy sinf o‘zlashtirish foiziga kiritilmaydi
+          </div>
+        </div>
+        <span class="badge badge-neutral" id="cs-count-badge"></span>
+      </div>
+      <div class="subjects-grid" id="cs-subjects-grid"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      Online Maktab • Umumiy sinf o‘zlashtirilishi faqat faol fanlar o‘rtacha qiymati asosida hisoblanadi.
+    </div>
+  </footer>
+
+  <script src="/static/js/common.js"></script>
+  <script>
+    let currentUser = null;
+    let viewingGrade = null;
+
+    function renderGradeStrip(registeredGrade, selectedGrade) {
+      const strip = document.getElementById("grade-strip");
+      strip.innerHTML = "";
+      for (let g = 1; g <= 11; g++) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const isActive = g === selectedGrade;
+        const isComingSoon = g >= 6;
+        btn.className = `grade-pill ${isComingSoon ? "coming-soon-pill" : ""} ${isActive ? "active" : ""}`;
+        btn.textContent = g === registeredGrade ? `${g}-sinf ★` : `${g}-sinf`;
+        btn.title = g === registeredGrade ? "Sizning joriy sinfingiz" : `${g}-sinf fanlarini ko‘rish`;
+        btn.addEventListener("click", () => loadDashboard(g));
+        strip.appendChild(btn);
+      }
+    }
+
+    function renderActiveCard(subj) {
+      const card = document.createElement("div");
+      card.className = "subject-card";
+      let examBadgeClass = "badge-primary";
+      if (subj.final_passed) examBadgeClass = "badge-success";
+      else if (subj.final_unlocked) examBadgeClass = "badge-final";
+      else if (subj.passed_midterms > 0) examBadgeClass = "badge-midterm";
+
+      card.innerHTML = `
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="subject-icon" style="background:${OM.escapeHtml(subj.color)};">
+              ${OM.iconSvg(subj.icon)}
+            </div>
+            <div>
+              <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">${subj.grade_number}-SINF</div>
+              <h3 style="margin:2px 0 0;font-size:1.12rem;">${OM.escapeHtml(subj.name)}</h3>
+            </div>
+          </div>
+          <span class="badge badge-success" style="font-size:0.86rem;">${subj.mastery_percent}%</span>
+        </div>
+
+        <p style="margin:0;font-size:0.89rem;color:var(--text-secondary);min-height:40px;">
+          ${OM.escapeHtml(subj.description)}
+        </p>
+
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:0.83rem;font-weight:600;margin-bottom:6px;">
+            <span>📚 ${subj.completed_lessons} / ${subj.total_lessons} dars</span>
+            <span>Oraliq: ${subj.passed_midterms}/${subj.total_midterms}</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width:${subj.mastery_percent}%;"></div>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:4px;">
+          <span class="badge ${examBadgeClass}">${OM.escapeHtml(subj.exam_status_label)}</span>
+          <span style="font-size:0.86rem;font-weight:700;color:var(--primary);">Darsga kirish →</span>
+        </div>
+      `;
+      card.addEventListener("click", () => {
+        window.location.href = `/subject?id=${subj.id}`;
+      });
+      return card;
+    }
+
+    function renderComingSoonCard(subj) {
+      const card = document.createElement("div");
+      card.className = "subject-card coming-soon";
+      card.innerHTML = `
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="subject-icon">
+              ${OM.iconSvg("lock")}
+            </div>
+            <div>
+              <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">${subj.grade_number}-SINF</div>
+              <h3 style="margin:2px 0 0;font-size:1.06rem;color:#334155;">${OM.escapeHtml(subj.name)}</h3>
+            </div>
+          </div>
+          <span class="badge badge-neutral">🔒 Tez orada</span>
+        </div>
+        <p style="margin:0;font-size:0.88rem;color:var(--text-muted);">
+          ${OM.escapeHtml(subj.description)}
+        </p>
+      `;
+      card.addEventListener("click", () => {
+        OM.showComingSoonModal(subj.grade_number, subj.name, subj.description);
+      });
+      return card;
+    }
+
+    async function loadDashboard(gradeOverride = null) {
+      const url = gradeOverride ? `/api/dashboard?grade=${gradeOverride}` : "/api/dashboard";
+      const data = await OM.api(url);
+      currentUser = data.user;
+      viewingGrade = data.viewing_grade;
+
+      OM.renderNavbar("dashboard", currentUser);
+
+      const prof = currentUser.profile;
+      document.getElementById("hero-grade-badge").textContent =
+        `${prof.grade_number}-sinf o‘quvchisi • ${prof.region}`;
+      document.getElementById("hero-student-name").textContent = prof.full_name;
+      document.getElementById("hero-student-meta").innerHTML = `
+        <span>🏫 ${OM.escapeHtml(prof.school)}</span>
+        <span>•</span>
+        <span>👤 Login: ${OM.escapeHtml(currentUser.username)}</span>
+      `;
+
+      const displayPercent = data.overall_percent;
+      document.getElementById("hero-circle-slot").innerHTML = OM.renderCircleProgress(displayPercent, true);
+      document.getElementById("hero-progress-title").textContent =
+        `${viewingGrade}-sinf o‘zlashtirilishi: ${displayPercent}%`;
+      document.getElementById("hero-linear-fill").style.width = `${displayPercent}%`;
+      document.getElementById("hero-progress-sub").textContent = data.has_active_subjects
+        ? `${data.stats.completed_lessons}/${data.stats.total_lessons} dars • ${data.stats.passed_midterms}/${data.stats.total_midterms} oraliq nazorat`
+        : "Ushbu sinf darsliklari tez orada qo‘shiladi";
+
+      renderGradeStrip(data.registered_grade, viewingGrade);
+
+      const bannerEl = document.getElementById("grade-coming-soon-banner");
+      if (!data.has_active_subjects) {
+        bannerEl.style.display = "block";
+        bannerEl.innerHTML = `
+          <div class="coming-soon-banner">
+            <div style="width:48px;height:48px;border-radius:14px;background:var(--primary-soft);color:var(--primary);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              ${OM.iconSvg("lock")}
+            </div>
+            <div>
+              <span class="badge badge-primary" style="margin-bottom:6px;">${viewingGrade}-sinf • Tez orada</span>
+              <h3 style="margin:0 0 6px;font-size:1.15rem;">
+                Ushbu sinf darsliklari hozirda tayyorlanmoqda va tez orada qo‘shiladi
+              </h3>
+              <p style="margin:0;color:var(--text-secondary);font-size:0.92rem;">
+                Quyida ${viewingGrade}-sinf o‘quv rejasi bo‘yicha qo‘shilishi rejalashtirilgan asosiy maktab fanlari ro‘yxati bilan tanishishingiz mumkin. Hozirda 1–5-sinf faol darsliklaridan to‘liq foydalanish imkoniyati mavjud.
+              </p>
+            </div>
+          </div>
+        `;
+      } else {
+        bannerEl.style.display = "none";
+      }
+
+      const activeWrap = document.getElementById("active-subjects-wrap");
+      const activeGrid = document.getElementById("active-subjects-grid");
+      if (data.active_subjects.length > 0) {
+        activeWrap.style.display = "block";
+        document.getElementById("active-section-title").textContent = `${viewingGrade}-sinf faol fanlari`;
+        document.getElementById("active-count-badge").textContent = `${data.active_subjects.length} ta faol fan`;
+        activeGrid.innerHTML = "";
+        data.active_subjects.forEach((s) => activeGrid.appendChild(renderActiveCard(s)));
+      } else {
+        activeWrap.style.display = "none";
+      }
+
+      const csWrap = document.getElementById("coming-soon-wrap");
+      const csGrid = document.getElementById("cs-subjects-grid");
+      if (data.coming_soon_subjects.length > 0) {
+        csWrap.style.display = "block";
+        document.getElementById("cs-section-title").textContent =
+          `${viewingGrade}-sinf «Tez orada» fanlari`;
+        document.getElementById("cs-count-badge").textContent = `${data.coming_soon_subjects.length} ta fan`;
+        csGrid.innerHTML = "";
+        data.coming_soon_subjects.forEach((s) => csGrid.appendChild(renderComingSoonCard(s)));
+      } else {
+        csWrap.style.display = "none";
+      }
+    }
+
+    (async () => {
+      const auth = await OM.requireAuth({ requireOnboarded: true });
+      if (!auth) return;
+      const params = new URLSearchParams(window.location.search);
+      const gParam = params.get("grade") ? Number(params.get("grade")) : null;
+      await loadDashboard(gParam);
+    })();
+  </script>
+</body>
+</html>

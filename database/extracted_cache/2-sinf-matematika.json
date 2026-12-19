@@ -1,0 +1,987 @@
+{
+  "grade": 2,
+  "subject": "Matematika",
+  "slug": "2-sinf-matematika",
+  "pdf_path": "2-sinf/Matematika 2-sinf.pdf",
+  "size_mb": 106.95,
+  "page_count": 192,
+  "text_pages_count": 186,
+  "total_chars": 96620,
+  "avg_chars_per_page": 503.2,
+  "extraction_status": "full_text",
+  "script_info": {
+    "script": "latin",
+    "latin_letters": 3620,
+    "cyrillic_letters": 0,
+    "weird_chars": 0
+  },
+  "embedded_toc": [],
+  "mundarija_pages": [
+    {
+      "page": 3,
+      "text": "MUNDARIJA\n1-SINFDA O‘TILGANLARNI TAKRORLASH.............5\n1-BOB. \n100 ICHIDA QO‘SHISH...................................................12\n2-BOB. \n100 ICHIDA AYIRISH.......................................................32\n3-BOB. \nGEOMETRIK SHAKLLAR...............................................52\n4-BOB. \nSONLARNI KO‘PAYTIRISH............................................68\n5-BOB. \nSONLARNI BO‘LISH........................................................88\n6-BOB. SONLI VA \nHARFLI IFODALAR. TENGLAMALAR.......................117\n7-BOB.\nBUTUNNING BO‘LAKLARI. VAQT..............................140\n8-BOB. \nMA’LUMOTLAR BILAN ISHLASH...............................162\nTAKRORLASH....................................................................175\nQIZIQARLI VA MANTIQIY TOPSHIRIQLAR............186\n@edurtm_uz"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "chars": 189,
+      "text": "4\n2\nMATEMATIKA\n0\n9\n5\nToshkent – 2021\n1\nUmumiy o‘rta ta’lim maktablarining\n2-sinfi uchun darslik\nO‘zbekiston Respublikasi \nXalq ta’limi vazirligi\nnashrga tavsiya etgan\nYangi nashr\n@edurtm_uz"
+    },
+    {
+      "page": 2,
+      "chars": 1136,
+      "text": "ISBN 978-9943-7299-9-5\n© Respublika ta’lim markazi, 2021\nUO‘K 51(075.3) \nKBK 51ya71\nJ 87 \nTuzuvchilar:\nLolaxon O‘rinboyeva, Shuxrat Ismailov, \nNigora Ruzikulova, Umid Raxmonov, Mamanazar Jumayev, \nNodira Ismailova, Nazimaxanum Usmanova \nXalqaro ekspert:\nMarcelo Staricoff\nTaqrizchilar:\nI. Tillaboyev – Farg‘ona viloyati O‘zbekiston tumanidagi \n65-IDUMIning oliy toifali matematika fani o‘qituvchisi;\nM. Azizova – Toshkent shahri Mirzo Ulug‘bek tumanidagi \n208-maktabning boshlang‘ich sinf o‘qituvchisi.\nMatematika 2-sinf [Matn]: darslik / L.O‘rinboyeva [va boshq.]. – Toshkent: \nRespublika ta’lim markazi, 2021. – 192 b.\nUNICEFning O‘zbekistondagi vakolatxonasi \nbilan hamkorlikda tayyorlandi.\nO‘zbekiston Respublikasi Fanlar akademiyasi V.I. Romanovskiy nomidagi \nmatematika instituti xulosasi asosida takomillashtirildi.\nOriginal maket va dizayn konsepsiyasi \nRespublika ta’lim markazi tomonidan ishlandi.\nRespublika maqsadli kitob jamg‘armasi mablag‘lari hisobidan chop etildi.\n— og‘zaki bajaramiz\n— yozma bajaramiz\n— birga bajaramiz\n— aqlni charxlaymiz\n— taqqoslaymiz\n— amaliy topshiriq\n— uyda bajaramiz\nSHARTLI BELGILAR:\n@edurtm_uz"
+    },
+    {
+      "page": 3,
+      "chars": 807,
+      "text": "MUNDARIJA\n1-SINFDA O‘TILGANLARNI TAKRORLASH.............5\n1-BOB. \n100 ICHIDA QO‘SHISH...................................................12\n2-BOB. \n100 ICHIDA AYIRISH.......................................................32\n3-BOB. \nGEOMETRIK SHAKLLAR...............................................52\n4-BOB. \nSONLARNI KO‘PAYTIRISH............................................68\n5-BOB. \nSONLARNI BO‘LISH........................................................88\n6-BOB. SONLI VA \nHARFLI IFODALAR. TENGLAMALAR.......................117\n7-BOB.\nBUTUNNING BO‘LAKLARI. VAQT..............................140\n8-BOB. \nMA’LUMOTLAR BILAN ISHLASH...............................162\nTAKRORLASH....................................................................175\nQIZIQARLI VA MANTIQIY TOPSHIRIQLAR............186\n@edurtm_uz"
+    },
+    {
+      "page": 4,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 5,
+      "chars": 44,
+      "text": "1-SINFDA O‘TILGANLARNI TAKRORLASH\n@edurtm_uz"
+    },
+    {
+      "page": 6,
+      "chars": 441,
+      "text": "4\n6\n8\n0\n3\n6\n100 ichida qo‘shish va ayirish \n1-dars\n1. Hisoblashni tushuntiramiz.\n2. Bo‘laklab hisoblaymiz.\n3. Nechta o‘yinchoq qoldi?\n30 + 20 = ?\n30 + 40 + 20 =\n20 + 30 + 40\n90 −10 −40\n90 −40 −10 =\n?\n?\n?\n?\n50 −20 = ?\n50 −30 = ?\n10 20 30\n40\n50\n0 \n30\n20\n30\n+ 20\n50\n− 20\n50\n− 30\nBor edi\nKeltirildi \nSotildi \nQoldi \n40 ta\n30 ta \n50 ta\n?\n4. 1 dan 30 gacha bo‘lgan sonlar ichida nechta toq \nson bor? 1 dan 41 gacha bo‘lgan sonlarda-chi?\n@edurtm_uz"
+    },
+    {
+      "page": 7,
+      "chars": 456,
+      "text": "4\n6\n8\n0\n3\n7\n6. Hisoblaymiz. \n10\n20\n30\n40\n50\n60\n20 + 10 20 −10 40 + 20 40 −40 50 + 50\n100 ichida qo‘shish va ayirish \n2-dars\n2. Natijalarni taqqoslaymiz.\n4. Namunaga ko‘ra davom ettiramiz.\n18\n47\n49\n77\n4\n?\n8\n?\n14\n7\n?\n71\n25\n− 3\n21\n+ 6\n21 + 6 = ?\n25 −3 = ?\n48 − 8 \n 25 + 3 \n84 + 2 \n 88 − 2\n3. Berilgan o‘lchamdagi kesmalarni chizamiz.\n5. Bo‘sh kataklarga mos sonlarni yozamiz.\n + \n = 80\n − \n = 20\n1. Hisoblashni tushuntiramiz.\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n@edurtm_uz"
+    },
+    {
+      "page": 8,
+      "chars": 424,
+      "text": "4\n6\n8\n0\n3\n8\n5. Hisoblaymiz. \n14 cm + 5 cm\n43 cm + 6 cm\n81 cm + 7 cm\n34 cm − 4 cm\n57 cm − 2 cm\n99 cm − 9 cm\nYig‘indi va ayirmani topish\n3-dars\n1. Hisoblashni tushuntiramiz.\n19 + 30 =\n38 − 30 =\n19\n10\n10\n10\n39\n29\n49\n10\n10\n10\n8\n28\n18\n38\n2. Hisoblaymiz.\n46+3=40+(6+3)=\n46+30=(40+30)+6=\n40 6\n70 6\n76−3=70+(6−3)=\n76−30=(70−30)+6=\n3. Behilar soni olmalar sonidan nechta kam?\n4. Ketma-ketlikni davom ettiramiz.\n?\n?\n − \n = \n@edurtm_uz"
+    },
+    {
+      "page": 9,
+      "chars": 411,
+      "text": "4\n6\n8\n0\n3\n9\n25\n− 11\n22\n+ 12\n5. Qaysi sonlar tushirib qoldirilgan?\n6. Bo‘sh kataklarni to‘ldiramiz.\n15\n20\n25\n40\n + 4 = 14 + 10\n11 + 20 = 11 + \n24 + \n = 40 + 4\n41 + 30 = \n + 51\nYig‘indi va ayirmani topish\n4-dars\n1. Hisoblashni tushuntiramiz.\n52\n+\n=\n45\n?\n2. Yulduzchalar o‘rniga mos sonlarni qo‘yamiz.\n7*\n− 2*\n57\n*9\n− 2*\n58\n3*\n+ *4\n67\n*1\n− 20\n31\n3*\n+ 45\n76\n26\n+ 3*\n58\no‘nlik\no‘nlik\n5\n4\n2\n5\nbirlik\nbirlik\n@edurtm_uz"
+    },
+    {
+      "page": 10,
+      "chars": 396,
+      "text": "4\n6\n8\n0\n3\n10\n3. Nechta shirinlik qoldi?\n4. Qaysi bir xonali ikkita sonning yig‘indisi 18 ga \nteng? Qaysi turli bir xonali ikkita sonning yig‘indisi 17 \nga teng?\n5. Xatolikni topamiz.\nTWIN TURBO\n6. Hisoblaymiz.\nGeometrik shakllar va \no‘lchashlarga doir masalalar\n5-dars\n45\n+ 32\n34\n+ 35\n61\n+ 13\n28\n+ 71\n54\n− 10\n87\n− 50\n78\n− 35\n95\n− 53\n1. Rasmdagi shakllar nechtadan?\n– ? ta\n– ? ta\n– ? ta\n@edurtm_uz"
+    },
+    {
+      "page": 11,
+      "chars": 322,
+      "text": "4\n6\n8\n0\n3\n11\n2. Qarichlab o‘lchaymiz.\n3. Natijalarni taqqoslaymiz.\n10 + 40 \n 50 − 30 \n21 + 8 \n 8 + 21 \n46 + 13 \n 62 − 51\n89 − 77 \n 56 + 12\n4. Rasm asosida narsalar uzunligini topamiz va\n yozamiz. \n5. Bir xil shakldagi sonlar yig‘indisi va ayirmasini \ntopamiz.\nNamuna: \n12 + 35 = 47\n35 −12 = 23\n12\n47\n31\n33\n64\n35\n@edurtm_uz"
+    },
+    {
+      "page": 12,
+      "chars": 36,
+      "text": "100 ICHIDA QO‘SHISH\n1-BOB\n@edurtm_uz"
+    },
+    {
+      "page": 13,
+      "chars": 467,
+      "text": "4\n6\n8\n0\n3\n13\nSonlar nuri\n1-dars\n1. Eslaymiz: nurda sonlarni joylashtiramiz. Sonlar \nnuri hosil bo‘ladi.\nQalamlar soni nechtadan ortib borayapti? Tushun­tiramiz.\n2. Sonlar nurida qaysi sonlar tushirib qoldirilgan? \n3. Tikuvchi 54 metr ma­\ntoning 12 metridan liboslar \ntikdi. Necha metr mato \nqoldi?\n71\n70\n72\n73\n74\n75\n76\n77\n78\n79\n80\n10\n20\n40\n30\n50\n60\n80\n70\n100\n90\n0\n3\n4. Harflarda qanday sonlar yashirilgan? Kim tez to­\npadi?\n0\n3\nE\nA\n4\nF\nB\nD\nH\n8\nM\nK\n24\n4\nL\nN\n@edurtm_uz"
+    },
+    {
+      "page": 14,
+      "chars": 436,
+      "text": "4\n6\n8\n0\n3\n14\n5. Sonlar nurini chizamiz. Bo‘sh kataklarga mos son­\nlarni yozamiz.\nSonlar nuri\n2-dars\n1. Chizmalar asosida hisoblaymiz.\n 0 + 3 = ? 4 + 1 = ? 8 −2 = ? 9 + 3 = ? \n2. Bo‘sh kataklarga mos sonlarni qo‘yamiz.\n3. Ifodalar tuzib, qiymatlarini topamiz. \n+\n= 23 \n+\n= 54 \n12 33 21 11 44\n2\n4\n8\n15\n20\n30\n1\n0\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n+ 3\n+ 3\n– 2\n+ 1\n+ 2\n– 2\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n40 – 10\n0\n26\n+ 21\n0\n47\n– 21\n@edurtm_uz"
+    },
+    {
+      "page": 15,
+      "chars": 432,
+      "text": "4\n6\n8\n0\n3\n15\n34 + 21\n4. Berilgan nuqta orqali \nyana \nbitta \nto‘g‘ri \nchiziq \no‘tka­zilsa, nechta nur hosil \nbo‘ladi?\n5. Hisoblaymiz va sonlar nurida ifodalaymiz.\n30 34\n40\n50\n55\n60\n70\n80\n72 + 5\n56 − 22\n93 − 41\nIkki xonali sonlar\n3-dars\n1. Sonlarda nechta o‘nlik va nechta birlik bor?\n2. Namuna asosida mos sonlarni yozamiz. \nO‘nlik\nBirlik\n63\n60\n3\n63 birlik\n__ o‘nlik ___ birlik\n37\n46\no‘nlik+\nbirlik=37\no‘nlik+\nbirlik=46\n31\n@edurtm_uz"
+    },
+    {
+      "page": 16,
+      "chars": 533,
+      "text": "4\n6\n8\n0\n3\n16\n3. Xonqizi binafshagacha yana necha santimetr yurishi \nkerak?\n4. Namunaga asosan keyingi sonlarni yozamiz.\n5. Berilgan sonlarni o‘nlik va birliklarga ajratamiz.\nNamuna: 13 = 1 ta o‘nlik + 3 ta birlik\n78 = 󠄀\n ta o‘nlik + 󠄀\n ta birlik\n30 = 󠄀\n ta o‘nlik + 󠄀\n ta birlik\n44 = 󠄀\n ta o‘nlik + 󠄀\n ta birlik\n60 = 󠄀\n ta o‘nlik + 󠄀\n ta birlik\nIkki xonali sonlar\n4-dars\n1. Sonni xona qo‘shiluvchilari yig‘indisi ko‘rinishida \ntasvirlaymiz:\n56 = 50 + \n56 = \n + 6\n56 = \n + \n15 cm\n5 cm\n18\n9\n9\n20\n10\n10\n11\n48\n40\n8\n48 = 40 + 8\n@edurtm_uz"
+    },
+    {
+      "page": 17,
+      "chars": 444,
+      "text": "4\n6\n8\n0\n3\n17\n2. Namuna asosida mos sonlarni yozamiz.\nNamuna: 64 = 60 + 4 \n4. Tenglik to‘g‘ri bo‘lishi uchun yana nechta qush kerak? \n3. Bo‘sh joylarga qanday shakllar mos?\n?\n5. Sonlarni xona qo‘shiluvchilari yig‘indisi ko‘rinishida \nyozamiz.\n22 = \n + \n45 = \n + \n76 = \n + \n79 = \n + \n83 = \n + \n92 = \n + \n100 ichida sonlarni xonadan \no‘tib qo‘shish usullari \n5-dars\n1. Hisoblash qanday bajarilgan?\n35 + 5 = \n \n5 + 5 = \n \n10 + 30 = \n30\n5\n@edurtm_uz"
+    },
+    {
+      "page": 18,
+      "chars": 422,
+      "text": "4\n6\n8\n0\n3\n18\n4. 3 ta sariq koptokcha massasi nechta qizil koptok­\ncha massasiga teng?\n39 + 1\n67 + 3 \n82 + 8 \n71 + 9 \n66 + 4 \n45 + 5 \n5. Hisoblaymiz.\n2. Hisoblaymiz. \n62 + 8 = 74 + 6 = 81 + 9 = 37 + 3 = \n2\n3. Shaklda nechta \nuchburchak bor? \n100 ichida sonlarni xonadan \no‘tib qo‘shish usullari \n6-dars\n1. Hisoblash qanday bajarilgan?\n?\no‘nlik\nbirlik\n+\n2\n5\n5\no‘nlik\nbirlik\no‘nlik\nbirlik\n+\n2\n5\n5\n0\n0\n+\n2\n1\n1\n3\n5\n5\n@edurtm_uz"
+    },
+    {
+      "page": 19,
+      "chars": 415,
+      "text": "4\n6\n8\n0\n3\n19\n2. Hisoblaymiz. \n25\n+ 5\n44\n+ 6\n61\n+ 9\n58\n+ 2\n73\n+ 7\n3. Jami necha kilogramm sabzavot sarflangan? \n4. Pastdagi shakllar yuqoridagi qaysi shakllardan ­\nya­salgan? \n5. Qaysi juftlikdagi sonlar yig‘indisi o‘zaro teng?\n27\n3\n48\n2\n6\n54\n4\n46\n81\n9\n20 kg\n5 kg\n? kg\n5 kg\n100 ichida sonlarni xonadan \no‘tib qo‘shish usullari\n7-dars\n1. Hisoblashlarni tushuntiramiz.\n35 + 8 = \n \n5 + 8 = \n \n13 + 30 = \n30\n5\n@edurtm_uz"
+    },
+    {
+      "page": 20,
+      "chars": 587,
+      "text": "4\n6\n8\n0\n3\n20\n3. Iroda “Matematik bellashuv”­da \n14 ta misol va 8 ta masala yechdi. \nUlardan ikkitasini yechishda xatoga \nyo‘l qo‘ygan bo‘lsa, u nechta top­\nshiriqni to‘g‘ri bajargan? \n2. Hisoblaymiz. \n28 + 3 71 + 9 54 + 7 69 + 4 87 + 7\n÷\n×\n+\n−\n14\n2\n8\n?\n?\n4. Mevalar o‘rnidagi mos sonlarni topamiz va natijalarni \nhisoblaymiz.\n66\n?\n?\n?\n5\n52\n98\n9\n61\n9\n2\n83\n100 ichida sonlarni xonadan \no‘tib qo‘shish usullari \n8-dars\n1. 1 ta sariq koptokcha \nmassasi nechta qizil \nkoptok­cha massasiga \nteng?\n+\n= 12\n= 16\n= 20\n+\n+\n+\n+\n= ?\n3 +\n+\n–\n= 7\n= 15 –\n= 1 +\n= ?\n5. Yig‘indilarni topamiz.\n?\n@edurtm_uz"
+    },
+    {
+      "page": 21,
+      "chars": 482,
+      "text": "4\n6\n8\n0\n3\n21\n2. 27 ga 8 ni qo‘shamiz:\n3. Hisoblaymiz. \n27\n+ 3\n48\n+ 9\n58\n+ 4\n64\n+ 7\n67\n+ 5\n4. Jami yo‘lovchilar nechta? \n.\no‘nlik\nbirlik\no‘nlik\nbirlik\n27 + 8 = 35\n2\n7 birlik + 8 birlik = 15 birlik\n1 o‘nlik + 2 o‘nlik = 3 o‘nlik\n1 o‘nlikni o‘nliklar \nxonasiga ko‘chiramiz\n+\n7\n8\no‘nlik\nbirlik\n2\n1\n+\n7\n8\n15\no‘nlik\nbirlik\n2\n+\n7\n8\n5\n3\n1\n21 nafar\n23 nafar\n22 nafar\n5. Varaqni buk­lash orqali \nsimmetriya o‘qini ko‘r­sa­\ntamiz.\n67\n+ 3\n45\n+ 5\n82\n+ 8\n79\n+ 1\n90\n+ 10\n6. Hisoblaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 22,
+      "chars": 522,
+      "text": "4\n6\n8\n0\n3\n22\n100 ichida sonlarni xonadan\no‘tib qo‘shish usullari (takrorlash)\n9-dars\n1. O‘rin almashtirish xossasidan foydalanib hisoblaymiz.\n39\n+ 3\n42\n3\n+ 39\n42\n6\n+ 48\n7\n+ 49\n7\n+ 75\n9\n+ 82\n2. Kompyuterlar nout­\nbuk­lardan nechta ko‘p? \n3. Tasmalarning qaysi biri eng qisqa? Qaysi biri uzun­\nroq, qisqaroq? \n4. Katakchalar o‘rniga sonlar yozamiz va hisoblaymiz.\n(\n + \n) + 7 = 14\n7 − (\n + \n) = 2\n2\n4\n3\n5\n6\n21\n+ 68\n8\n+ 24\n9\n+ 42\n57\n− 36\n59\n− 44\n89\n− 54\n5. Hisoblaymiz.\n– 27 ta\n– 69 ta\n? ta ko‘p\nNozima\nLola\nNodira\n@edurtm_uz"
+    },
+    {
+      "page": 23,
+      "chars": 479,
+      "text": "4\n6\n8\n0\n3\n23\n15 kg\n5 kg\n5 kg\n100 ichida sonlarni xonadan \no‘tib qo‘shish usullari\n10-dars\n1. Hisoblashlar qanday bajarilgan?\n=\n+\n28\n12\n40\n28 + 12 = \n \n20 + 10 = \n \n8 + 2 = \n30 + 10 = \n20\n10\n8\n2\n2. Hisoblaymiz.\n4. Uchta idishda \njami necha kilogramm \nasal bor?\n? kg\n3. Tarozi pallasiga nechta olma, banan va anor qo‘yish \nkerak?\n35 + 15 62 + 28 79 + 21 83 + 17\n5. Bo‘sh kataklarga mos sonlarni yozamiz. \n42 + \n > 69 \n89 − \n < 53 \n21 42 36 27 26 51\n?\n1 kg\n1 kg\n1 kg\n1 kg\n@edurtm_uz"
+    },
+    {
+      "page": 24,
+      "chars": 476,
+      "text": "4\n6\n8\n0\n3\n24\n100 ichida sonlarni xonadan \no‘tib qo‘shish usullari\n11-dars\n1. Hisoblashlar qanday bajarilgan?\n4. Qovun, tarvuz va tarozi toshi \nbirgalikda 22 kg. Tarvuz 11 kg, \nqovun 9 kg bo‘lsa, tarozidagi \ntoshning massasini topamiz.\n2. Hisoblaymiz.\n45\n+ 15\n67\n+ 23\n82\n+ 18\n79\n+ 21\n3. Geometrik shakllar nechtadan?\n?\n1\n5. Hisoblaymiz.\n20\n+ 60\n64\n+ 16\n35\n+ 35\n28\n+ 72\n42\n+ 18\n11\n+ 89\no‘nlik\nbirlik\n+\n2\n1\n1\n1\n9\no‘nlik\nbirlik\no‘nlik\nbirlik\n+\n2\n1\n9\n0\n0\n+\n2\n1\n1\n4\n1\n9\n1\n@edurtm_uz"
+    },
+    {
+      "page": 25,
+      "chars": 445,
+      "text": "4\n6\n8\n0\n3\n25\n100 ichida sonlarni xonadan \no‘tib qo‘shish usullari\n12-dars\n26\n28\n?\n1. Hisoblashlar qanday bajarilgan?\n2. Sonlarni o‘nlik va birliklarga ajratib hisoblaymiz.\n3. Har bir parrandaning massasini topamiz.\n44 + 17 63 + 19 78 + 13\n26 + 28 = \n \n20 + 20 = \n \n6 + 8 = \n40 + 14 = \n20\n20\n6\n8\n1\n2\n5\n2\n2\n2\n5\n4. Taqqoslaymiz.\n37 + 19 \n 62 53 − 22 \n 71 84 \n 92 − 31 \n5. Shakllar asosida ifodalar tuzib, hisoblaymiz.\n + \n = \n + \n = \n+\n+\n@edurtm_uz"
+    },
+    {
+      "page": 26,
+      "chars": 613,
+      "text": "4\n6\n8\n0\n3\n26\n100 ichida sonlarni xonadan \no‘tib qo‘shish usullari\n13-dars\n1. Hisoblashni tushuntiramiz.\n8 birlik + 7 birlik = \n15 birlik\n1 o‘nlik + 4 o‘nlik + \n2 o‘nlik = 7 o‘nlik\n1 o‘nlikni \no‘nliklar \nxonasiga \nko‘chiramiz.\no‘nlik\nbirlik\no‘nlik\nbirlik\n4 8\n+ 2 7\n \n1\no‘nlik\nbirlik\n4 8\n+ 2 7\n 5\n1\no‘nlik\nbirlik\n4 8\n+ 2 7\n7 5\n2. Hisoblaymiz.\n85\n+ 9\n42\n+ 29\n6\n+ 67\n33\n+ 57\n28\n+ 17\n67\n+ 15\n3. Qaysi ifodaning qiymati 74 ga teng?\n25 + 33 31 + 19 28 + 48 36 + 38\n5. Hisoblaymiz.\n4. Bir kunda qancha shakar sotilgan? \ntushgacha – 42 kg\ntushdan keyin – 19 kg\n7\n+ 78\n35\n+ 25\n68\n+ 9\n36\n+ 36\n29\n+ 32\n57\n+ 19\n? kg\n@edurtm_uz"
+    },
+    {
+      "page": 27,
+      "chars": 536,
+      "text": "4\n6\n8\n0\n3\n27\n4. Qaysi shakllarning 4 ta tomoni bor?\n5. Noma’lum qo‘shiluvchilarni topamiz.\n16\n+ *5\n31\n19\n+ 1*\n32\n34\n+ *8\n52\n*6\n+ 28\n44\n1*\n+ 43\n62\n6. Hisoblaymiz.\n100 ichida sonlarni xonadan o‘tib \nqo‘shish usullari (takrorlash)\n14-dars\n1. Tenglik to‘g‘ri bo‘lishi uchun bo‘sh kataklarga mos \nsonlarni yozamiz.\n2. Natijalarni topamiz.\n98 − 10 = 58 + \n19 + 39 = \n − 2\n3. Samokat va\nvelosipedlar jami\nnechta?\n– ?, 18 ta kam\n– 54 ta\n– ? ta \n23\n+ 17\n40\n40\n+ 39\n38\n+ 25\n+ 19\n56\n+ 35\n+ 7\n15\n+ 35\n50\n50\n+ 48\n38\n+ 27\n+ 25\n43\n+ 29\n+ 19\n@edurtm_uz"
+    },
+    {
+      "page": 28,
+      "chars": 472,
+      "text": "4\n6\n8\n0\n3\n28\nQo‘shishga doir masalalar\n15-dars\n1. Jami jihozlar nechta?\n3. Uchinchi chavandoz necha kun sayohat qilgan?\n1-chavandoz – 19 kun\n2-chavandoz – ?, 6 kun ortiq\n3-chavandoz – ?, 5 kun kam\n4. Hisoblaymiz.\n30\n+\n+\n=\n?\n+\n+\n=\n18\n+\n+\n=\n2\n−\n=\n2. Hisoblaymiz va natijalarni taqqoslaymiz.\n31 + 57 \n 62 − 52 \n47 + 13 \n 38 + 22\n37 − 27 \n 48 − 17\n91 − 51 \n 36 + 44\n5. Stullar soni nechta? Jami stol va stullar-chi?\n27 ta\n? ta\n?\n27 ta ortiq\n32 ta\n? ta\n? \n19 ta ko‘p\n@edurtm_uz"
+    },
+    {
+      "page": 29,
+      "chars": 476,
+      "text": "4\n6\n8\n0\n3\n29\nQo‘shishga doir masalalar\n16-dars\nBor edi\nSotildi\nQoldi\n78 kg\n49 kg\n?\n78 kg\n? kg\n29 kg\n? kg\n49 kg\n29 kg\n1. Jadval yordamida noma’lumlarni topamiz.\n3. Anvar va Nodira 1 daqiqada jami nechta so‘z o‘qigan?\n34 ta so‘z\n?\n?, 18 ta ko‘p so‘z\nAnvar\nNodira\n2. Hisoblaymiz va natijalarni taqqoslaymiz.\n64 − (40 + 14) 87 − 87\n48 + 30 30 + (99 − 50)\n4. Jadvalni chizamiz va rasm asosida uni to‘ldiramiz.\nYashil\nQizil\nSiyohrang\nJami\nKatta\nKichik\nJami\nRangi\nO‘lchami\n@edurtm_uz"
+    },
+    {
+      "page": 30,
+      "chars": 429,
+      "text": "4\n6\n8\n0\n3\n30\nQo‘shishga doir masalalar\n17-dars\n1. Jadval yordamida noma’lumlarni topamiz.\n2. Hisoblaymiz va natijalarni taqqoslaymiz.\n67 − 40 + 32 52 + 28\n69 − 68 (29 + 48) − 76\n4. Ifodalar tuzamiz.\n+ 28\n37\n− 42\n75\n3. Shakllarni davom ettiramiz va chizamiz.\n5. Hisoblaymiz.\n53 + 8\n36 + 27\n6 + 87\n44 + 38\n55 + 35\n88 + 12\nBor edi\nOlib kelindi\nJami\n42 ta tuvakda gul\n45 ta\n? ta\n? ta\n45 ta \n87 ta\n42 ta\n? ta\n87 ta \n?\n?\n?\n?\n@edurtm_uz"
+    },
+    {
+      "page": 31,
+      "chars": 493,
+      "text": "4\n6\n8\n0\n3\n31\nQo‘shishga doir masalalar \n(takrorlash)\n18-dars\n1. Ifodalarning qiymatini topamiz.\n2. Jami necha nafar o‘quvchi muzeyga borgan?\n29\n+ 6\n5\n+ 48\n67\n+ 4\n3\n+ 48\n4\n+ 77\n4. Namuna asosida jadvalni to‘ldiramiz.\n6. Hisoblaymiz.\n15 + 65 62 + 19 47 + 13 54 + 9\n5. Namuna asosida ikkinchi shaklga mos keluvchi \nshaklni chizamiz.\n?\n3. Qaysi ifodaning qiymati 31 dan katta?\n58 − 42 51 − 21 64 − 21 74 − 51\n+\n3\n15\n38\n53\n27\n27 + 3 = 30\n46\n27 nafar\n?, 8 nafar ko‘p\n? nafar\n1-sinf\n2-sinf\n@edurtm_uz"
+    },
+    {
+      "page": 32,
+      "chars": 35,
+      "text": "100 ICHIDA AYIRISH\n2-BOB\n@edurtm_uz"
+    },
+    {
+      "page": 33,
+      "chars": 520,
+      "text": "4\n6\n8\n0\n3\n33\n100 ichida sonlarni xonadan \no‘tib ayirish usullari\n1-dars\n1. Hisoblashlarni tushuntiramiz.\n2. Hisoblaymiz.\n30 − 7\n50 − 8\n60 − 2\n80 − 5\n3. Qaysi geometrik \nshakl ko‘p?\n5. Dars jadvali asosida berilgan fanlarning haftada \nnecha marta bo‘lishini topamiz.\nFan\nMate­matika Musiqa\nIngliz tili\nJami\nBir haftada\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n30 − 8\n30 − 8 = \n \n10 − 8 = \n \n20 + \n = \n20\n10\n6. Hisoblaymiz.\n20 − 4\n50 − 3\n40 − 8\n70 − 1\n4. Bo‘sh kataklarga mos sonlarni yozamiz. \n − \n = \n − \n31 45 69 83 \n@edurtm_uz"
+    },
+    {
+      "page": 34,
+      "chars": 476,
+      "text": "4\n6\n8\n0\n3\n34\n100 ichida sonlarni xonadan \no‘tib ayirish usullari\n2-dars\n1. Hisoblashni tushuntiramiz.\n4 0\n− 5\n \no‘nlik\no‘nlik\no‘nlik\no‘nlik\nbirlik\nbirlik\nbirlik\nbirlik\n3\n10\n4 0\n− 5\n \n3\n10\n4 0\n− 5\n 5\n3\n10\n4 0\n− 5\n3 5\n2. Hisoblaymiz.\n20\n− 7\n50\n− 1\n60\n− 8\n90\n− 2\n90\n− 5\n3. Simmetrik shakllarni yasaymiz.\n4. Ifodalar tuzamiz va qiymatini topamiz.\n50 bilan 8 ning ayirmasi; 70 bilan 5 ning ayirmasi;\n80 bilan 1 ning ayirmasi.\n50 − 4 70 − 7 90 − 3 100 − 7\n5. Hisoblaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 35,
+      "chars": 490,
+      "text": "4\n6\n8\n0\n3\n35\n100 ichida sonlarni xonadan \no‘tib ayirish usullari\n3-dars\n1. Hisoblashni tushuntiramiz.\n40\n31\n65\n42\n37\n28\n−7\n+4\n4. Eng qisqa g‘altak \nipning uzunligi necha \nmetr? \n2. Ifodalar tuzamiz va qiymatini topamiz.\n3. Simmetriya o‘qi shaklning qaysi burchaklari orqali \no‘tmaydi?\n43\n44\n46\n47\n48\n49\n50\n51\n52\n53\n8\n–\n53 − 8 = \n \n53 − 3 = \n \n50 − \n = \n3\n5\n53 − 8 = \n \n13 − 8 = \n \n40 + \n = \n40\n13\n5. Hisoblaymiz.\n41 − 8\n51 − 3\n52 − 4\n74 − 6\n– 98 m\n– ?, 19 m qisqa\n– ?, 19 m qisqa\n@edurtm_uz"
+    },
+    {
+      "page": 36,
+      "chars": 566,
+      "text": "4\n6\n8\n0\n3\n36\n100 ichida sonlarni xonadan \no‘tib ayirish usullari\n4-dars\n1. Hisoblashni tushuntiramiz.\n1 o‘nlik 10 ta\nbirlikka teng\n10 birlik + 3 birlik \n= 13 birlik\n13 birlik − 9 birlik \n= 4 birlik\no‘nlik\nbirlik\n2 3\n− 9\n \n23\n9\n−\n= 14\no‘nlik\nbirlik\no‘nlik\nbirlik\no‘nlik\nbirlik\no‘nlik\nbirlik\n2 3\n− 9\n1 4 \n1\n13\no‘nlik\nbirlik\n2 3\n− 9\n1 4 \n1\n13\n2. Hisoblaymiz.\n21\n− 4\n35\n− 8\n51\n− 7\n74\n− 9\n81\n− 3\n93\n− 3\n3. Rasmda nechta geo­\nmetrik shakl bor? To‘g‘ri \nburchaklarni topamiz.\n4. Ifoda tuzamiz va qiymatini topamiz.\nNamuna:\n26 + 3 − 4 = 25\n26\n61\n56\n74\n+3\n−4\n+4\n−3\n@edurtm_uz"
+    },
+    {
+      "page": 37,
+      "chars": 410,
+      "text": "4\n6\n8\n0\n3\n37\n32\n− 32\n41\n− 3\n65\n− 7\n62\n− 3\n92\n− 81\n100 ichida sonlarni xonadan \no‘tib ayirish usullari (takrorlash) \n5-dars\n30\n− *\n22\n50\n− *\n43\n**\n− 20\n70\n5*\n− 3\n49\n7*\n− 9\n62\n**\n− 5\n80\nNomi\nJami\nSoni\n5. Hisoblaymiz.\n1. Hisoblaymiz.\n3. O‘chirg‘ichlar ruchkalardan nechta ko‘p? Lupa va \nruchkalar o‘chirg‘ichlardan nechta ko‘p?\n2. Hisoblaymiz.\n37\n–\n50\n– 8\n9\n4. Hisoblaymiz.\n20 − 4\n60 − 8\n21 − 21\n47 − 5\n@edurtm_uz"
+    },
+    {
+      "page": 38,
+      "chars": 392,
+      "text": "4\n6\n8\n0\n3\n38\n100 ichida sonlarni xonadan \no‘tib ayirish usullari \n6-dars\n1. Hisoblashlarni tushuntiramiz.\n3. Shakllardagi qaysi nuqtalardan simmetriya o‘qini \no‘tkazish mumkin?\n5. Nuqtalarni birlashtirib ko‘pburchaklar yasaymiz.\n50 − 27 = \n \n50 − 20 = \n \n − 7 = \n20\n7\n80\n?\n80\n18\n2. Sharbat 2 xil meva­\ndan \ntayyorlanadi. \nBeril­\ngan mevalardan necha xil \nsharbat tayyorlash mumkin?\n@edurtm_uz"
+    },
+    {
+      "page": 39,
+      "chars": 430,
+      "text": "4\n6\n8\n0\n3\n39\n4. Hisoblaymiz.\n5. Chizma yordamida ifoda tuzamiz va qiymatini \nto­pamiz.\n÷\n×\n−\n−\n50\n23\n17\n?\n?\n÷\n×\n+\n+\n45\n40\n15\n?\n?\n40\n40\n30\n20\n16\n100 ichida sonlarni xonadan \no‘tib ayirish usullari\n7-dars\n1. Hisoblashni tushuntiramiz. \n4 0\n− 1 5\n \no‘nlik\no‘nlik\no‘nlik\no‘nlik\nbirlik\nbirlik\nbirlik\nbirlik\n3\n10\n4 0\n− 1 5\n \n3\n10\n4 0\n− 1 5\n 5\n3\n10\n4 0\n− 1 5\n2 5\n2. Hisoblaymiz.\n40\n− 27\n50\n− 44\n60\n− 37\n60\n− 42\n80\n− 51\n90\n− 64\n@edurtm_uz"
+    },
+    {
+      "page": 40,
+      "chars": 432,
+      "text": "4\n6\n8\n0\n3\n40\n100 ichida sonlarni xonadan \no‘tib ayirish usullari\n8-dars\n1. Hisoblashlarni tushuntiramiz.\n40 tup ko‘chat\n23 tup olxo‘ri\n? tup nok\n4. Nechta olma qoldi? \nBor edi\nOlib ketildi\nQoldi\n51 ta\n? ta\n5. Maktab bog‘iga necha tup nok ko‘chati o‘tqazildi?\n31 − 12 = \n \n31 − 10 = \n \n − 2 = \n10\n2\n3. Shakllarni rangi va o‘lchamiga ko‘ra ajratib, jadvalni \nto‘ldiramiz.\nYashil Qizil\nSiyohrang\nJami\nKatta\nKichik\nJami\n40\n− \n@edurtm_uz"
+    },
+    {
+      "page": 41,
+      "chars": 375,
+      "text": "4\n6\n8\n0\n3\n41\n2. Namuna asosida davom ettiramiz.\n32\n23\n9\n39\n48\n72\n27\n83\n65\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n10\n–\n2\n–\n4. Qaysi ifoda berilgan rasmga mos? \n41 − 8 \n41 − 18 \n41 − 19 \n41 − 11 \n5. Namuna asosida ifodalar tuzamiz va qiymatini \ntopamiz.\nNamuna: \n46 − 12 = 34\n46\n23\n31\n61\n56\n37\n−12\n+34\n3. Shakllarni burchaklari soniga ko‘ra ketma-ketlikda \nchizamiz.\n@edurtm_uz"
+    },
+    {
+      "page": 42,
+      "chars": 595,
+      "text": "4\n6\n8\n0\n3\n42\n100 ichida sonlarni xonadan \no‘tib ayirish usullari\n9-dars\n1. Hisoblashni tushuntiramiz.\n4 1\n− 1 6\n \no‘nlik birlik\no‘nlik birlik\no‘nlik birlik\no‘nlik birlik\n3\n10\n4 1\n− 1 6\n \n3\n10\n4 1\n− 1 6\n 5\n3\n10\n4 1\n− 1 6\n2 5\n2. Hisoblaymiz.\n52\n− 32\n47\n− 39\n63\n− 58\n97\n− 58\n81\n− 71\n92\n− 88\n3. Rahim va Abdulla birgalikda savatga jami nechta \njoydan necha marta to‘p tushirishgan?\n4. Tarozi pallalari teng bo‘lishi uchun yana nechta \nqizil sharcha kerak?\n?\n?\n31\n− 27\n42\n− 33\n42\n− 41\n58\n− 49\n73\n− 18.\n89\n− 49\n5. Hisoblaymiz.\nRahim − 16 ta joydan \n21 marta\nAbdulla − 19 ta joydan \n24 marta\n@edurtm_uz"
+    },
+    {
+      "page": 43,
+      "chars": 559,
+      "text": "4\n6\n8\n0\n3\n43\n100 ichida sonlarni \nxonadan o‘tib ayirish usullari\n10-dars\n1. Rasm yordamida hisoblashni tushuntiramiz.\n100 − 35 = \n \n100 − 30 = \n \n − 5 = \n30\n5\n2. Ifodalar tuzamiz va qiymatini topamiz.\n100 va 10 ning ayirmasi; 46 va 54 ning yig‘indisi;\n100 va 19 ning ayirmasi; 65 va 19 ning yig‘indisi.\n3. Shakllar qanday to‘plamlarga ajratilgan?\n4. Stol yasash uchun 64 ta mix sarflangan bo‘lsa, \nstul uchun qancha mix sarflangan?\n64 ta\nstol\nstul\n? ta\n100 ta\n100 − 41\n100 − 55 \n100 − 77 \n100 − 100\n81 + 19 \n67 + 33 \n85 + 13 \n91 + 9\n5. Hisoblaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 44,
+      "chars": 509,
+      "text": "4\n6\n8\n0\n3\n44\n100 ichida sonlarni xonadan \no‘tib ayirish usullari\n11-dars\n1. Hisoblashni tushuntiramiz.\no‘nlik\nyuzlik\nbirlik\no‘nlik\nyuzlik\nbirlik\no‘nlik\nyuzlik\nbirlik\n1 0 0\n− 2 5\n9\n10\n 5\n1 0 0\n− 2 5\n9\n10\n7 5\n2. Hisoblaymiz.\n100\n− 51\n100\n− 60\n100\n− 65\n100\n− 42.\n100\n− 100\n3. Tarozidagi mevalar massasi teng bo‘lishi uchun \nqancha nok kerak?\n? ta\n4. O‘quv qurollarining soni nechtadan?\n13 ta\n?, 9 ta ko‘p\n?, 11 ta ko‘p\nNamuna:\n34+26−39\n34\n97\n+26\n−39\n−56\n+28\n5. Namuna asosida hisoblaymiz.\n1 0 0\n 2 5\n−\n@edurtm_uz"
+    },
+    {
+      "page": 45,
+      "chars": 454,
+      "text": "4\n6\n8\n0\n3\n45\n100 ichida sonlarni xonadan \no‘tib ayirish usullari (takrorlash)\n12-dars\n1. Yashirilgan sonlarni topamiz.\n54\n− 42\n9\n48\n− 22\n9\n83\n− 52\n6\n98\n− 82\n7\n63\n− 22\n6\n81\n− 62\n8\n2. Ketma-ketlik asosida to‘ldiramiz.\n3. Jami hayvonlar \nnechta?\n23 ta\n? ta\n?, 18 ta \nko‘p\n34\n56\n+\n+\n−\n−\n27\n35\n48\n69\n5. Hisoblaymiz.\n4. Ayirmasi 30 va 40 ga teng bo‘lgan kamida 4 ta \nifoda tuzamiz.\n−\n= 30\n−\n= 40\n54\n52\n44\n42\n34\n24\n22\n14\n12\n32\n60\n63\n51\n45\n36\n24\n18\n30\n@edurtm_uz"
+    },
+    {
+      "page": 46,
+      "chars": 471,
+      "text": "4\n6\n8\n0\n3\n46\nAyirishga doir masalalar\n13-dars\n1. Noma’lumlarni topamiz.\nBor edi\nSotildi\nQoldi\n96 ta\n29 ta\n? ta\n? ta\n29 ta\n67 ta\n96 ta\n? ta\n67 ta\n2. Sonlar qatorini davom ettiramiz.\n3. Hisoblaymiz va natijalarni taqqoslaymiz.\n4. Bugun juma bo‘lsa, 2 kun oldin haftaning qaysi ku­ni \nbo‘ladi? 5 kun oldin-chi? Bugun seshanba bo‘lsa-chi?\n5. Quyidagi mashinani \nya­sagach, Asilbekda bo‘l­\ngan \n51 \nta \ngeometrik \nshakldan nechtasi qoldi?\n65\n60\n40\n25\n51 54\n60\n75\n84\n@edurtm_uz"
+    },
+    {
+      "page": 47,
+      "chars": 473,
+      "text": "4\n6\n8\n0\n3\n47\n3. Nechta quyonchaning massasi 2 ta jo‘jacha \nmas­sasiga teng? \nQo‘shish va ayirishga \ndoir masalalar\n14-dars\n1. Ushbu ifodalar nimani bildiradi? \n49 − 28 = \n28 + \n = 49\n28 − \n = 7\n2. Noma’lum kamayuvchi va ayriluvchilarni topamiz.\n − 28 = 51\n − 42 = 41\n74 − \n = 68\n − 71 = 12\n38 − \n = 17\n53 − \n = 24\n4. Qo‘l uzmasdan har \nbirini \nbir \nuri­nishda \nchiza olasizmi?\n5. Tulkilar yana necha qadamdan keyin uchrashadi?\n35 qadam\n35 qadam\n? qadam\n100 qadam\n@edurtm_uz"
+    },
+    {
+      "page": 48,
+      "chars": 519,
+      "text": "4\n6\n8\n0\n3\n48\nQo‘shish amalining \nnatijalarini tekshirish\n15-dars\n1. Hisoblaymiz va natijalarni tekshiramiz.\n23\n23\n54\n31\n31\n54\n+\n=\n23\n31\n54\n−\n=\n54\n23\n−\n=\n54\n31\n2. Hisoblaymiz va natijalarni tekshiramiz.\n32 + 21 64 + 31 42 + 57 \n3. Bo‘sh kataklarda qanday sonlar bo‘ladi? Nima uchun?\n+\n=\n47\n22\n?\n−\n=\n22\n47\n−\n=\n47\n22\n+10\n+10\n+10\n20\n30\n40\n4. Taqqoslaymiz.\n > \n > \n > \n > \n > \n > \n > \n > \n24\n97\n43\n67\n37\n5. Hisoblaymiz va natijalarni tekshiramiz.\nNamuna:\n24 + 32 = 56 \n56 − 32 = 24\n48 + 11\n56 + 31\n67 + 24\n72 + 28\n@edurtm_uz"
+    },
+    {
+      "page": 49,
+      "chars": 610,
+      "text": "4\n6\n8\n0\n3\n49\nAyirish amalining \nnatijalarini tekshirish\n16-dars\n1. Hisoblaymiz va natijalarni tekshiramiz.\n12\n44\n56\n12\n56\n44\n44\n56\n12\n−\n=\n56\n12\n44\n+\n=\n44\n12\n+\n=\n12\n44\n−\n=\n77\n47\n?\n+\n=\n77\n47\n+\n=\n77\n43 − 31 81 − 41 51 − 50 69 − 43\n76 − 59 87 − 24 35 − 16 99 − 79\n3. Bo‘sh kataklarda qanday sonlar bo‘ladi? Nima uchun?\n4. Hunarmand ustaxonasida \n84 ta cholg‘u asbobi bor edi. \nUlardan 32 tasini sotdi va \nshogirdlari bilan yana 32 ta \ncholg‘u asbobi yasadi. Cholg‘u \nasboblari nechta bo‘ldi?\n−20\n−20\n−20\n100\n80\n60\n2. Ayirmalarni topib, natijalarni tekshiramiz.\n5. Hisoblaymiz va natijalarni tekshiramiz.\n@edurtm_uz"
+    },
+    {
+      "page": 50,
+      "chars": 485,
+      "text": "4\n6\n8\n0\n3\n50\nSonlar va shakllar ketma-ketligini \nmantiqiy davom ettirish\n17-dars\n3. Keyingi shaklni topamiz va chizamiz.\n4. Natijalarni taqqoslaymiz.\n?\n?\n2. Ketma-ketlik asosida ifodalarning qiymatini topamiz. \n56\n−25\n−45\n−31\n−32\n+14\n+52\n+45\n31\n?\n31\n45\n?\n66\n?\n1. Sonlar qatorini davom ettiramiz.\n45 + 37 \n 50 + 10\n61 + 19 \n 72 − 12\n52 − 29 \n 45 − 38\n68 − 59 \n 91 − 68\n8\n12\n20\n40\n5. Chiziqchalar o‘rniga mos shakllarni chizamiz va \nbo‘yaymiz. Jami nechta shakl chizish lozim?\n@edurtm_uz"
+    },
+    {
+      "page": 51,
+      "chars": 584,
+      "text": "4\n6\n8\n0\n3\n51\n1. Bo‘sh katakchalarga mos sonlarni yozamiz.\n2. Bo‘sh katakchalar o‘rniga qanday shakl chizish \nkerak?\nSonlar va shakllar ketma-\nketligini mantiqiy davom ettirish \n(takrorlash)\n18-dars\n \n<\n 80 − 15\n < 47 + 37\n50 + 20 < 75\n45 + 5 \n<\n \n3. Samolyotda 84 ta o‘rindiq bor. 59 ta yo‘lovchi \nchiqqach, \nnechta \nbo‘sh \no‘rindiq \nqoladi? \nBo‘sh \no‘rindiqlar soni yo‘lovchilar sonidan nechta kam?\n84\n59\n?\n?\n59\n25\n4. Yana nimalar shar va kubga o‘xshaydi? Bir xil \nshakldagi narsalarni guruhlarga ajratamiz.\n34\n+ 23\n77\n− 61\n48\n+ 27\n95\n− 49\n68\n+ 26.\n91\n− 52\n5. Hisoblaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 52,
+      "chars": 35,
+      "text": "GEOMETRIK SHAKLLAR\n3-BOB\n@edurtm_uz"
+    },
+    {
+      "page": 53,
+      "chars": 413,
+      "text": "4\n6\n8\n0\n3\n53\nYassi geometrik shakllar\n1-dars\n1. Shakllar nomlarini eslaymiz va aytamiz.\nSTOP\nBunday shakllar \nyana nimalarga \no‘xshaydi? Ularni \nyana qayerlarda \nuchratgansiz?\n2. Namunadagidek bajaramiz.\n61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76\n77 78 79 80\n+8\n+5\n+3\n65 + 8 = \n86 + 9 = \n72 + 8 = \n68 + 7 = \n3. Sanash va qirqish orqali shakllarda nechta uch­\nburchak va kvadrat borligini topamiz. \n@edurtm_uz"
+    },
+    {
+      "page": 54,
+      "chars": 335,
+      "text": "4\n6\n8\n0\n3\n54\n4. Shakllarni nomlang. \nUlar qanday guruhlarga \najratilgan?\n5. Shakllarni chizamiz. Yana qanday simmetriya \no‘q­larini o‘tkazish mumkin?\nYassi geometrik shakllar\n2-dars\n1. Qaysi shakllardan foydalanilgan? Nomlarini aytamiz.\n2. Shakllarning uchlari, tomonlari nechtadan? \n3. Hisoblaymiz.\n7 –\n=\n10\n+\n=\n=\n=\n+\n+\n?\n?\n@edurtm_uz"
+    },
+    {
+      "page": 55,
+      "chars": 381,
+      "text": "4\n6\n8\n0\n3\n55\n4. To‘g‘ri chiziqlarni sanaymiz va chizamiz.\n5. Namunadagidek bajaramiz.\n0\n10\n20\n30\n40\n50\n60\n70\n80\n90 100\n0\n10\n20\n30\n40\n50\n60\n70\n80\n90 100\n90 − \n = 40\n80 − \n = \nSodda geometrik shakllardan \nmurakkab shakllar hosil qilish\n3-dars\n1. Hayvonchalar qanday shakllardan hosil bo‘lgan? \n2. Naqshlar qanday shakllardan hosil bo‘lgan? Ularni \nqayerlarda uchratgansiz?\n@edurtm_uz"
+    },
+    {
+      "page": 56,
+      "chars": 481,
+      "text": "4\n6\n8\n0\n3\n56\n65\n0\n25\n0\n−4\n24\n0\n−10\n30\n−15\n10\n5\n−5\n−5\n−5\n3. Hisoblaymiz.\n4. Birinchi rasmda 4 sonining ko‘zguda ko‘­rinishi \naks etgan. Ko‘zgularning aynan shu holatida 5 soni \nqanday ko‘rinishda bo‘ladi? \n4\n4\n5 ?\n5\n5\n5\n5\n5\nA) B) V) G) D)\n5. Kattalar yordamida \nrangli \nqog‘ozlardan \nshakllar yasaymiz.\nSodda geometrik shakllardan \nmurakkab shakllar hosil qilish\n4-dars\n1. Shakllar qanday hosil bo‘lganini tushuntiramiz.\n2. Kim chaqqon? Har bir shaklning nomini aytamiz. \n@edurtm_uz"
+    },
+    {
+      "page": 57,
+      "chars": 336,
+      "text": "4\n6\n8\n0\n3\n57\n3. Hisoblaymiz.\n5. Sonlarni o‘sish va kamayish tartibida yozamiz.\n+\n24\n38\n45\n27\n19\n−\n13\n16\n22\n31\n79\n4. Rasm asosida jadvalni to‘ldiramiz.\nRanglar\nKvadratlar soni\nKo‘k\n?\nSariq\n?\nQizil\n?\n Siyohrang\n18 \nJami \n15\n30\n20\n5\n10\n25\n7\n39\n30\n26\n16\n45\n6. Qanday shakllardan foydalanilgan? Shakllarni \nchi­zamiz va bo‘yaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 58,
+      "chars": 633,
+      "text": "4\n6\n8\n0\n3\n58\nKvadrat va to‘g‘ri to‘rtburchak\n5-dars\n1. \nShakllarning qaysi biri \nto‘g‘ri to‘rt­burchak? \nKvadratning \nhamma \ntomonlari teng.\nTo‘g‘ri \nto‘rtburchakning \nqarama-qarshi \ntomonlari \nteng.\n2. Birinchisi 7 cm, ikkinchisi undan 2 cm qisqa, \nuchinchisi birinchisidan 2 cm uzun bo‘lgan kesmalar \nchizamiz.\n3. Amirxonning chorva dalasida jami nechta qo‘y va \nechkilar bor?\nEchkilar\nQo‘ylar\n30 ta\n10 ta\n? ta\n4. Shakllarning \ntomonlari uzunlikla­rini \ntaqqoslaymiz.\n5 cm\n5 cm\n5 cm\n5 cm\n10 cm\n10 cm\n4 cm\n4 cm\n5. Kvadrat va to‘g‘ri to‘rtburchak chiza­miz. Kvadratni \nko‘k, to‘g‘ri to‘rtburchakni yashil rangga bo‘yaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 59,
+      "chars": 465,
+      "text": "4\n6\n8\n0\n3\n59\nKvadrat va to‘g‘ri to‘rtburchak\n6-dars\n1. Shakllarning to­mon­lari uzunliklarini o‘lchaymiz.\n3. Shakllarning tomonlari uzunliklari yig‘indisini topamiz.\n? cm\n? cm\n? cm\n? cm\n? cm\n? cm\n? cm\n? cm\n? cm\n? cm\n? cm\n? cm\n2. \nTo‘g‘ri to‘rtbur­chak­\nning tomonlari \nuning bo‘yi va eni \ndeb nomlanadi.\neni\nbo‘yi\n5 cm\n4 cm\n4 cm\n4. Rasm asosida ifoda tuzib, hisoblaymiz.\n84\n46\n+30\n+\n35\n85\n91\n+\n+\n56\n+\n+\n5. Shakllarni chizamiz. Nechtadan uch­bur­chak bor?\n@edurtm_uz"
+    },
+    {
+      "page": 60,
+      "chars": 573,
+      "text": "4\n6\n8\n0\n3\n60\nKvadrat va to‘g‘ri to‘rtburchak \nperimetri\n7-dars\n1. \nTo‘g‘ri to‘rtburchak­ning \nperimetri uning barcha \ntomonlari uzunliklari ­\nyi­g‘in­disiga teng.\nXuddi shunday usulda kvadrat­\nning perimetrini topamiz:\n17 cm\n17 cm\n5 cm\n5 cm\n5 cm + 17 cm + 5 cm + 17 cm = 44 cm\n2 cm + 2 cm + 2 cm + 2 cm = 8 cm\n2 cm\n6 cm\n2 cm\n6 + 6 + 2 + 2 = \n cm\n3 + 3 + 3 + 3 = \n cm\n3 cm\n2. Shakllarning perimetrlari nimaga teng?\n3. Shakllarning perimetri nechta qalam uzunligiga teng?\n4. Hisoblamasdan taqqoslaymiz.\n76 + 4 \n 76 + 2\n4 + 5 \n 9 − 2\n56 − 6 \n 56 + 6\n90 + 9 \n 99 − 6\n@edurtm_uz"
+    },
+    {
+      "page": 61,
+      "chars": 475,
+      "text": "4\n6\n8\n0\n3\n61\nKo‘pburchak va uning perimetri\n8-dars\n1. Eslaymiz. Shakllarning qaysi biri ko‘pburchak emas?\n5. Shakllarning perimetrini \nhisoblaymiz.\n9 cm\n3 cm\n10 cm\n10 cm\n2. \nKo‘pburchakning pe­\nri­metri uning bar­cha \nto­monlari uzunliklari \nyi­g‘in­disiga teng. \n2 cm + 3 cm + 3 cm + 2 cm + 3 cm + 3 cm = 16 cm\n2 cm\n3 cm\n3 cm\n3 cm\n3 cm\n2 cm\n3. Ko‘pburchaklar perimetri nimaga teng? \n4 cm\n3 cm\n5 cm\n5 cm\n3 cm\n2 cm\n4 cm\n6 cm\n7 cm\n1 cm\n3 cm\n4. Qaysi biri simmetrik? \n@edurtm_uz"
+    },
+    {
+      "page": 62,
+      "chars": 486,
+      "text": "4\n6\n8\n0\n3\n62\n5. Namuna asosida hisoblaymiz.\n+8\n+7\n63\n70\n71\n+1\n+7\n+\n86\n90\n+\n+9\n+\n74\n80\n+\n2 cm\n2 cm\n2 cm\n2 cm\n2 cm\n2 cm\n2 cm\n2 cm\n2 cm\n4 cm\n4 cm\n8 cm\n2 cm\n2 cm\n8 cm\n8 cm\n8 cm\n6. Ko‘pburchaklarni chizamiz va perimetrini hisoblaymiz.\n2 cm\n4 cm\n2 cm\n2 cm\n4 cm\n4 cm\n4 cm\n3 cm\n4 cm\n3 cm\n3 cm\n3 cm\n1. Shakllarning perimetri nimaga teng? \nKo‘pburchak va uning perimetri\n9-dars\n2. Rasm asosida jadvalni to‘ldiramiz. \nRanglar\nKataklar soni\nYashil\n16\nQizil\n?\nSiyohrang\n?\n Sariq\n? \nJami: \n@edurtm_uz"
+    },
+    {
+      "page": 63,
+      "chars": 494,
+      "text": "4\n6\n8\n0\n3\n63\n3. Bo‘yi 20 metr, eni 30 metr bo‘lgan yer maydonini \no‘rash uchun necha metr devor qurish kerak?\n4. Namunadagidek hisoblaymiz.\n64\n+ 8\n1 47\n+ 5\n52\n78\n+ 3\n45\n+ 5\n48\n+ 8\n59\n+ 4\n5. To‘g‘ri to‘rtburchakning eni 14 cm, bo‘yi 6 cm. \nUning perimetri necha santimetr?\n1. Shakllarning perimetrini topamiz va taqqoslaymiz.\nKo‘pburchak va uning perimetri\n10-dars\n1 cm\n1 cm\n1 cm\n1 cm\n1 cm 1 cm\n1 cm\n2 cm\n2 cm\n2 cm\n2 cm\n2. Ikkinchi shaklning perimetri nimaga teng?\n2+2+2+2=8\n4 +\n+\n+\n=\n@edurtm_uz"
+    },
+    {
+      "page": 64,
+      "chars": 326,
+      "text": "4\n6\n8\n0\n3\n64\n3. Chizma asosida masala tuzamiz va ye­chamiz.\n35 m\n20 m\n?\no\nz\ns\nSinfxona\nOshxona\nSportzal\n4. Shakllarning perimetrlarini taqqoslaymiz.\n6 cm\n3 cm\n8 cm\n6 cm\n4 cm\n4 cm\n3 cm\nFazoviy geometrik shakllar\n11-dars\n1. \nBu – silindr. \nYana nimalar silindr­ga o‘xshaydi?\nSilindr qanday yasalishini bilasizmi? \n2. \n@edurtm_uz"
+    },
+    {
+      "page": 65,
+      "chars": 423,
+      "text": "4\n6\n8\n0\n3\n65\n3. Berilgan jadval asosida shakllar chizamiz va peri­\nmetrini hisoblaymiz.\nBo‘yi\n10 cm\n6 cm\n4 cm\nEni\n6 cm\n8 cm\n10 cm\n4. Hisoblaymiz. \n5. Silindrlar o‘rnida qaysi son yashiringan?\n14\n+ 23\n16\n+ 12\n67\n− 20\n23\n+ 37\n96\n− 14\n65\n− 32\n48 + \n = 49\n80 − \n = 70\n70 + \n = 75\n \n + 4 = 76\nFazoviy geometrik shakllar\n12-dars\n1. \nBu − konus. \nYana nimalar konusga o‘xshaydi?\n2. \nKonus qanday yasalishini bilasizmi? \n@edurtm_uz"
+    },
+    {
+      "page": 66,
+      "chars": 399,
+      "text": "4\n6\n8\n0\n3\n66\n5. Hisoblaymiz.\n3. Ko‘pburchaklar perimetrini hisoblaymiz. \n4. Mevalar jami necha kilogramm? \n2 cm\n2 cm\n5 cm\n3 cm\n5 cm\n2 cm\n3 cm\n3 cm\n2 cm\n2 cm\n3 cm\n6 cm\n4 cm\n2 cm\n?\n23\n32\n?\n?\nOlma − 23 kg\nNok − 32 kg\nSodda fazoviy \ngeometrik shakllar\n13-dars\n1. Narsalar qaysi geometrik shakllarga o‘xshaydi? \nUlar­dan qayerda foydalaniladi?\n24 + 6 + 18 \n19 + 11 − 18\n55 + 5 − 13\n51 + 11 + 8\n@edurtm_uz"
+    },
+    {
+      "page": 67,
+      "chars": 345,
+      "text": "4\n6\n8\n0\n3\n67\n2. Tanish shakllarni topamiz.\n3. Ko‘pburchaklar perimetrini hisoblaymiz. \n2 cm\n2 cm\n6 cm\n6 cm\n3 cm\n3 cm\n3 cm\n3 cm\n4. Narsalarning soyasi qaysi? \n1\n2\n3\n4\n5\n6\n5. Shakllarning tomonlari va uchlari sonini yozamiz.\nTomoni – \nUchi – \n3\n3\nTomoni – \nUchi – \nTomoni – \nUchi – \nTomoni – \nUchi – \nTomoni – \nUchi – \nTomoni – \nUchi – \n@edurtm_uz"
+    },
+    {
+      "page": 68,
+      "chars": 38,
+      "text": "SONLARNI KO‘PAYTIRISH\n4-BOB\n@edurtm_uz"
+    },
+    {
+      "page": 69,
+      "chars": 535,
+      "text": "4\n6\n8\n0\n3\n69\nBir nechta teng (bir xil) \nqo‘shiluvchilar yig‘indisi\n1-dars\n1. Jami nechta koptok bor? \nHar bir guruhda 2 tadan koptok.\n3 ta guruhda jami 6 ta koptok \nbor.\n3 ta 2 talik = 6 \n2 + 2 + 2 = 6\n2. Jami nechta gilos bor?\n ta guruhning har birida \n tadan gilos bor.\n + \n + \n + \n = ?\nDemak, 4 ta 3 talik guruhda 12 dona gilos bor.\n3. Jami nechta shilliqqurt bor? Ularning sonini:\n1) 3 talab sanab topamiz;\n2) qo‘shish amali yordamida topamiz.\n4. Uchinchi kuni ekilgan \ngul ko‘chatlari nechta?\n1-kun\n8\n8\n24\n?\n2-kun\n3-kun\n@edurtm_uz"
+    },
+    {
+      "page": 70,
+      "chars": 463,
+      "text": "4\n6\n8\n0\n3\n70\n5. Namunadagidek ifodalar tuzamiz:\n2 + 2 + 2\n ta 2 talik = \n \n+\n+\n+\n \n ta \n talik = \n \n+\n+\n+\n+\n \n ta \n talik = \n \nBir nechta teng (bir xil) \nqo‘shiluvchilar yig‘indisi\n2-dars\n1. Bo‘sh kataklarni to‘ldiramiz. \n ta 2 talik guruh\n ta \n talik guruh\n2 + 2 + 2 + 2 =\n+\n+\n+\n+\n=\n4 ta 2 talik guruh\n5 ta 4 talik guruh\n2. Teng guruhlarda jami nechta lego bor?\n3. Har bir guruhda nechtadan sharcha bo‘ladi? Jami-chi?\n4 + 4 = 8\n2 ta 4 talik \nguruh = 8\n@edurtm_uz"
+    },
+    {
+      "page": 71,
+      "chars": 542,
+      "text": "4\n6\n8\n0\n3\n71\n+\n+\n+\n+\n=\n5. Bir xil qo‘shiluvchilar yig‘indisi shaklida yozamiz.\n+\n+\n+\n=\n4 ta 5 talik guruh\n5\n5\n5\n5\n?\nKo‘paytirish amali \nva uning ma’nosi\n3-dars\n1. 4 ta guruh. Har bir guruhda 5 tadan shirinlik. \n5 + 5 + 5 + 5 = 20 ni qisqa ko‘rinishda quyidagicha \nyozamiz:\nO‘qilishi: 4 bilan 5 ning ko‘paytmasi 20 ga teng.\n× – ko‘paytirish \namalining belgisi\nJami 20 ta shirinlik.\n×\n=\n4\n5\n20\n1-ko‘paytuvchi\n2-ko‘paytuvchi\nko‘paytma\n4. Har kuni 2 tadan sotib olinsa, bir haftada nechta \nnon olib kelinadi?\n0\n3\n6\n9\n12\n15\n0\n5\n10\n15\n20\n@edurtm_uz"
+    },
+    {
+      "page": 72,
+      "chars": 471,
+      "text": "4\n6\n8\n0\n3\n72\n3. Rasmga mos ifodani topamiz va yozamiz.\n7 × 3\n3 × 7\n3 × 8\n8 × 2\n6 × 4\n3 × 4\n3 × 6\n6 × 3\n4. Mevalar sonini ko‘paytirish amali yordamida ifoda­\nlaymiz.\n×\n=\n×\n=\n2. Ifodalar tuzamiz.\n× 6 = ?\n×\n=\nKo‘paytirish amali \nva uning ma’nosi\n4-dars\n1. Yodda tutamiz! \n4 ta 2 talik guruh\n4 × 2 =\n2 ta 4 talik guruh\n2 × 4 =\nKo‘paytuvchi-\nlar­ning o‘rnini \nalmashtirgan \nbilan ko‘paytma \no‘zgarmaydi.\n0\n8 16 24 32 40 48 56 64 72 80\n0\n6 12 18 24 30 36 42 48 54 60\n@edurtm_uz"
+    },
+    {
+      "page": 73,
+      "chars": 327,
+      "text": "4\n6\n8\n0\n3\n73\n2. Guruhlar asosida bo‘sh kataklarni to‘ldiramiz.\n5. Guruhlarga ajratamiz va bo‘sh kataklarni to‘ldiramiz.\n ta \n talik\n×\n=\n ta \n talik\n×\n=\n3 ×\n=\n× 3 =\n ta \n talik\n×\n=\n ta \n talik\n×\n=\n ta \n talik\n×\n=\n2 ta 3 talik\n2 × 3 = 6\n3. Koptoklar soni nechta?\n4. Hisoblaymiz.\n81\n− 17\n23\n+ 45\n75\n+ 14\n64\n− 25\n90\n− 44\n@edurtm_uz"
+    },
+    {
+      "page": 74,
+      "chars": 484,
+      "text": "4\n6\n8\n0\n3\n74\n5. Jadvalni to‘ldiramiz.\n2 ×\n2\n6\n9\n3\n7\n5\n8\n4\n2 sonini bir xonali \nsonga ko‘paytirish\n5-dars\n1. Ikkitalab sanaymiz va ko‘­paytiramiz. \n2. Qaysi javob to‘g‘ri? \n2 × 2 = 4\n2 × 3 = 6\n2 × 4 = 8\n2 × 5 = 10\n2 × 6 = 12\n2 × 7 = 14\n2 × 8 = 16\n2 × 9 = 18\n2 × 6\n12\n14\n2 × 8\n15\n16\n2 × 9\n19\n18\n2 × 3\n6\n8\n3. Bo‘sh kataklarni to‘ldiramiz.\n4. Ko‘paytuvchilarning o‘rnini almashtirib, hisoblaymiz.\n4 ×\n= 8\n2 × 1 = 2\n1 × 2 = 2 \n2 × 3\n×\n2 × 5\n×\n2 × 9\n×\n5 ×\n= 1 0\n3 ×\n= 9\n2 ×\n= 6\n2\n@edurtm_uz"
+    },
+    {
+      "page": 75,
+      "chars": 504,
+      "text": "4\n6\n8\n0\n3\n75\n2 × 1\n1 × 2\n2 + 2 = ?\n3 + 3 = ?\n2 × 2 = ?\n×\n= ?\n0\n2\n4\n6\n8\n10\n12\n14\n16\n2 sonini bir xonali \nsonga ko‘paytirish\n6-dars\n1. Hisoblashlarni tushuntiramiz. \n0\n3\n6\n9\n12\n15\n18\n2. Tushirib qoldirilgan sonlarni aytamiz.\n20, 22, \n, \n, \n, 30, 32.\n3. Guruhlab hisoblaymiz. Jami nechta kartoshka bor?\n2 × 3 =\n3 × 2 =\n4. Xokkey o‘yini 6:6 \nhisob bilan yakunlandi. \nShay­ba \ndarvozalarga \nja­mi necha marta kiri­\ntil­gan?\n5. Ko‘paytmalarni topamiz.\n2 × 8\n8 × 2\n2 × 3\n3 × 2\n2 × 7\n7 × 2\n2 × 6\n6 × 2\n@edurtm_uz"
+    },
+    {
+      "page": 76,
+      "chars": 418,
+      "text": "4\n6\n8\n0\n3\n76\n×\n=\n×\n=\n= ? ta\n5. Ifodalar tuzamiz va qiymatlarini topamiz.\n3, 4 sonlarini bir xonali \nsonga ko‘paytirish \n7-dars\n1. Hisoblashlarni tushuntiramiz. \n3 × 5 =\n4 × 4 =\n3 × 4 =\n4 + 4 + 4\n3 + 3 + 3 + 3\n4 × 3 =\n2. Hisoblaymiz. Kim chaqqon?\n3. Jami konfetlar nechta?\n4. Mashina massasi nechta koptokcha massasiga teng?\n4 + 4 2 × 4\n4 + 4 + 4 \n×\n4 + 4 + 4 + 4 \n×\n3 + 3 2 × 3\n3 + 3 + 3 \n×\n3 + 3 + 3 + 3 \n×\n@edurtm_uz"
+    },
+    {
+      "page": 77,
+      "chars": 530,
+      "text": "4\n6\n8\n0\n3\n77\n3. Hisoblaymiz. Kim chaqqon?\n2. 4 ta kemaning har birida 6 tadan yo‘lovchi va 3 \ntadan ekipaj a’zosi bor. Kemalarda jami necha nafar \nkishi bor?\n5, 6 sonlarini bir xonali \nsonga ko‘paytirish\n8-dars\n1. Hisoblashlarni tushuntiramiz. \n5 × 6 = ?\n6 × 5 = ?\n4 + 4 + 4 + 4 + 4 =\n3+3+3+3+3+3=\n5 × 4 =\n6 × 3 =\n4. Bo‘sh joylarni to‘ldiramiz.\n5×\n9\n8\n7\n6 5 4 3\n2\n6×\n9\n8\n7\n6 5 4 318\n24\n36\n2\n5. Ifoda tuzamiz va qiymatini topamiz.\n×\n=\n×\n=\n×\n=\n5 + 5 \n×\n5 + 5 + 5 \n×\n5 + 5 + 5 + 5 \n×\n6 + 6 \n×\n6 + 6 + 6 \n×\n6 + 6 + 6 + 6 \n×\n@edurtm_uz"
+    },
+    {
+      "page": 78,
+      "chars": 481,
+      "text": "4\n6\n8\n0\n3\n78\n4 +4 +4+4+4+4+4=\n3+3+3+3+3+3+3+3=\n8 × 3 =\n7 × 4 =\n7 + 7 + 7 \n×\n7 + 7 + 7 + 7 \n×\n8 + 8 + 8 \n×\n8 + 8 + 8 + 8 \n×\n2. Hisoblaymiz. Kim chaqqon?\n3. Bo‘yalgan katak­\nchalar sonini \nko‘paytirish amali \nyordamida topamiz.\n×\n=\n×\n=\n4. Velosipedlarda jami nechta g‘ildirak bor?\n5. Har bir rasmga mos ifodaning qiymatini topamiz.\na) 3 × 4\nb) 3 × 2\na) 6 × 3\nb) 3 × 5\na) 4 × 3\nb) 2 × 3\n7, 8 sonlarini bir xonali \nsonga ko‘paytirish\n9-dars\n1. Hisoblashlarni tushuntiramiz. \n@edurtm_uz"
+    },
+    {
+      "page": 79,
+      "chars": 446,
+      "text": "4\n6\n8\n0\n3\n79\n2. Model asosida ifodalar tuzamiz va qiymatini topamiz. \n3. 2 ta bidonda 26 litrdan sut bor edi. Har biridan 9 \nlitr­dan sut ishlatildi. Jami necha litr sut qoldi?\n9 sonini bir xonali \nsonga ko‘paytirish\n10-dars\n1. Hisoblashlarni tushuntiramiz. \n3+3+3+3+3+3+3+3+3=\n9 × 3 =\n9 × 5 =\n1\n1\n× 9\n× 9\n3\n3\n5\n5\n7\n7\n9\n9\n+ 1\n4. Kim tez hisoblaydi?\n×\n=\n5. Namuna asosida \nifodalar tuzamiz.\nNamuna: 1 × 9 = 9\n×\n=\n1\n2\n3\n4\n5\n6\n7\n8\n9\n×\n×\n=\n@edurtm_uz"
+    },
+    {
+      "page": 80,
+      "chars": 449,
+      "text": "4\n6\n8\n0\n3\n80\n2. Rasm asosida ifoda tuzib, hisoblaymiz.\n1 sonini bir xonali \nsonga ko‘paytirish\n11-dars\n1. Hisoblashlar qanday bajarilgan? \n1 ×\n= 2\n1×1=1\n1×2=2\n1×3=3\n3×1=3\n×\n=\n3. Namunalar asosida \nko‘paytmalarni topamiz.\n1×\n9\n8\n7\n6 5 4 3\n6\n2\n1 1\n8\n4. Shakllarning perimetrini topamiz va taqqoslaymiz.\n5. Jadvalni to‘ldiramiz.\n1 ×\n1\n2\n3\n4\n5\n6\n7\n8\n9\n1\n2 m\n10 m\n4 m\n5 m\n4 m\n4 m\n0\n1\n2\n+2\n3\n4\n5\n6\n7\n8\n9\n10 11 12\n0\n1\n2\n+7\n3\n4\n5\n6\n7\n8\n9\n10 11 12\n@edurtm_uz"
+    },
+    {
+      "page": 81,
+      "chars": 527,
+      "text": "4\n6\n8\n0\n3\n81\n3 × 1 3 × 0 4 × 1 4 × 0 6 × 1 6 × 0 \n6. Hisoblaymiz.\n5. Kesmalar uzunligini taqqoslaymiz. Qaysi biri uzunroq?\n0 sonini bir xonali \nsonga ko‘paytirish\n12-dars\n1. Hisoblashni tushuntiramiz.\nQanday xulosaga keldingiz?\n3. Kim tezroq \nhisoblaydi?\n1 × 0\n2 × 0\n3 × 0 = 0\n0 × 3 = 0\n3 × 0\n4 × 0\n5 × 0\n6 × 0\n7 × 0\n8 × 0\n9 × 0\n10 × 0\n2. Hisoblaymiz.\n0×\n9\n8\n7\n6 5 4 3\n2\n1 0\n0\n0\n4. Quyonchaning sakrash \nuzunligi 2 m. U biror \nmar­ta ham sakramasa, \nturgan \njoyidan \nnecha \nmetr siljiydi?\n0\n1\n2\n3\n4\n5\n6\n0\n1\n2\n3\n4\n5\n6\n@edurtm_uz"
+    },
+    {
+      "page": 82,
+      "chars": 430,
+      "text": "4\n6\n8\n0\n3\n82\n10 sonini bir xonali \nsonga ko‘paytirish\n13-dars\n1. Hisoblashlarni tushuntiramiz.\n10 + 10 + 10 + 10 = 40\n10 + 10 + 10 = ?\n4 × 10 = 40 \n10 \n10 \n10 \n10 \n2. Mos ko‘paytmani yozamiz.\n3. Sonlar nuri yordamida yig‘indini ko‘paytmada ifo­\ndalaymiz.\n4. Qaysi kesma uzun?\n5. Bo‘sh kataklarni to‘ldiramiz.\n×\n= 2 0\n×\n=\n+\n+\n+\n+\n+\n+\n+\n+\n+\n=\n1 0 ×\n=\n0\n5\n10\n15\n20\n25\n30\n35\n40\n45\n50\n+ 5\n+ 5\n+ 5\n+ 5\n+ 5\n+ 5\n+ 5\n+ 5\n+ 5\n+ 5\n@edurtm_uz"
+    },
+    {
+      "page": 83,
+      "chars": 1000,
+      "text": "4\n6\n8\n0\n3\n83\n3. Bo‘sh qutining massasi 3 kg. Uning ichiga 12 kg \nolma va 2 kg nok joylandi. Quti bilan birga mevalarning \nmassasi qancha?\n2. Ko‘paytmalarni taqqoslaymiz.\n2 × 9 \n 2 × 8\n5 × 1 \n 1 × 5\n4 ×\n= 12\n×\n=\n×\n=\n×\n=\n6 × 4 \n 9 × 4\n7 × 0 \n 0 × 10 \n4. Bo‘yalgan katakchalar sonini topamiz.\nBir xonali sonlarning \nko‘paytirish jadvali\n14-dars\n1. Ko‘paytirishlarni jadvalda takrorlaymiz. \n1 × 1 = 1\n1 × 2 = 2\n1 × 3 = 3\n1 × 4 = 4\n1 × 5 = 5\n1 × 6 = 6\n1 × 7 = 7\n1 × 8 = 8\n1 × 9 = 9\n1 × 10=10\n1\n2 × 2 = 4\n2 × 3 = 6\n2 × 4 = 8\n2 × 5 = 10\n2 × 6 = 12\n2 × 7 = 14\n2 × 8 = 16\n2 × 9 = 18\n2 × 10=20\n2\n3 × 3 = 9\n3 × 4 = 12\n3 × 5 = 15\n3 × 6 = 18\n3 × 7 = 21\n3 × 8 = 24\n3 × 9 = 27\n3 × 10=30\n3\n4 × 4 = 16\n4 × 5 = 20\n4 × 6 = 24\n4 × 7 = 28\n4 × 8 = 32\n4 × 9 = 36\n4 × 10=40\n4\n5 × 5 = 25\n5 × 6 = 30\n5 × 7 = 35\n5 × 8 = 40\n5 × 9 = 45\n5 × 10=50\n5\n6 × 6 = 36\n6 × 7 = 42\n6 × 8 = 48\n6 × 9 = 54\n6 × 10=60\n6\n7 × 7 = 49\n7 × 8 = 56\n7 × 9 = 63\n7 × 10=70\n7\n8 × 8 = 64\n8 × 9 = 72\n8 × 10=80\n8\n9 × 9 = 81\n9 × 10=90\n9\n10×10=100\n10\n@edurtm_uz"
+    },
+    {
+      "page": 84,
+      "chars": 490,
+      "text": "4\n6\n8\n0\n3\n84\nBir xonali sonlarning \nko‘paytirish jadvali\n15-dars\n1. Kim tez hisoblaydi?\n×4\n3\n5\n6\n7\n4\n2\n9\n8\n×8\n5\n4\n9\n7\n2\n3\n6\n8\n×7\n3\n8\n2\n9\n5\n7\n6\n4\n3. Gilamning perimetrini topamiz.\n5. Bo‘sh kataklarni to‘ldiramiz.\n2. Natijalar qanday hosil bo‘ldi? \n5 × 6 = 30\n2 × 6 = 12\n3 × 6 = 18\n4\n4\n3 = 16\n7\n6\n11 = 12\n2\n2\n4 = 8\n4\n3\n3 = 13\n2\n2\n4= 16\n10\n3\n5 = 35\nUzunligi\nEni\nPerimetri\n10 m\n5 m\n?\n4. To‘g‘ri tenglik hosil qilish uchun amal belgilarini \nqo‘yamiz.\n×\n1\n4\n8\n5\n20\n6\n6\n×\n5\n6\n10\n9\n10\n60\n@edurtm_uz"
+    },
+    {
+      "page": 85,
+      "chars": 469,
+      "text": "4\n6\n8\n0\n3\n85\n2. Hisoblaymiz.\n2 × 5 − 10 7 × 4 + 12 6 × 9 − 38\n9 × 5 + 45 5 × 8 − 9 7 × 10 − 57\n6 × 5 − 18\n5 × 4 − 20\n4 × 3 − 8\n8 × 4 − 26\n4. Natijalarni taqqoslaymiz.\n3 ×\n=\n3 × 9 = 27\n3 ×\n=\n3 ×\n=\n3 × 3 = 9\n3 ×\n=\n3 × 5 =\n3 × 6 = 18\n3 × 7 =\n5. Hisoblaymiz.\n3. Ikkala traktorga necha o‘ram somon yuklangan? \n1. Yosh futbolchilar maktabiga nechta koptok berildi? \nKo‘paytirishga doir masalalar\n16-dars\nHar bir qopda\nBerildi\nJami\n– ? ta\n3 o‘ram \n?, 3 marta ko‘p\n?\n@edurtm_uz"
+    },
+    {
+      "page": 86,
+      "chars": 620,
+      "text": "4\n6\n8\n0\n3\n86\nKo‘paytirishga doir masalalar\n17-dars\n2. Avtodo‘kon sotuvga birinchi kuni 10 ta, ikkinchi kuni \nundan 2 marta ko‘p yengil mashina jo‘natdi. Avtodo‘kon \n2 kunda sotuvga nechta yengil mashina jo‘natdi?\n1. Har bir guruhda nechtadan meva bor? \n+\n+\n=\n6 × 3 =\n+\n=\n×\n=\n4. Birinchi son ikkinchisidan nechta ortiq yoki kam?\n16 va 12 67 va 98 87 va 93 75 va 25\n6. Hisoblaymiz. Natijalar nima uchun teng?\n5. Guruhlarda pishiriqlar soni nechta? Taqqoslaymiz. \n3. Natijalar qanday hosil bo‘ldi?\n2 × 10=\n6 × 10=\n8 × 10=\n6 × 10=\n3 × 10=\n9 × 10=\n9 × 10=\n1 × 10=\n10 × 10=\n5 × 4\n4 × 5\n6 × 7\n × \n5 × 8\n × \n9 × 3\n × \n@edurtm_uz"
+    },
+    {
+      "page": 87,
+      "chars": 548,
+      "text": "4\n6\n8\n0\n3\n87\n1. Namuna asosida hisoblaymiz.\nKo‘paytirishga doir \nmasalalar (takrorlash)\n18-dars\n7 + 7 + 4 + 7 = 3 × 7 + 4 = 21 + 4 = 25 \n7 + 7 + 4 + 7\n6 + 6 + 6 + 6\n3 + 3 + 3\n8 + 8 + 8 + 8 −8\n3. 1 kg undan 4 dona patir non yopilsa, 7 kg undan \nnecha dona patir non yopiladi?\n4. Namunadagidek bajaramiz va taqqoslaymiz. \n5. Qutilar soni nechta? Jami tuxumlar soni-chi?\n2. Natijalarni taqqoslaymiz.\n2 + 9\n3 × 6 −5\n7 × 3\n3 × 7\n5 × 4\n4 × 5\n×\n=\n8 × 4\n4 × 8\n1 + 8\n2 × 8 −7\n3 + 8\n3 × 5 −4\n7 × 3 = 7 + 7 + 7 =\n3 × 7 = 3 + 3 + 3 + 3 + 3 + 3 + 3 =\n@edurtm_uz"
+    },
+    {
+      "page": 88,
+      "chars": 33,
+      "text": "SONLARNI BO‘LISH\n5-BOB\n@edurtm_uz"
+    },
+    {
+      "page": 89,
+      "chars": 442,
+      "text": "4\n6\n8\n0\n3\n89\nTeng guruhlarga bo‘lish\n1-dars\n1. \nO‘yinchoqlarni teng taqsimlaymiz \nva modelda ko‘rsatamiz:\nO‘yinchoqlar nechta guruhga ajratildi? \nHar bir guruhdagi o‘yinchoqlar soni \ntengmi? Ularning sonini sanaymiz.\n2. 16 ta kitobni 2 tadan ajratsak, nechta sinfga \ntar­qatish mumkin? Chizma asosida hisoblaymiz.\n16 − 2 − \n − \n − \n − \n − \n − \n − \n = 0\n3. Shirinliklar nechta teng guruhga bo‘lingan?\n0\n2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n2\n–\n@edurtm_uz"
+    },
+    {
+      "page": 90,
+      "chars": 557,
+      "text": "4\n6\n8\n0\n3\n90\n4. Stullarni sanaymiz va teng guruhlarga ajratamiz.\n1. \nNechta guruh bo‘ldi? Har bir guruhda nechtadan stul bor?\n5. Olmalarni sanaymiz va \nularni idishlarga teng bo‘lib \njoylashtiramiz. Olmalar nech­\nta guruhga ajratildi?\n20 − \n − \n − \n − \n = 0\nTeng guruhlarga bo‘lish\n2-dars\n18 ta sabzini 3 tadan qilib \nteng guruhlarga ajratamiz. \nNechta guruh hosil bo‘ldi?\nSabzilarni uchta guruhga \najratsak, har bir guruhda \nnechtadan sabzi bo‘ladi?\n2 tadan qilib ajratsak-chi? \n2. Kvadratlarni beshtadan qilib guruhlarga ajratamiz \nva yozamiz. \n@edurtm_uz"
+    },
+    {
+      "page": 91,
+      "chars": 503,
+      "text": "4\n6\n8\n0\n3\n91\n5. O‘rdaklarni to‘rtta guruhga ajratsak, nechtadan \nbo‘ladi? Sakkizta guruhga ajratsak-chi?\nSonlarni bo‘lish\n3-dars\n1. Qulupnaylarni ikkita teng guruhga ajratamiz.\n3. “?” belgisi o‘rnida qaysi shakl bo‘lishi kerak?\n4. 2 ta savatda jami 18 ta olma bor. Agar 1-savatda \n6 ta olma bo‘lsa, 2-savatda nechta olma bor?\nHar bir guruhdagi qulupnaylar soni \ntengmi? Ularning sonini sanaymiz \nva quyidagicha yozamiz: 8 ÷ 2 = 4\nO‘qilishi: sakkiz bilan ikkining \nbo‘linmasi 4 ga teng.\n6\n18\n?\n@edurtm_uz"
+    },
+    {
+      "page": 92,
+      "chars": 428,
+      "text": "4\n6\n8\n0\n3\n92\n5. Narsalarni 4 ta teng guruhga ajratamiz va \nifo­dalaymiz.\n2. Doirachalar nechta? Nechta guruhga ajratilgan? Har \nbir guruhda nechtadan doiracha bor? \n4. Jami mevalar soni nechta? Ular idishlarda ­\nnech­tadan joylashtirilgan? \n18 ÷ 3 = ?\n3. Toq sonlarni o‘sib borish tartibida, juft sonlarni \nkamayib borish tartibida guruhlarga ajratamiz.\n27\n3\n8\n15\n23\n12\n11\n6\n9\n26\n21\n28\n30\n17\n24\n18\n ÷ \n = \n8 – 2 = ___\n@edurtm_uz"
+    },
+    {
+      "page": 93,
+      "chars": 438,
+      "text": "4\n6\n8\n0\n3\n93\n2. Mevalar nechta guruhga \najratilgan? Ayirish va bo‘­\nlish bilan ifodalaymiz.\nSonlarni bo‘lish\n4-dars\nSO‘M\n100\n-\n+\n=\n=\n=\n-\n=\n-\nSO‘M\n100\n1. Mashinalarni teng guruhlarga ajratamiz va \nifo­da­laymiz. \n ÷ \n = \n ÷ \n = ?\n − \n − \n − \n = 0\n3. Bo‘sh joylarga qanday shakllar mos keladi?\n4. Bo‘sh kataklarga mos sonlarni topib yozamiz. \n5. Doirachalarni teng guruhlarga ajratamiz. Ularni \nbo‘lish bilan ifodalaymiz.\n ÷ \n = \n@edurtm_uz"
+    },
+    {
+      "page": 94,
+      "chars": 535,
+      "text": "4\n6\n8\n0\n3\n94\n12 ÷ __ = __\n2+2+2+2+2+2=12\n12 ÷ 2 =\n12 − 2 = 6 − 2 =\n10 − 2 = 4 − 2 =\n 8 − 2 = 2 − 2 =\n1. 12 ta daftarni 2 tadan qilib nechta o‘quvchiga \ntarqatish mumkin? \n4. Bo‘sh kataklarni to‘ldiramiz. \n3. Hisoblaymiz. \nSonni 2 ga bo‘lish\n5-dars\n8 ÷ 2 = ?\n10 ÷ 2 = ?\n2. 1) 8 ta olmani 2 guruhga \nbo‘lamiz. Har bir guruhdagi \nolmalar soni nechta?\n2) 10 ta nokni 2 tadan qilib \nguruhlarga bo‘lsak, nechta \nguruh hosil bo‘ladi?\n4 ÷ 2 6 ÷ 2 14 ÷ 2 18 ÷ 2 \n8\n10\n2\n4\n6\n7\n9\n3\n1\n5\n16\n× 2 =\n16\n12\n40\n36\n28\n32\n8\n24\n4\n20\n8\n16\n9\n÷ 2 =\n@edurtm_uz"
+    },
+    {
+      "page": 95,
+      "chars": 473,
+      "text": "4\n6\n8\n0\n3\n95\n5. Konfetlar qanday taqsimlanadi? Bo‘lish amalida \nifo­­dalaymiz.\nSonni 2 ga bo‘lish\n6-dars\n1. \n2 ÷ 2 \n4 ÷ 2 \n6 ÷ 2 \n8 ÷ 2 \n10 ÷ 2 \n12 ÷ 2 \n14 ÷ 2 \n16 ÷ 2 \n18 ÷ 2 \n20 ÷ 2 \n3. Rasm asosida tushuntiramiz: sonlar nimani \nbildiradi? Hisoblab, natijani topamiz.\n ÷ \n = ?\n5 × 2 = 10 – \njami daraxtlar soni.\n1 0 ÷ 2 = 5 – \nhar bir qatordagi \ndaraxtlar soni.\n2. Har bir qatordagi doirachalarni ikki guruhga bo‘lamiz. \n1 + 1 + 1 + 1\n4 + 4\n4 × 2\n2 + 2 + 2 + 2\n@edurtm_uz"
+    },
+    {
+      "page": 96,
+      "chars": 429,
+      "text": "4\n6\n8\n0\n3\n96\n1. 18 ta tugmani nechta kiyimga 3 tadan qadash \n­mumkin?\nSonni 3 ga bo‘lish\n7-dars\n6. Shakllarning bo‘laklarini ikkitadan qilib guruhlarga \najra­tamiz va har bir guruhni turli ranglarda bo‘yaymiz.\n4. Tushirib qoldirilgan sonlarni topamiz.\n5. Hisoblaymiz. \n2 ÷ 2\n6 ÷ 2\n14 ÷ 2\n10 ÷ 2\n16 ÷ 2\n20 ÷ 2\n18 −3 −3 −3 −3 −3 −3 = 0\n18 ÷ 3 = 6\n2. Namunadagidek bajaramiz.\n3\n3\n3\n9\n3\n3\n3\n9\n+\n+\n×\n÷\n=\n=\n=\n2\n4\n10\n12\n16\n20\n@edurtm_uz"
+    },
+    {
+      "page": 97,
+      "chars": 494,
+      "text": "4\n6\n8\n0\n3\n97\n4. To‘g‘ri javoblarni topamiz va yozamiz.\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\n+\n+\n+\n+\n×\n÷\n=\n=\n=\n3. Bo‘sh joylarni to‘ldiramiz.\n5. Hisoblaymiz. \n6 ÷ \n = 2\n ÷ 2 = 5\n3 ÷ \n = 1\n4 ÷ 2 = \n9 ÷ \n = 3\n ÷ 2 = 4\n ÷ 3 = 2\n8 ÷ \n = 4\n1. Chizma asosida hisoblaymiz.\nSonni 4 ga bo‘lish\n8-dars\n4 × 3 = 12\n12 ÷ 4 = 3\n0 1 2 3 4 5 6 7 8 9 10 1 1 12 \n0 1 2 3 4 5 6 7 8 9 \n30\n27\n24\n?\n?\n15\n?\n?\n6\n?\n÷3\n÷3\n3\n2\n6\n5\n9\n1\n12\n4\n15\n3\n18\n10\n21\n9\n24\n6\n27\n7\n30\n8\n@edurtm_uz"
+    },
+    {
+      "page": 98,
+      "chars": 487,
+      "text": "4\n6\n8\n0\n3\n98\n3. To‘g‘ri javoblarni topamiz va yozamiz.\n4 marta orttiramiz\n2 marta orttiramiz\n?\n?\n2. Natijalarni taqqoslaymiz.\n÷4\n÷4\n40\n6\n24\n3\n36\n2\n8\n9\n12\n10\n4\n4\n16\n7\n28\n1\n20\n5\n32\n8\n4 + 4 2 × 4 4 × 2 \n8 −4 8 ÷ 4 8 ÷ 2\n4. Rasmdan foydalanib hisoblaymiz.\n5. Chumolilar guruhi 28 ta bug‘doy \nboshog‘ini teng miqdorda to‘plashdi. \nUlar 4 ta guruh bo‘lib ishlagan \nbo‘lsa, har bir guruh nechtadan \nboshoq to‘plagan?\n6. 3 ga va 4 ga bo‘linadigan sonlarni topamiz va \najratib yozamiz.\n@edurtm_uz"
+    },
+    {
+      "page": 99,
+      "chars": 531,
+      "text": "4\n6\n8\n0\n3\n99\n2. 35 nafar askar 5 qatordan bo‘lib saflandi. Har bir \nqatorga necha nafardan askar joylashgan?\nSonni 5 ga bo‘lish\n9-dars\n1. Jami muzqaymoqlar nechta? Har bir idishda \nnech­tadan muzqaymoq bor? \n+\n+\n+\n+\n=\n8\n8\n8\n8\n8\n8\n5 ×\n=\n5\n÷\n=\n3. Ketma-ketlik qanday ortib boryapti?\n4. Guldastalar soni nechtadan?\nGullar \nnomi \nOlib \nkelindi\nGullar soni \n(1 ta guldastada)\nGuldastalar \nsoni\nLola\n45\n5\n?\nChinnigul\n30\n5\n?\nAtirgul\n24\n3\n?\n5. Hisoblaymiz.\n2 × 5 \n4 × 5 \n7 × 5 \n10 ÷ 2 \n20 ÷ 5 \n35 ÷ 5 \n11\n13\n16\n20\n25\n?\n?\n46\n?\n65\n@edurtm_uz"
+    },
+    {
+      "page": 100,
+      "chars": 540,
+      "text": "4\n6\n8\n0\n3\n100\nSonni 6 ga bo‘lish\n10-dars\n1. Bo‘lish qanday bajarilgan?\n20 ÷ 5 = ?\n20 ÷ 4 = ?\n24 ÷ 6 = ?\n24 ÷ 4 = ?\n8\n÷4\n×4\n?\n4. Hisoblaymiz.\n÷5\n×5\n10\n?\n÷6\n×6\n18\n?\n2. Kim tez hisoblaydi?\n5 marta \nkamaytiramiz\n5\n10 15 20 25 30 35 40 45 50\n6 marta \nkamaytiramiz\n6\n12 18 24 30 36 42 48 54 60\n3. Olmaxon archa daraxtigacha bo‘lgan 6 metr \nmasofaga 3 marta sakradi. U keyingi daraxtgacha \nyana necha marta sakrashi kerak?\n0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\n5. Qaysi ko‘pburchak tushirib qoldirilgan? Shakllarni \nchizamiz.\n?\n@edurtm_uz"
+    },
+    {
+      "page": 101,
+      "chars": 576,
+      "text": "4\n6\n8\n0\n3\n101\n5. Hisoblaymiz.\nSonni 7 ga bo‘lish\n11-dars\n1. Rasmga qarab, bo‘lishni tushuntiramiz.\n7 ÷ 7 = ? \n14 ÷ 7 = ? \n21 ÷ 7 = ?\n2. Hisoblaymiz.\n÷7\n70\n2\n28\n6\n42\n4\n49\n7\n14\n10\n÷7\n35\n9\n63\n3\n21\n5\n7\n8\n56\n1\n3. Uch xil rangdan ikkitasini tanlashning nechta yo‘li \nbor? Chizmadagi har bir kesma nimani anglatadi?\nqizil\nko‘k\nsariq\n4. Rasm asosida ifodalarning qiymatini topamiz.\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\nRANGLI QALAM\n7 х 5 = ?\n35 ÷ 5 = ?\n35 ÷ 7 = ?\n14 ÷ 2\n21 ÷ 7\n28 ÷ 4\n7 ÷ 7\n60 ÷ 6\n12 ÷ 3\n28 ÷ 7\n18 ÷ 3\n56 ÷ 7\n70 ÷ 7\n@edurtm_uz"
+    },
+    {
+      "page": 102,
+      "chars": 462,
+      "text": "4\n6\n8\n0\n3\n102\n8 × 5 = ? 40 ÷ 8 = ? \n ÷ \n = \nSonni 8 ga bo‘lish\n12-dars\n1. Har bir savatda nechtadan koptok bor? Savatdan \ntashqarida-chi? \n2. Hisoblashlarni tushuntiramiz.\n8 ÷ 8 = ? \n16 ÷ 8 = ? \n24 ÷ 8 = ?\n3. Hisoblaymiz va mos holda kataklarni bo‘yaymiz.\n2 × 3 \n3 × 2 \n6 ÷ 2 \n8 ÷ 2 \n4. Hisoblaymiz. \n56\n÷7\n+56\n÷8\n+7\n−8\n×7\n+7\n...\n...\n...\n...\n...\n...\n...\n5. Jadvalni to‘ldiramiz.\n6\n2\n8\n4\n7\n3\n1\n5\n9\n10\n48\n56\n72\n64\n16\n48\n32\n56\n80\n24\n40\n72\n8\n8\n7\n9\n× 8\n÷ 8\n@edurtm_uz"
+    },
+    {
+      "page": 103,
+      "chars": 594,
+      "text": "4\n6\n8\n0\n3\n103\n1. Hisoblashlar qanday bajariladi? \n5. O‘rmonchilar 90 ta ko‘chatni 9 ta qatorga ekishgan \nbo‘lsa, har bir qatorga nechtadan daraxt ekilgan? \n6. Jadvalni to‘ldiramiz.\n10\n5\n6\n8\n4\n2\n1\n7\n3\n9\n90\n81\n54\n18\n81\n36\n63\n27\n45\n90\n9\n72\n6\n7\n10\n× 9\n÷ 9\nSonni 9 ga bo‘lish\n13-dars\n2. Hisoblaymiz.\n9 ÷ 9 = ? \n18 ÷ 9 = ? \n27 ÷ 9 = ?\n3. Eng katta ikki xonali son bilan eng kichik ikki xonali \nsonning ayirmasi nechaga teng?\n4. Qaysi sonlar 9 ga bo‘linadi? Qaysilari bo‘linmaydi?\n54\n90\n39\n82\n19\n18\n63\n72\n90\n9\n?\n=\n0\n10\n20\n30\n40\n50\n60\n70\n80\n90 100\n90 − 10 − \n − \n − \n − \n − \n − \n − \n − \n = 0\n@edurtm_uz"
+    },
+    {
+      "page": 104,
+      "chars": 543,
+      "text": "4\n6\n8\n0\n3\n104\nSonni 10 ga bo‘lish\n14-dars\n3. To‘g‘ri, o‘tkir va o‘tmas burchaklarni topamiz.\n1. Namuna asosida sonlarni 1 ga va 10 ga bo‘lishni \ntushuntiramiz va natijalarni yozamiz. \n4. O‘yinchoqlar to‘plamida jami nechta detal mavjud? \n52 ÷ 52 \n40 ÷ 10 \n24 ÷ 24 \n50 ÷ 10\n94 ÷ 1\n90 ÷ 10\n70 ÷ 10 \n56 ÷ 1\n5÷1 \n8÷1\n9÷9\n÷1\n×1\n5\n?\n10÷10 \n30÷10\n50÷10\n÷10\n×10\n50\n?\n2. Hisoblaymiz.\nKatta detallar − 10 ta\nO‘rtachasi − ?, 5 marta ko‘p\nKichiklari − ?, 10 ta ko‘p \n5. Hisoblaymiz. \n34\n+ 66\n65\n+ 35\n59\n− 26\n59\n− 19\n50\n− 10\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n@edurtm_uz"
+    },
+    {
+      "page": 105,
+      "chars": 494,
+      "text": "4\n6\n8\n0\n3\n105\nSonni 10 ga bo‘lish\n15-dars\n1. Rasmdan foydalanib bo‘sh kataklarni to‘ldiramiz.\n2. Yodda tutamiz!\n3. 60 dona mevani 10 ta qutiga nechtadan joylash \nmumkin?\n6. Hisoblaymiz. \n3 × \n = 30\n30 ÷ \n = 3\n30 ÷ \n = 10\nSonni 0 ga bo‘lish mumkin emas!\n2 ÷ 0\n4. Qaysi sonlar 10 ga bo‘linadi? Qaysilari bo‘linmaydi?\n5. Ikkita kesma chizib, kvadrat­\nni 8 ta bir xil uchburchakka \najratamiz.\n10 ÷ 1 \n10 ÷ 10 \n30 ÷ 1 \n40 ÷ 1 \n20 ÷ 1 \n20 ÷ 10 \n30 ÷ 10 \n40 ÷ 10 \n40\n55\n20\n75\n15\n70\n60\n25\n54\n@edurtm_uz"
+    },
+    {
+      "page": 106,
+      "chars": 459,
+      "text": "4\n6\n8\n0\n3\n106\nBo‘lishga doir masalalar\n16-dars\n1. \n15 ÷ 3 = 5\nbo‘linuvchi \nbo‘linma \nbo‘luvchi \n12 ÷ 3 = 4\n2. Basketbol musobaqasida 18 nafar sportchi 2 ja­mo­\na­ga bo‘lingan. Har bir jamoada nechta o‘yinchi bor?\n4. Jami konfetlar nechta? Har bir bolaga nechtadan \nberilgan? Ifoda tuzib, hisoblaymiz. \n3. Har bir likopchada nechtadan olma bo‘ladi?\n5. Doiralarni ranglari bo‘yicha guruhlarga ajratsak, har \nbir guruhda ularning soni teng bo‘ladimi? \n@edurtm_uz"
+    },
+    {
+      "page": 107,
+      "chars": 519,
+      "text": "4\n6\n8\n0\n3\n107\nBo‘lishga doir masalalar\n17-dars\n2. Jasur 28 ta quyonni 4 ta katakka teng taqsim­-\nladi. Har bir katakda nechtadan quyon bor?\n4. Shakllarni ikkitadan guruhga ajratamiz va ularni turli \nranglarda bo‘yaymiz.\n5. Taqqoslaymiz. \n1. Hisoblaymiz.\n4 ÷ 2 = 2\n_ ÷ _ = _\n_ ÷ _ = _\n_ ÷ _ = _\n3. Do‘konga necha quti sut olib kelingan?\nJami \nmahsulotlar\n100 ta\n?\n50 ta\n? ta, dan \n5 marta kam\n? ta, dan \n5 ta ko‘p\n14 ÷ 7 \n 14 ÷ 2\n15 ÷ 5 \n 15 ÷ 3\n21 ÷ 3 \n 21 ÷ 7\n18 ÷ 3 \n 18 ÷ 2\n24 ÷ 6 \n 24 ÷ 3\n30 ÷ 5 \n 30 ÷ 6\n@edurtm_uz"
+    },
+    {
+      "page": 108,
+      "chars": 572,
+      "text": "4\n6\n8\n0\n3\n108\nKo‘paytirish va bo‘lishga \ndoir masalalar\n18-dars\n1. Rasm asosida bo‘sh kataklarni to‘ldiramiz.\n4. Siniq chiziq uzunligi kesma uzunligidan necha \nmarta katta? Kesma uzunligi siniq chiziq uzunligidan \nnecha marta kichik?\n10 cm\n10 cm\nGuruhlar soni = \n3 + 3 + 3 = \n3 × 3 = \n4 × 6 = \n6 × 4 = \n24 ÷ 6 = \n24 ÷ 4 = \n2. Hisoblaymiz.\n18\n÷2\n×2\n?\n÷3\n×3\n30\n?\n÷4\n×4\n36\n?\n3. 12 cm uzunlikda kesma chizamiz. Uni har biri 4 \ncm uzunlikdagi bo‘laklarga bo‘lamiz. Nechta kesma \nhosil qildik? Natijani yozamiz.\n5. Rasm asosida hisoblaymiz. \n6 × 4\n4 × 6\n24 ÷ 4\n24 ÷ 6\n@edurtm_uz"
+    },
+    {
+      "page": 109,
+      "chars": 590,
+      "text": "4\n6\n8\n0\n3\n109\nKo‘paytirish va bo‘lishga \ndoir masalalar\n19-dars\n3. Olmaxon qo‘ziqoringa da­raxtgacha bo‘lgan \nmaso­fadan necha marta kam sakrab yetib boradi?\n4. Hisoblaymiz. \n1. Rasmdan foydalanib hisoblashlarni bajaramiz.\n2 × \n = 10\n10 ÷ \n = 2\n10 ÷ \n = 5\n3 × \n = 18\n18 ÷ \n = 3\n18 ÷ \n = 6\n2. Doiralarni necha xil \nusulda guruhlarga ajratish \nmumkin?\n0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\n53\n+ 12\n53\n− 12\n67\n+ 23\n67\n− 23\n75\n− 22\n75\n+ 22\n5. 20 nafar o‘quvchi muzeyga chipta olish uchun 2 \nqatorga teng bo‘linib navbatga turdi. Har bir qatorda \nnecha nafardan o‘quvchi bor?\n@edurtm_uz"
+    },
+    {
+      "page": 110,
+      "chars": 528,
+      "text": "4\n6\n8\n0\n3\n110\nKo‘paytirish va bo‘lish \nnatijalarini tekshirish\n20-dars\n1. Namuna asosida natijalarni tekshiramiz.\n3 × 4 = \n3 × 4 = 12 \n4 × 3 = \n12 ÷ 4 = \n12 ÷ 3 = 4 \n2. Ko‘paytirish bilan tek­\nshiramiz va yozamiz.\n10 ÷ \n = 5\n × 5 = 10\n4. Namuna asosida hisoblaymiz.\n2 × 4 = 8 \n8÷2=4\n8÷4=2\n20 cm\n12 cm\n15 cm\n25 cm\n20 cm\n6 × 7 = 42 \n8 × 7 = ? \n5. Shakllar chizamiz va tomonlari uzunliklarini topamiz. \n3. Jadval asosida hisoblaymiz. \nHayvon \nbolalari\nTarozi toshlari soni\nOg‘irligi \n(kg)\n2\n4\n1\n?\n1\n?\n2\n11\n?\n2\n3\n17\n2\n5\n1\n@edurtm_uz"
+    },
+    {
+      "page": 111,
+      "chars": 710,
+      "text": "4\n6\n8\n0\n3\n111\nKo‘paytirish va bo‘lish \nnatijalarini tekshirish\n21-dars\n1. Bo‘lishni ko‘paytirish bilan tekshiramiz.\n3. Qutilarni qanday guruhlarga ajratish mumkin?\n4. Namuna asosida hisoblaymiz.\n2. Hisoblaymiz va har bir natijani tushuntiramiz.\n5. Hisoblaymiz. \n1 5 ÷ 5 = ? \n4 × 7 = 2 8\n7 × 4 = 2 8\n2 8 ÷ 7 = 4\n2 8 ÷ 4 = 7\n0 \n1 \n2 \n3 \n4 \n5 \n6 \n7 \n8 \n9 10 11 12 13 14 15\n \n3\n2\n1\n56 kg kartoshka omborga olib \nkelindi. Ular 8 ta qopchaga \nqadoqlandi. Qopchalarning har \nbiriga \nnecha \nkilogrammdan \nkar­toshka solindi?\nOmborda 8 ta qopchaga 7 \nkilogrammdan \nkartoshka \nsolindi. Jami necha ki­lo­\ngramm kartoshka qadoq­\nlandi?\n24 +32\n28\n7\n4\n18\n?\n2\n12\n6\n?\n21\n7\n?\n−28\n−20\n×2\n÷4\n+6\n...\n...\n...\n...\n...\n...\n@edurtm_uz"
+    },
+    {
+      "page": 112,
+      "chars": 593,
+      "text": "4\n6\n8\n0\n3\n112\nUzunlik o‘lchov birligi – \nmillimetr\n22-dars\n1. Tushuntiramiz.\nQisqacha mm ko‘rinishida yoziladi.\n1 cm = 10 mm 1 dm = 100 mm\n1 m = 10 dm 1 dm = 10 cm\n2 cm 3 mm = \n mm\n5 cm = \n mm\n8 cm 6 mm = \n mm\n20 mm = \n cm\n6 cm 2 mm = \n mm\n40 mm = \n cm\n3 cm 70 mm = \n mm\n60 mm = \n cm\n7 cm 9 mm = \n mm\n cm \n mm = \n mm\n1 m\n10\n10\n10\n1 dm\n1 cm\n1 mm\n1 cm\n1 mm\n0 \n1 \n2 \n3 \n2. Kesmalarning uzunligini millimetrda ifodalaymiz.\n3. Natijalar nimaga teng?\n4. Uchinchi \nvertolyot \nnecha metr\nbalandlikda? \n64 m\n26 m\n27 m\n? m}\n}\n5. Hisoblaymiz. \n0 \n1 \n2 \n3 \n4 \n5 \n6 \n7 \n8 \n9 \n10\n1 1\n1 2 \n13 \n14 \n@edurtm_uz"
+    },
+    {
+      "page": 113,
+      "chars": 673,
+      "text": "4\n6\n8\n0\n3\n113\nUzunlik o‘lchov birligi – \nmillimetr\n23-dars\n1. Kesmani chizg‘ich yordamida o‘lchaymiz va bo‘sh \nkataklarni to‘ldiramiz.\n3. Narsalar uzunligini chamalab topamiz va taqqos­\nlaymiz. Qaysi biri eng uzun? Eng qisqasi-chi?\n20 cm\n2 m\n10 cm\n1 m\n2 cm\n4 cm\n7 cm 20 mm = \n mm\n1 dm 20 cm = \n cm\n1 cm 1 mm = 11 mm\n1 cm 8 mm = \n mm\n2 cm 3 mm = \n mm\n4 cm 5 mm = \n mm\n7 cm 8 mm = \n mm\n9 cm 4 mm = \n mm\n4 dm 10 mm = \n cm\n2 dm 20 mm = \n cm\n cm \n mm = \n mm\n2. Hisoblaymiz.\n5. Hisoblaymiz. \n0 \n1 \n2 \n3 \n4 \n5 \n6 \n7 \n8 \n9 \n10\n1 1\n1 2 \n13 \n14 \n4. Uzunliklarni millimetrlarda ifodalaymiz va shakllar­\nning perimetrini topamiz.\n2 cm\n2 cm\n2 cm\n2 cm\n2 cm\n2 cm\n3 cm\n2 cm\n4 cm\n@edurtm_uz"
+    },
+    {
+      "page": 114,
+      "chars": 601,
+      "text": "4\n6\n8\n0\n3\n114\nUzunlik o‘lchov birligi – \nmillimetr\n24-dars\n1. Qalamlarning \nuzunligini chamalab \ntopamiz.\n \n1 \n2 \n3 \n4 \n5 \n6 \n7 \n8 \n9 \n10\n11\n 12 \n13 \n14 \n \n1 \n2 \n3 \n4 \n5 \n6 \n7\n8 \n9 \n10\n11\n 12 \n13 \n14 \n70 mm = \n cm\n100 mm = \n cm\n12 mm = \n cm \n mm\n45 mm = \n cm \n mm\n89 mm = \n cm \n mm\n92 mm = \n cm \n mm\n1-tomon \n mm\n2-tomon \n mm\n3-tomon \n mm\n × 5\n ÷ 2\n ÷ 3\n − 3\n × 4\n × 2\n9 ÷ 3\n − 5\n2. Hisoblaymiz.\n3. Uchburchak tomonlarini o‘lchaymiz va millimetrlar­\nda ifodalaymiz.\n4. Ko‘rsatilgan yo‘nalishda hisoblashni bajaramiz.\n5. Namuna asosida\njadvalni to‘ldiramiz. \nmillimetr\nsantimetr\n80\n8\n70\n9\n60\n@edurtm_uz"
+    },
+    {
+      "page": 115,
+      "chars": 514,
+      "text": "4\n6\n8\n0\n3\n115\nKatakli daftarga chizilgan \nshakllar yuzi\n25-dars\n2 × 3 =\n3 × 2 =\n3 × 4 =\n4 × 3 =\n4. Hisoblaymiz.\n2. To‘g‘ri to‘rtburchaklar\nnechta katakdan\niborat? Sa­naymiz \nva yozamiz.\n3. To‘g‘ri to‘rt­bur­chak yuzini quyidagicha hisoblash \nham mumkin: \n5. Shakllarni chizib, \nbo‘yaymiz va yuzini \nhisoblaymiz. \n1. Shakllarni kataklarni sanash orqali chizamiz va \nbo‘yaymiz.\nTo‘g‘ri to‘rtburchakni tashkil qilgan \nkataklar soni uning yuzini ifodalaydi. \n÷\n4\n8\n16\n4\n2\n32\n÷\n3\n6\n12\n4\n2\n24\n÷\n5\n10\n10\n2\n1\n40\n@edurtm_uz"
+    },
+    {
+      "page": 116,
+      "chars": 520,
+      "text": "4\n6\n8\n0\n3\n116\nKatakli daftarga chizilgan \nshakllar yuzi\n26-dars\n1. To‘g‘ri to‘rtburchaklar yuzini topamiz.\n4 × 7 − 16\n8 × 5 + 20\n7 × 9 \n 65 37 + 31 \n 55 + 23 28 ÷ 7 \n 18 ÷ 6 \n56 ÷ 7 + 8\n8 × 8 − 49\n24 ÷ 6 − 4\n70 ÷ 7 − 9 \n2. Hisoblaymiz.\n3. Ajratilgan joylarning yuzini kataklarni sanab topamiz \nva jadvalni to‘ldiramiz. \nAjratilgan joylar Yuzi (kataklarda)\nHovlidagi bog‘\nMehmonxona \nYo‘lak\n8 katak\nOshxona \nYotoqxona\nJami \n4. Taqqoslaymiz. \n5. Robot rasmini\nkataklarni bo‘yab\nchizamiz. Jami \nkataklar nechta? \n@edurtm_uz"
+    },
+    {
+      "page": 117,
+      "chars": 55,
+      "text": "SONLI VA HARFLI IFODALAR. \nTENGLAMALAR\n6-BOB\n@edurtm_uz"
+    },
+    {
+      "page": 118,
+      "chars": 909,
+      "text": "4\n6\n8\n0\n3\n118\nSonli ifodalar \n1-dars\nSonli ifoda sonlar va amallardan tashkil topadi.\n10 + 5, 75 − 50, 82 + 4 − 10, \n6 × 5 + 10, 72 ÷ 8 × 5 − 4 + 1 \nSonli ifodalar so‘zlar yordamida ham ifodalanadi: \n50 dan 5 ta kam, 6 dan 5 marta ko‘p.\n1. Olimada 16 ta olma bor. Menda va ukamda bir \nnechta olma bor. \nMening olmalarim \nOlimanikidan \n5 ta ko‘p. \nSonli ifoda: 16 + 5\nMening olmalarim \nukamnikidan \n3 marta ko‘p. \nSonli ifoda: 7 × 3\nUkamning olmalari \nmenikidan \n3 marta kam. \nSonli ifoda: 21 ÷ 3\nUkamning \nolmalari \nOlimanikidan \n9 ta kam. \nSonli ifoda: 16 − 9\n2. Sonli ifodalarni yozamiz va qiymatini topamiz. \n18 dan 5 ta ko‘p; 35 dan 14 ta kam; 10 dan 5 marta \nko‘p; 81 dan 9 marta kam; 6 va 9 ning ko‘paytmasi.\n3. Avtobusda 17 nafar yo‘lovchi bor. Vaziyatlarga mos \nsonli ifoda tuzib, qiymatini topamiz:\n4 nafar yo‘lovchi bekatda tushib qoldi; \navtobusga 6 nafar yangi yo‘lovchi chiqdi.\n−\n=\n+\n=\n@edurtm_uz"
+    },
+    {
+      "page": 119,
+      "chars": 695,
+      "text": "4\n6\n8\n0\n3\n119\n4. Rangli toshchalar qan­\nday taq­simlangan? Sonli \nifoda \ntuzib, \nqiymatini \ntopamiz. \n5. Ifodalarni yozamiz va qiymatini topamiz. \n10 dan 5 ta ko‘p; 25 dan 14 ta kam; 4 dan 5 marta \nko‘p; 24 dan 6 marta kam; 38 va 17 ning yig‘indisi; \n44 va 19 ning ayirmasi; 2 va 9 ning ko‘paytmasi.\nSonli ifodalar \n2-dars\n1. Namuna asosida mos sonli ifodalarni yozamiz. \n1) 10, 4 va 2 ning yig‘indisi: 10 + 4 + 2;\n2) 10 va 4 ning ayirmasidan 2 ta kam; \n3) 10 va 4 ning ko‘paytmasidan 2 ta ko‘p. \n2. Namuna asosida hisoblaymiz.\n26 + 34 − 20 \n32 − 14 + 16\n1\n1\n2\n2\n19 + 14 − 5 100 − 45 + 30 28 + 36 + 17\n40 cm\n32 cm\n5 cm\n8 cm\n8 cm\n24 cm\n4 cm\n4 cm\n3. Shakllarning perimetri nimaga teng? \n@edurtm_uz"
+    },
+    {
+      "page": 120,
+      "chars": 580,
+      "text": "4\n6\n8\n0\n3\n120\n6\n16\n+\n+\n+\n×\n×\n× 60\n40\n5\n2\n10\n8\n7\n4. Namuna asosida hisoblaymiz.\n5 × 8 ÷ 4 45 ÷ 5 × 6 42 ÷ 7 ÷ 2\n70 + 15 − 30 \n95 − 40 + 15 \n48 ÷ 8 × 6 \n3 × 8 ÷ 4 \n5. Hisoblashlar qanday bajariladi? \n82 − (46 − 14) = 50\n1\n2\n1\n2\n6 × (30 − 20) = 60\n1\n2\n90 ÷ (2 × 5) = 9\n6. Hisoblaymiz.\nQavsli va qavssiz sonli ifodalar\n3-dars\nEslaymiz: qavsli sonli \nifodaning qiymatini \ntopish uchun dastlab \nqavsdagi amallar \nbajariladi. \n1. Hisoblaymiz. \n28 − (10 − 2) 3 × (8 ÷ 2) (4 + 2) × 2 \n24 ÷ 8 × 4 \n1\n2\n 6 × 3 ÷ 9\n1\n2\n2. Shakllar ketma-ket­\nligi qanday tuzilgan?\nDavom ettiramiz. \n@edurtm_uz"
+    },
+    {
+      "page": 121,
+      "chars": 758,
+      "text": "4\n6\n8\n0\n3\n121\n(0 × 7) + 2\n(13 − 10) + 7 \n5 + (1 × 3)\n(16 − 7) + 8\n(12 + 24) ÷ 9\n(67 − 18) ÷ 7 × 3\n9 ÷ 3 + 4 × 6\n2 × 10 − 12 ÷ 2\n5 × (1 + 9)\n15 + (11 − 8) \n5. Ifodalarning qiymatlarini topamiz.\n3. Natijalarni taqqoslaymiz. Qanday xulosaga keldingiz?\n20 + 6 − 3\n20 + (6 − 3)\n20 − 6 + 3\n20 − (6 + 3)\n(3 × 4) ÷ 2 \n3 × (4 ÷ 2)\n4. “Zakovat” o‘yinida “Donolar” jamoasi 15 ta, \nQavsli va qavssiz sonli ifodalar\n4-dars\n1. Hisoblash jarayonini o‘rganamiz. \nAmallarni \nbajarish tartibi:\n1. ( ) \n2. × ÷ \n3. + −\n6 ÷ 2 + 7 × 5 = 38\n1) 6 ÷ 2 = 3\n2) 7 × 5 = 35\n1) 3 + 35 = 38\n1\n3\n2\n2. Hisoblaymiz.\n18 ÷ (6 + 12 ÷ 4)\n1\n2\n3\n(25 − 10) ÷ 3\n1\n2\n“Zuk­ko­lar” jamoasi esa ulardan \n8 ta ko‘p savolga to‘g‘ri javob \nberishdi.Bilimdonlar jami nechta \nsavolga javob ber­gan?\n@edurtm_uz"
+    },
+    {
+      "page": 122,
+      "chars": 523,
+      "text": "4\n6\n8\n0\n3\n122\n3. Usmonning bo‘yi\ngo‘dakligidan buyon \nnecha santimetrga \no‘s­gan? \n5. Hisoblaymiz.\n4. Qo‘zichoqlarning tuyoqlari jami nechta?\n15\n 33\n+ 40\n43\n 21\n+ 5\n10\n 20\n+ 13\n76\n 22\n+ 1\n11\n 13\n+ 12\n31\n 12\n+ 6\nQavsli va qavssiz sonli ifodalar\n5-dars\n1. Hisoblaymiz. \n32 + 9 × (19 − 16)\n5 × 9 − (18 ÷ 6)\n2. Sonli ifodalarni so‘zlar bilan yozamiz.\n(7 + 3) − 4 7 va 3 ning yig‘indisidan 4 ta kam.\n4 + (7 × 3) (8 × 3) ÷ 4 (6 + 2) × 5\n4 oylik\n55 cm\n3 yosh\n70 cm\n5 yosh\n85 cm\n3. Narsalar uzunliklari necha santimetr? \n@edurtm_uz"
+    },
+    {
+      "page": 123,
+      "chars": 467,
+      "text": "4\n6\n8\n0\n3\n123\n4. Yo‘lni ta’mirlash bir kunda yakunlandimi? \nKunning 1-yarmida: 32 m\nKunning 2-yarmida: 40 m\nYo‘l uzunligi: 90 m\n5. Hisoblaymiz.\n9 × 5 − 12\n80 − 30 − (30 + 20)\n5 × 8 + 39\n3 × 5 + 2 × 4\nHarfli ifodalar\n6-dars\nHarfli ifoda harflar, sonlar va amallardan tashkil topadi. \na + 7 9 − x b − 10 18 − y\nBosma\nYozmasi\nTalaffuzi\nA a\nA a\na\nB b\nB b\nbe\nBosma\nYozmasi\nTalaffuzi\nX x\nX x\niks\nY y\nY y\nigrek\nHarfli ifodalarda ko‘p uchraydigan lotin harf­lari­:\n@edurtm_uz"
+    },
+    {
+      "page": 124,
+      "chars": 724,
+      "text": "4\n6\n8\n0\n3\n124\n1. Ifodalarni namuna asosida o‘qiymiz ва yozamiz. \na va 43 ning ayirmasi \n15 − 7 21 + x 23 + a 45 + 2 a − 9 \n90 − 36 13 + b 60 + 27 29 − x 78 − y \n82 − x 47 + y 27 + 33 a − 45 \nb va 55 ning yig‘indisi \nx va 5 ning yig‘indisi\nYozilishi: x + 5\nO‘qilishi: iks qo‘shuv besh\n10 va y ning ayirmasi\nYozilishi: 10 − y \nO‘qilishi: o‘n ayiruv igrek\n2. Qaysilari harfli ifodalar? O‘qiymiz. \n3. Rasmlar o‘rniga sonlar \nqo‘yib ifoda tuzamiz va \nqiymatini topamiz. \n+ 2 = 7\n− 1 =\n+ 8 =\n− + = \n=\n=\n=\n5. Amallarni ketma-ketlikda hisoblaymiz. \n4. Qaysi shakl tushirib qoldirilgan? Uning tomoni va \nburchaklari nechtadan? \n?\n?\n76\n20\n30\n8\n60\n2\n7\n5\n50\n8\n6\n-\n+\n-\n-\n-\n-\n=\n+\n+\n+\n+\n6. Harfli ifodalarni o‘qiymiz va yozamiz.\n@edurtm_uz"
+    },
+    {
+      "page": 125,
+      "chars": 743,
+      "text": "4\n6\n8\n0\n3\n125\n10 va y ning ayirmasidan 2 ta ko‘p\nYozilishi: 10 − y + 2\nO‘qilishi: o‘n ayiruv igrek qo‘shuv ikki\n1. Harfli ifodalarni o‘qiymiz va mos yozuvni topamiz. \n7 va x ning yig‘indisi; 20 va y ning ayirmasi; \na va 16 ning ayirmasi; 10 qo‘shuv b; x ayiruv 72.\n10 + b\na − 16\n20 − y\nx − 72\n7 + x\nHarfli ifodalar\n7-dars\n2. Ifodalarni namuna asosida o‘qiymiz ва yozamiz. \na va 4 ning ayirmasidan 2 ta kam; \nb va 4 ning yig‘indisidan 2 ta kam. \n3. Chizma asosida qo‘shish va ayirishga doir ifodalar \ntuzamiz. \n31 − \n − \n = 18\n13 + \n + \n = 31\n 1 3 1 4 1 5 1 6 1 7 1 8 \n1 9 \n2 0 2 1 \n2 2 2 3 2 4 25 26 27 28 29 30 31\n10\n8\n-10\n-3\n4. Qaysi javobda ifodalarning qiymati o‘sish tartibida \nkeltirilgan? \nA)\nC)\nB)\n14\n+ 21.\n25\n+ 34.\n32\n+ 17.\n@edurtm_uz"
+    },
+    {
+      "page": 126,
+      "chars": 686,
+      "text": "4\n6\n8\n0\n3\n126\n5. Jadvalni to‘ldiramiz va tahlil qilamiz. \n1. Ifodalarni namuna asosida o‘qiymiz ва yozamiz. \nJami\nGullar rangi\nGullar soni\n6. Rasmga mos ifoda tuzamiz va qiymatini topamiz. \nTuzgan ifodamizni so‘zlar bilan yozamiz.\n60 61 62 63 \n 65 66 67 68 69 70 \n64\nHarfli ifodalar\n8-dars\nKo‘paytirish va bo‘lishga doir harfli ifodalar \na × 7 9 × y b ÷ 10 18 ÷ x\n2. Qaysilari harfli ifodalar? O‘qiymiz.\nx va 4 ning ko‘paytmasi\nYozilishi: x × 4 \nO‘qilishi: iks ko‘paytiruv to‘rt\n y va 5 ning bo‘linmasi\nYozilishi: y ÷ 5 \nO‘qilishi: igrek bo‘luv besh\n9 va a ning bo‘linmasi \n8 va b ning ko‘paytmasi\n 2 × a a ÷ 3 24 ÷ x + 76 25 ÷ x 20 ÷ 4\n9 × b 4 ÷ a 13 + y 99 − 33 5 × y − 10 \n@edurtm_uz"
+    },
+    {
+      "page": 127,
+      "chars": 490,
+      "text": "4\n6\n8\n0\n3\n127\n3. Jami koptoklar nechta? \n3 × \n = ?\n ÷ 8 = ?\n4. Ifodalarni o‘qiymiz va qiymatlarini topamiz. \n4 × 7 − 16 30 ÷ 6 × 5 70 ÷ 7 + 90\n5. Chizma asosida bo‘lish va ko‘paytirishga doir \nifo­dalar tuzamiz. \n42 ÷ \n = \n × 7 = \n0 \n 6\n12 \n 18 \n24 \n30 \n 36 42 \n 48 \n \n-6\n-6\n-6\n-6\n-6\n-6\n-6\n6. Kapalaklarni nechta \nguruhga bo‘lish mum­\nkin? Ifodalar tuzamiz.\n1. Hisoblash qanday bajarilgan? \nTarkibiy qismlar \norasidagi bog‘lanishlar \n9-dars\n38 + 23 = 61\n61 − 38 = 23\n61 − 23 = 38\n@edurtm_uz"
+    },
+    {
+      "page": 128,
+      "chars": 651,
+      "text": "4\n6\n8\n0\n3\n128\n61 − 38 = 23\n61 − 23 = 38\n38 + 23 = 61\n1-qo‘shiluvchi\n1-qo‘shiluvchi\nyig‘indi\nyig‘indi\nyig‘indi\n2-qo‘shiluvchi\n2-qo‘shiluvchi\n2-qo‘shiluvchi\n2. Namunaga qarab mashqlarni bajaramiz. \nQanday xulosaga keldingiz? \n4. Rasm asosida ifoda tuzamiz va qiymatini topamiz.\nkg\nkg\nkg\nkg\n+\n?\n+\n+\n37 kg\n28 kg\n15 kg\n3. Agar yuqoridan hisoblasak, Laylo 4-qavatda \nya­shaydi. Uy 9 qavatli bo‘lsa, Laylo nechanchi \nqavatda yashaydi?\n5. Hisoblaymiz. Bo‘sh joylarni to‘ldiramiz. \n46 + 39 = ? 85 − 46 = ? 85 − 39 = ?\n27 + 15 32 + 55 72 + 28\n1) \n + 29 = 55\n 55 − 29 = \n2) \n + 44 = 88\n 88 − 44 = \n3) \n + 63 = 84\n 84 − 63 = \n4) \n + 33 = 55\n 55 − 33 = \n@edurtm_uz"
+    },
+    {
+      "page": 129,
+      "chars": 550,
+      "text": "4\n6\n8\n0\n3\n129\n2. Namunaga qarab mashqlarni bajaramiz. \n34 − 16 = ? 18 + 16 = ? 34 − 18 = ?\n57 − 28 85 − 47 77 − 55\n1) \n − 39 = 22\n 22 + 39 = \n2) \n − 63 = 37\n 37 + 63 = \nTarkibiy qismlar \norasidagi bog‘lanishlar\n10-dars\n1. Qanday xulosaga keldingiz? \n18 + 16 = 34\n34 − 18 = 16\n34 − 16 = 18\nkamayuvchi\nayriluvchi\nayirma\nayirma\nkamayuvchi\nayriluvchi\nayirma\nkamayuvchi\n3. Tarvuzning massasi \nnecha kilogramm?\n1 kg\n3 kg\n10 kg\n4. Hisoblaymiz. Bo‘sh joylarni to‘ldiramiz. \n5. Noma’lumlarni topamiz.\n16 − 4 = \n + 6\n12 + \n = 30 − 10\n − 10 = 25 − 15\n@edurtm_uz"
+    },
+    {
+      "page": 130,
+      "chars": 521,
+      "text": "4\n6\n8\n0\n3\n130\n6. Hisoblaymiz. \nTarkibiy qismlar \norasidagi bog‘lanishlar\n11-dars\n1. Mashinalarni guruhlarga ajratamiz va hisoblaymiz. \n3 ta ustunda 4 ta mashina bor. \nDemak: 4 × 3 = 12.\n4 − birinchi ko‘paytuvchi;\n3 − ikkinchi ko‘paytuvchi;\n12 − ko‘paytma.\n65 − \n = 22\n65 − 22 = \n − 18 = 42\n42 + 18 = \n + 16 = 34\n34 − 16 = \n12 ÷ 3 = 4\n12 ÷ 4 = 3\nQanday xulosaga keldingiz? \n48 ÷ 8 = 6\n48 ÷ 6 = 8\n8 × 6 = 48\n1-ko‘paytuvchi\n1-ko‘paytuvchi\nko‘paytma\nko‘paytma\nko‘paytma\n2-ko‘paytuvchi\n2-ko‘paytuvchi\n2-ko‘paytuvchi\n@edurtm_uz"
+    },
+    {
+      "page": 131,
+      "chars": 402,
+      "text": "4\n6\n8\n0\n3\n131\n5. Hisoblaymiz. Bo‘sh kataklarni to‘ldiramiz. \n8 × 8 = 64\n8 × \n = 64\n64 ÷ 8 = \n64 ÷ \n = 8\n7 × 9 = 63\n9 × \n = 63\n ÷ 9 = 7\n63 ÷ 7 = \n9 × 2 = 18\n2 × \n = 18\n18 ÷ \n = 9\n18 ÷ 9 = \n3. Ko‘paytma qanday hosil bo‘ldi?\n7 × ? = ?\n? + ? = ?\n7 × ? = ? + 7 × ? = ?\n2. Ifodalar tuzib, qiymatini topamiz.\n35\n5\n6\n5\n7\n7\n9\n÷\n÷\n÷\n÷\n÷\n÷\n×\n×\n×\n42\n45\n4. Shakllarning perimetri nechta katakdan iborat? \n@edurtm_uz"
+    },
+    {
+      "page": 132,
+      "chars": 554,
+      "text": "4\n6\n8\n0\n3\n132\n9 × 6 = 54\n54 ÷ 9 = 6\n54 ÷ 6 = 9\nbo‘linuvchi\nbo‘linuvchi\nbo‘luvchi\nbo‘linma\nbo‘linma\nbo‘linma\nbo‘luvchi\nbo‘linuvchi\n2. Hisoblaymiz. \n3. Mulohaza yuritamiz. Bo‘linmalar qanday hosil \nbo‘ldi?\n16\n− 4\n12\n12\n− 4\n8\n8\n− 4\n4\n4\n− 4\n0\nTarkibiy qismlar \norasidagi bog‘lanishlar \n12-dars\n1. Qanday xulosaga keldingiz? \n5 × 3 = 15\n3 × 5 = \n15 ÷ \n = 5\n15 ÷ 5 = \n \n7 × 7 = 49\n × 7 = 49\n ÷ 7 = 7\n49 ÷ \n = 7\n4 × 4 = 16\n × 4 = 16\n16 ÷ \n = 4\n ÷ 4 = 4\n0 \n 4\n1\n1\n2 \n \n8\n6\n-4\n-4\n-4\n-4\n16 ÷ 4 = ?\n16 − 4 = 12\n12 − 4 = 8\n 8 − 4 = 4\n 4 − 4 = 0\n16 ÷ 4 = 4\n@edurtm_uz"
+    },
+    {
+      "page": 133,
+      "chars": 658,
+      "text": "4\n6\n8\n0\n3\n133\n4. 5 sonini necha marta ayirdik? Bo‘linma nimaga \nteng? \n20 − 5 − 5 − 5 − 5 = 0 20 ÷ ? = ? \n5. Namuna asosida hisoblaymiz. \n24 ÷ 8 = __\n8 × __ = 24\n24 ÷ __ = 8\n20 ÷ 5 = __\n5 × __ = 20\n20 ÷ __ = 5\n72 ÷ 9 = __\n9 × __ = 72\n72 ÷ __ = 9\n42 ÷ 6 = __\n__ × 6 = 42\n42 ÷ __ = 6\n90 ÷ 9 = __\n__ × 9 = 90\n90 ÷ __ = 9\n18 ÷ 6 = 3\n6 × 3 = 18\n18 ÷ 3 = 6\nTenglamalar \n13-dars\n1. Ikki pallali tarozida quti va sharlar quyidagicha \nmuvozanatda turibdi. \nHar bir sharning \nmassasi 1 kg. \nQutining \nmassasini topamiz.\nIfodasi: □+ 3 = 5\n?\nKo‘rinib turibdiki,\nqutining massasi 2 kg. \nIfodasi: □= 2\nYuqoridagilarni quyidagicha ifodalaymiz:\nx + 3 = 5; x = 2\n?\n@edurtm_uz"
+    },
+    {
+      "page": 134,
+      "chars": 771,
+      "text": "4\n6\n8\n0\n3\n134\n3. Rasmga mos tenglamalar tuzamiz va noma’lumni \ntopamiz.\n2. Tenglamalarni yechamiz.\n4. Shuhrat bog‘da tushgacha 64 kg, tushdan keyin \nyana x kilogramm olma terdi. U jami 97 kilogramm \nolma tergan bo‘lsa, tushdan keyin terilgan olma \nmiqdorini topamiz.\n5 + a = 14\na = 14 − 5\na = 9 \nx + 9 = 14 \nx = 14 − 9 \nx = 5\nx + 13 = 26 27 + y = 27 14 + b = 76 \n10 + a = 90\n9 + x = 16\n40 + x = 80\na + 15 = 100\n18 + b = 30\na + 30 = 70\nbu – tenglama \nqoidani qo‘llaymiz \nnoma’lumni topamiz\n5. Taqqoslaymiz. \n6. Tenglamalarni yechamiz. \n60 + 5\n70 + 4 + 4\n30 + 9 + 7\n80 + 9 + 8\n80 + 2 + 9\n30 + 9 + 2\n70 +2 + 4\n60 + 4\nNoma’lum qatnashgan tenglik hosil bo‘ldi.\nBunday tengliklar tenglama deyiladi.\nTenglamani yechish bu – noma’lumni topish. \n12\n30\n23\n84\n95\n38\nx\nx\nx\n@edurtm_uz"
+    },
+    {
+      "page": 135,
+      "chars": 605,
+      "text": "4\n6\n8\n0\n3\n135\n35 − x = 30\nx = 35 − 30\nx = 5 \nx − 17 = 34 \nx = 34 + 17\nx = 51\n \nnoma’lumni topamiz\nx − 29 = 15 y − 50 = 40 47 − x = 47\nx + 12 = 30\nTenglamalar \n14-dars\n2. Tenglamalarni yechamiz. \n1. Hisoblashlar qanday bajarildi? \n5. Model asosida hisoblaymiz. \n30\nx\n12\n3. Buklash yordamida shakllarning simmetriya o‘qini \ntoping. \n4. Fermer aprel oyida 65 ta qoramol sotib oldi. \nSentyabr oyida x ta qoramolni go‘shtni qayta ishlovchi \nkorxonaga topshirdi. Qolgan 37 ta qoramolni yaylovga \nchiqardi. x nechaga teng? \n6. Noma’lumlarni topamiz. \n− 17\n59\n− 25\n36\n+ 43\n67\n83\n− \n20\n74\n− \n16\n16\n+ \n92\n@edurtm_uz"
+    },
+    {
+      "page": 136,
+      "chars": 374,
+      "text": "4\n6\n8\n0\n3\n136\nTenglamalar \n15-dars\n1. Hisoblashlar qanday bajarildi? \nIfodasi: 3 × x = 9\nIfodasi: x = 3\nx x x\nx\n2. Tenglamalarni yechamiz.\n9 × y = 72\ny = 72 ÷ 9\ny = 8 \nx × 7 = 42\nx = 42 ÷ 7\nx = 6\nx × 3 = 30 7 × a = 56 10 × y = 100 \n \nnoma’lumni topamiz\n3. Noma’lumlarni topamiz.\n15\n10\n=\n=\n4. Tenglamalarni yechamiz.\nx × 3 = 30\n7 × a = 56 \n10 × y = 100\nb × 8 = 64 \n@edurtm_uz"
+    },
+    {
+      "page": 137,
+      "chars": 518,
+      "text": "4\n6\n8\n0\n3\n137\n5. Kattalar yordamida idishlar sig‘imini ­taqqos­laymiz.­\nTenglamalar \n16-dars\n18 ÷ x = 6\nx = 18 ÷ 6\nx = 3\nx ÷ 3 = 6\nx = 6 × 3\nx = 18\n \nnoma’lumni topamiz\n1. Hisoblashlar qanday bajarildi? \n5. Tenglamalarni yechamiz. \n25 ÷ y = 5 48 ÷ x = 8 80 ÷ a = 10 20 ÷ x = 2\n15 ÷ 3 36 ÷ 4 32 ÷ 8 35 ÷ 7 36 ÷ 6\na ÷ 2 = 9 b ÷ 5 = 6 b ÷ 8 = 8 \nx ÷ 9 = 9 16 ÷ y = 4 32 ÷ x = 8 \n2. Tenglamalarni yechamiz. \nA) 2\nB) 3\nC) 4\nD) 5\n3. Nechta shaklni ikkita bir xil qismga bo‘lish mumkin?\n4. Bo‘linmalarni topamiz. ­\n@edurtm_uz"
+    },
+    {
+      "page": 138,
+      "chars": 686,
+      "text": "4\n6\n8\n0\n3\n138\nTenglamalar \n17-dars\n1. Matematik diktant. Tenglamalar tuzamiz va \nye­chamiz. \n1-qo‘shiluvchi 34, yig‘indi 51 ga teng. 2-qo‘shiluvchi – ?\nKamayuvchi 69, ayirma 49 ga teng. Ayriluvchi – ?\n1-ko‘paytuvchi 4, ko‘paytma 36 ga teng. 2-ko‘paytuvchi – ?\n2. Tenglamalarni yechamiz.\n3. Berilgan ma’lumotlar asosida savollarga javob topamiz. \n• Hasan Saiddan necha kilogramm og‘ir?\n• Bahrom Hasandan necha kilogramm yengil?\n•. Bahrom va Irodaning jami og‘irligi 80 kg. Irodaning \nog‘irligi qancha?\n•. Iroda va Hasanning jami og‘irligi necha kilogramm?\n4. Noma’lumlarni topamiz.\n?\n?\n8\n5\n=\n=\ny − 18 = 50 44 − x = 21 40 + y = 65\nBahrom\n39 kg\nIroda\n? kg\nHasan\n46 kg\nSaid\n32 kg\n@edurtm_uz"
+    },
+    {
+      "page": 139,
+      "chars": 640,
+      "text": "4\n6\n8\n0\n3\n139\n5. Tenglamalarni yechamiz. \n6. Taqqoslaymiz. \nTenglamalar (takrorlash) \n18-dars\n1. Ifodalarning qiymatini topamiz.\na − 10 = 10 100 − y = 90 30 + b = 70\n26 + 4 × 3 \n 3 × 4 + 26 8 × 8 − 20 \n 6 × 6 + 20\n 8 + 8 × 6 \n 6 + 8 × 8 54 ÷ 9 × 6 \n 6 × 9 ÷ 54 \n(35 − 15) + 27 56 − (4 × 7) 100 − (9 × 3) \nx − 10 = 32 x + 12 = 33 80 ÷ y = 8\n12 ÷ (2 + 4)\n(5 + 3) × 6\n(7 + 2) × 8\n45 ÷ (4 + 5)\n24 ÷ (7 + 1)\n63 ÷ (17 − 8)\n2. Hisoblaymiz. \n3. Ifodalar tuzamiz va qiymatini topamiz. \n6\n+\n+\n+\n+\n×\n×\n×\n×\n3\n4\n5\n8\n7\n7\n2\n4. Tenglamalarni yechamiz.\n5. Chizma asosida ifoda tuzamiz va qiymatini topamiz. \n0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 \n@edurtm_uz"
+    },
+    {
+      "page": 140,
+      "chars": 43,
+      "text": "BUTUNNING BO‘LAKLARI. VAQT\n7-BOB\n@edurtm_uz"
+    },
+    {
+      "page": 141,
+      "chars": 395,
+      "text": "4\n6\n8\n0\n3\n141\nAylana va doira\n1-dars\n1. Eslaymiz. Qaysi narsalar aylanaga, qaysilari doira­\nga o‘xshaydi? \n5. Rasmni chizamiz.\nUnda nechta aylana bor? \nDoira-chi?\n2. Hilola 25 marta, Sayyora \n27 marta, Zilola 18 marta \nkoptokni savatga tushirdi. \nUlar koptokni jami ne­cha \nmarta savatga tushirdi?\n3. Rasmda nechta doira bor?\n4. Hisoblaymiz.\n÷\n÷\n×\n×\n×\n×\n8\n5\n2\n4\n7\n3\n?\n?\n?\n5\n5\n?\n?\n?\n54\n@edurtm_uz"
+    },
+    {
+      "page": 142,
+      "chars": 321,
+      "text": "4\n6\n8\n0\n3\n142\nAylana va doira\n2-dars\n2. Aylana radiuslari qan-\nday rangga bo‘yalgan?\nAylana diametri qanday \nrang­ga bo‘yalgan?\naylana\nmarkaz\nradius\ndiametr\ndiametr\nradius\nradius\n4. Radius va diametrlar necha santimetrdan?\n50 cm\n4 cm\n3. Hisoblaymiz.\n44\n+ 35\n37\n+ 15\n46\n+ 18\n34\n+ 25\n1. Eslab qolamiz! \n4 cm\n5 cm\n@edurtm_uz"
+    },
+    {
+      "page": 143,
+      "chars": 769,
+      "text": "4\n6\n8\n0\n3\n143\n5. Nomaʼlum tarkibiy qismni topamiz.\n76 cm\n56 cm\n? cm\n76 cm\n? cm\n19 cm\nSirkul \n3-dars\nSirkul – aylana chizish uchun \nmo‘ljallangan asbob.\nEhtiyotkorlik bilan ishlaymiz! \nSirkulni \nyuzimizga \nyaqinlash-\ntirmaymiz! \nDo‘stimizga \nignali \ntomoni bilan uzatmaymiz!\n1. Amaliy ish.\n– Qog‘ozda nuqta belgilaymiz.\n– Sirkul oyoqlarini 3 cm ga kengaytiramiz.\n– Sirkulning ignali oyog‘ini belgilangan nuqtaga qo‘yib, \nqalamli oyog‘i bilan aylana chizamiz. \n– Chizilgan aylanada 6 ta nuqta belgilaymiz va \nchiz­g‘ich orqali bu nuqtalarni aylana markazi bilan \ntutashtiramiz. \n– Hosil bo‘lgan kesmalar qanday nomlanadi? \n– .Ularning uzunliklarini o‘lchaymiz. Qanday xulosaga \nkeldingiz? \n– .Har bir radiusni chizg‘ich yordamida diametrgacha \ndavom ettiramiz.\n@edurtm_uz"
+    },
+    {
+      "page": 144,
+      "chars": 520,
+      "text": "4\n6\n8\n0\n3\n144\n3. Sirkul oyoqlari harakatlanadi. Kattaroq aylana chi­zish \nuchun ularni kengaytirish kerakmi yoki yaqinlashtirish? \n2. Kim tez sanaydi? \n64\n53\n.....\n.....\n.....\n.....\n.....\n.....\n.....\n.....\n.....\n.....\n4. Aylanalarni chizamiz. \nUlarning diametrlari\nnechta katakka teng?\nRadiuslari-chi?\n– Barcha diametrlar uzunliklarini o‘lchaymiz.\n– Qanday xulosaga keldingiz?\nButunning bo‘laklari\n4-dars\n1. Pitsa nechta teng \nbo‘lakka bo‘lingan? \n2. Yana nimalarni teng ikkiga bo‘lish mumkin? \nbo‘laklar teng\n@edurtm_uz"
+    },
+    {
+      "page": 145,
+      "chars": 502,
+      "text": "4\n6\n8\n0\n3\n145\n3. Taqqoslaymiz. Shirinlik­\nlar nechta bo‘lakka boʻlin­\ngan? Bo‘laklar tengmi?\n4. Qaysi shakl teng bo‘laklarga boʻlingan? Shakllarni \nchizamiz.\n5. Natijalarni taqqoslaymiz.\n6. Ifoda natijasida doiraning qaysi bo‘laklari bo‘yaladi? \nDoira­larni chizamiz va bo‘yab topamiz.\n+\n=\nButunning bo‘laklari \n(teng bo‘laklar)\n5-dars\n1. Shirinlik bo‘laklarini taqqoslaymiz. U nechta bo‘lak­\nka bo‘lingan?\nbo‘laklar teng\n? ta bo‘lak\nbo‘laklar \nteng emas\n(26 + 4) ÷ 3 \n 60 9 × 9 \n 8 × 7 + 25\n@edurtm_uz"
+    },
+    {
+      "page": 146,
+      "chars": 381,
+      "text": "4\n6\n8\n0\n3\n146\n2. Shokolad bo‘laklari teng­\nmi? Qaysi bo‘laklar teng? \nQaysilari teng emas?\n3. Doiralar qanday \nbo‘laklarga boʻlingan?\n4. Qaysi shakllar teng bo‘laklarga boʻlingan?\n5. Yig‘indilarni hisoblab, marraga yetib olamiz. Kim \nbirinchi bo‘ldi?\n4\n10\n5\n7\n8\n11\n6\n9\n6. Narsalar nechta bo‘lakka bo‘lingan? Ularni chizamiz \nva har birining bittadan bo‘lagini bo‘yaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 147,
+      "chars": 436,
+      "text": "4\n6\n8\n0\n3\n147\nButunning bo‘laklari (yarmi)\n6-dars\nPishiriqni 2 ta teng bo‘lakka boʻ­\nlamiz. Har bir bo‘lak pishiriqning yarmi \nyoki ikkidan biri deyiladi.\n1. Yong‘oqning qaysi bo‘lagi uning ikkidan biriga teng? \n2. Shaklning qanday bo‘laklari bo‘yalgan? Chizamiz. \n4. Qaysi shakllarning yarmi boʻyalgan? \n3. Har bir qovoqning \nmassasi necha \nkilogramm?\n5kg\n10kg 10kg 3kg\n5. Shakllarni chizib, har birining yarmini bo‘­yaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 148,
+      "chars": 470,
+      "text": "4\n6\n8\n0\n3\n148\nButunning bo‘laklari (choragi)\n7-dars\nPishiriqni 4 ta teng qismga boʻ­lamiz. \nHar bir bo‘lak pishi­riqning choragi yoki \ntoʻrtdan biri deyiladi.\n1. Yong‘oq mag‘zining \nqaysi \nbo‘lagi \nuning \nchorak qismiga teng?\n3. Taqqoslaymiz.\n2. Shakllarning qaysi qismi bo‘yalgan? Chizamiz.\n4. Qaysilari toʻrtta teng bo‘lakka bo‘lingan?\n5. Choragi boʻyalgan shaklni topamiz va chizamiz.\n2 × 6 6 × 2\n5 × 3 3 × 5\n8 × 3 2 × 8\n3 × 7 8 × 3\n5 × 2 2 × 5\n4 × 3 3 × 4\n@edurtm_uz"
+    },
+    {
+      "page": 149,
+      "chars": 449,
+      "text": "4\n6\n8\n0\n3\n149\n5. Uchdan biri boʻyalgan shaklni topamiz va chizamiz.\n2. Natijani topamiz. \n80\n–20\n–10\n–30\n?\nButunning bo‘laklari \n(uchdan biri)\n8-dars\nPishiriqni 3 ta teng qismga boʻlamiz. Har \nbir bo‘lak pishiriqning uchdan biri deyiladi.\n1. Shakllarning qaysi qismi bo‘yalgan? Chizamiz.\n4. Qaysilari uchta teng bo‘lakka bo‘lingan? \n3. Men bir sonni o‘yladim. \nBu songa 16 ni qo‘shdim. \nMen topgan son 47 bo‘ldi. \nMen o‘y­lagan son qaysi?\n@edurtm_uz"
+    },
+    {
+      "page": 150,
+      "chars": 492,
+      "text": "4\n6\n8\n0\n3\n150\nButunning bo‘laklari \n9-dars\n1. Qismlarning nomlanishini eslaymiz. \n2. Qaysi rasmlarda narsaning yarmi, choragi, uchdan \nbiri tasvirlangan? \nBir butun\nIkkidan bir (yarim)\nToʻrtdan bir (chorak)\nUchdan bir\n3. Hasan va Husan teng boʻlaklarga bo‘lingan pitsa \nsotib olishdi. Ular bir boʻlakdan yeyishdi, bitta boʻlak \nortib qoldi. Har bir bola pitsaning qanday qismini yedi? \nUlarga qaysi raqamdagi pitsa berilgan?\n1\n2\n3\n4. Nomaʼlumlarni topamiz.\n25\n25\n9\n9\n5\n5\n5\n?\n?\n25\n?\n@edurtm_uz"
+    },
+    {
+      "page": 151,
+      "chars": 676,
+      "text": "4\n6\n8\n0\n3\n151\nButunning bo‘laklari \n10-dars\n1. Nuqtalarni shunday tu-\ntashtiringki, natijada ikkidan \nbir bo‘lak hosil bo‘lsin. \n5. Shakllarni chizamiz, uchdan birini boʻyaymiz.\n1\n2\n3\n2. Modellar asosida ifodalar tuzamiz va yechamiz. \n3. Zafar, Diyor va Madina teng boʻlaklarga bo‘lingan \npitsa sotib olishdi. Har bir bola bittadan boʻlak yedi. \nBitta boʻlak ortib qoldi. Bu boʻlak pitsaning qanday \nqismini tashkil etadi? Ularga qaysi pitsa berilgan edi? \n4. Kesma nechta bo‘­\nlak­ka bo‘lingan? Kesma \nuzunligini topamiz.\n23 cm\n23 cm\n23 cm\n?\n5. 3 ta to‘g‘ri to‘rtburchak chizamiz. Birinchisini to‘liq, ik­\nkin­chisining yarmini, uchinchisining choragini bo‘yaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 152,
+      "chars": 613,
+      "text": "4\n6\n8\n0\n3\n152\n1. Bular kubiklar. Kubik nechta bo‘lakdan iborat?\n3 × 3 + 3 × 3 + 3 × 3 = ? Ifoda nimani anglatadi?\nBo‘laklari bo‘yicha shaklni \nyasash va bo‘laklarga ajratish\n11-dars\n2. Chapdagi toʻrtbur­\nchak­dan qaychi yorda­\nmida \ntoʻgʻri \nto‘rtbur­\nchak­ni yasaymiz.\n3. Quyidagi shaklni katakli qogʻozdan qirqib olamiz \nva uni namunadagidek ikkita boʻlakka ajratamiz. Shu \nikkita boʻlak tengmi? Ustma-ust qoʻyib tekshiramiz. \nShu boʻlaklardan kvadrat yasab ko‘ramiz.\n4. 2-yili nechta metro bekati qurildi? \n23 ta metro bekati\n1-yarim yilda\n1-yili − ? ta\n2-yili − ? ta\n8 ta\n2-yarim yilda\n5 ta\n2-yilda\n@edurtm_uz"
+    },
+    {
+      "page": 153,
+      "chars": 582,
+      "text": "4\n6\n8\n0\n3\n153\n5. Shakllarning perimetri necha santimetr?\n5 cm\n12 cm\n13 cm\n2 cm\n10 cm\nBo‘laklari bo‘yicha shaklni \nyasash va bo‘laklarga ajratish\n12-dars\n1. Quyidagi shaklni katakli \nqogʻozdan qirqib olamiz. \nUni namunadagidek toʻrt­\nta boʻlakka ajratib, bir-\nbirining ustiga qoʻyamiz. \nShu toʻrtta boʻlak tengmi?\n2. Noma’lum qo‘shiluvchilarni topamiz.\n50\n14\n?\n?\n28\n33\n?\n90\n29\n?\n?\n41\n58\n?\n80\n?\n28\n45\n?\n?\n62\n3. Keyingi shaklni yasash \nuchun nechta lego dona­\nchalari kerak bo‘ladi?\n4. Har bir kesma nechta bo‘lakka bo‘lingan? Sonlar \nnimani bildiradi?\n5\n5\n5\n15\n10\n2\n2\n2\n2\n2\n@edurtm_uz"
+    },
+    {
+      "page": 154,
+      "chars": 425,
+      "text": "4\n6\n8\n0\n3\n154\n1. Namuna asosida simmetrik shakl yasaymiz.\n2. Berilgan shakllardan kvadrat yasash mumkinmi? \nKatakli qog‘ozdan qirqib, tekshiramiz.\nBo‘laklari bo‘yicha shaklni \nyasash va bo‘laklarga ajratish\n13-dars\n3. Hisoblaymiz.\n29\n+ 51\n32\n+ 29\n52\n+ 44\n60\n+ 19\n72\n+ 18\n45\n+ 33\n4. Chapdagi 2 ta shakl­\ndan o‘ngdagi shaklni ya­\nsash mumkinmi? \nCha­malab topamiz.\n5. Chizamiz va har bir shaklning yarmini bo‘yaymiz.\n@edurtm_uz"
+    },
+    {
+      "page": 155,
+      "chars": 567,
+      "text": "4\n6\n8\n0\n3\n155\nSoat turlari bilan tanishamiz.\nVaqt va vaqt birliklari \n14-dars\nVaqt – hodisa kechishi davomiyligini \nifodalaydi. Soat – vaqtni o‘lchovchi asbob. \nSoatning katta mili minut­\nlarni koʻrsatadi, kichik \nchiziqlar minutni bildiradi.\nAgar soat mili \n2 sonini, minut mili esa \n12 sonini ko‘rsatsa, soat \n2 bo‘ldi deyiladi.\nSoatning kichik mili \nsoatlarni koʻrsatadi, \nkat­ta chiziqlar soatni \nbildiradi.\nBunday soatlarni qayerda koʻrgansiz?\n1. \n2. Soat bilan tanishamiz.\nSoat mili\nMinut mili\n3. Soat necha boʻlganini aytamiz. \nSoat 12\nSoat 2\nSoat 4\n@edurtm_uz"
+    },
+    {
+      "page": 156,
+      "chars": 747,
+      "text": "4\n6\n8\n0\n3\n156\n6 cm\n8 cm\n8 cm\n6 cm\n5 cm\n3 cm\n3 cm\n2 cm\n2 cm\n3 cm\n7 cm\n6 cm\n4. Shakllarning perimetrini hisoblaymiz.\n5. Soat necha boʻlganini aytamiz va yozamiz.\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n9\n9\n3\n3\n3\n6\n6\n6\n12\n12\n12\n5\n5\n5\n4\n4\n4\n2\n2\n2\n1\n1\n1\n11\n11\n11\n10\n10\n10\n8\n8\n8\n7\n7\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\nVaqt va vaqt birliklari \n15-dars\n1. Eslaymiz. \nMinut mili bir marta aylanguncha 1 soat vaqt oʻtadi. \nMinut mili yarim aylanguncha yarim soat vaqt oʻtadi. \nBu holatda minut mili 6 sonini koʻrsatadi.\nAgar minut mili \n6 sonini ko‘rsatib, soat mili \n7 va 8 sonlari orasida \nbo‘lsa, soat 7 yarim \nbo‘ldi deyiladi.\n7:30 ko‘rinishida yoziladi.\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\nyarim\n2. Hisoblaymiz.\n57 + 4 − 37 \n91 − 6 − 15 \n72 − (36 + 9) \n66 + (40 − 9) \n@edurtm_uz"
+    },
+    {
+      "page": 157,
+      "chars": 629,
+      "text": "4\n6\n8\n0\n3\n157\n3. Soat necha boʻlganini aytamiz va yozamiz.\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n4. Soatlarni farqlaymiz: \n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\nOddiy soat\nElektron soat\nsoat\nminut\n5. Bir xil vaqtni koʻrsatayotgan soatlarni tutashtiramiz.\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\nVaqt va vaqt birliklari \n16-dars\n1. Eslaymiz: soatning katta mili – minutlarni koʻrsatadi.\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n5 minut\n1 oraliq = 1 minut\nSoatdagi chiziqchalar soni \n60 ta. Bitta chiziqchadan \nboshqasigacha boʻlgan oraliq \n1 minutni bildiradi.\n@edurtm_uz"
+    },
+    {
+      "page": 158,
+      "chars": 512,
+      "text": "4\n6\n8\n0\n3\n158\nVaqtning oʻqilishi va belgilanishini eslab qolamiz.\n10\n11\n9\n3\n6\n12\n10\n11\n9\n3\n6\n12\n10\n11\n9\n3\n6\n12\n1:30\n12:45\n1:07\nBirdan \n7 minut o‘tdi\nBir yarim \nbo‘ldi\n15 ta kam \nbir\n2. Rasmlarga mos keluvchi vaqtlarni aytamiz.\n:\n:\n1 sutka = 24 soat \n1 soat = 60 minut\nYarim soat = 30 minut\n3. Film namoyishi davomiyligi 3 soat-u 15 minut. U \nso­at 8:30 da boshlansa, qachon tugaydi?\n4. Hisoblaymiz.\n(50 + 10) ÷ 6\n(80 − 40) + 6\n(100 − 80) ÷ 2\n70 − (43 − 3)\n5. Qaysi soatlar bir xil vaqtni koʻrsatmoqda?\n@edurtm_uz"
+    },
+    {
+      "page": 159,
+      "chars": 905,
+      "text": "4\n6\n8\n0\n3\n159\n3. Kun tartibi. \n4. Rasmlar asosida kun tartibini tuzamiz. \nBolajonlar, quyidagi savollarga javob berib koʻring-chi:\n1. Siz ertalab soat nechada uygʻonasiz?\n2. Ertalabki badantarbiya bilan shugʻullanasizmi? \n3. Ertalabki yuvinishga qancha vaqt sarflaysiz?\n4. O‘rningiz va xonangizni tartibga keltirasizmi?\n5. Soat nechada nonushta qilasiz? \n6. Soat nechada uydan chiqasiz? \n7. Maktabga yetib borish uchun qancha vaqt sarflaysiz?\n8. Bitta dars necha minut boʻladi? \n9. Darslaringiz odatda soat nechada tugaydi?\nVaqt va vaqt birliklari \n17-dars\n1. Rasm asosida vaqtlarni yozamiz.\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n9\n3\n6\n12\n5\n4\n2\n1\n11\n10\n8\n7\n2. Avtobus soat 6:30 da shaharga jo‘nab ketdi. \nManzilga yetib borish uchun 1 soat vaqt ketadi. \nAvtobus manzilga soat nechada yetib boradi?\n@edurtm_uz"
+    },
+    {
+      "page": 160,
+      "chars": 447,
+      "text": "4\n6\n8\n0\n3\n160\nVaqt va vaqt birliklari \n(takrorlash)\n18-dars\n1. Vaqtning oʻqilishi va belgilanishini eslab qolamiz.\n10 : 48\n8 : 33\n9 : 39\n10 : 48 – soat 10 dan 48 minut oʻtdi;\n8 : 33 – soat 8 dan 33 minut oʻtdi;\n9 : 39 – soat 9 dan 39 minut oʻtdi.\n2. Rasmlarda kunning qaysi vaqti tasvirlangan?\n6. Hisoblaymiz.\n3 × 8 + 5 6 ÷ 3 + 85 16 ÷ 2 + 61 \n5. Ayrim nuq­talarni tu­\ntashtirib, shakllarni qan­\nday \nteng \nbo‘laklarga \nbo‘lish mumkin? \n@edurtm_uz"
+    },
+    {
+      "page": 161,
+      "chars": 411,
+      "text": "4\n6\n8\n0\n3\n161\n7. Soat necha boʻlganini aytamiz va yozamiz.\n3. Malika maktabga ertalab soat 7:30 da yetib bordi \nva soat 12:45 da maktabdan uyga jo‘nab ketdi. U \nmaktabda qancha vaqt boʻlgan?\n4. Hisoblaymiz.\n5. Umarning onasi ishdan 5 kunlik ta’til oldi. Uning \nta’tili dushanba kuni boshlandi. Ta’til haftaning qaysi \nkunida tugaydi?\n10 ÷ 5\n14 ÷ 2\n6. Shakllar qanday bo‘laklarga bo‘lingan? Chizamiz. \n@edurtm_uz"
+    },
+    {
+      "page": 162,
+      "chars": 42,
+      "text": "MA’LUMOTLAR BILAN ISHLASH\n8-BOB\n@edurtm_uz"
+    },
+    {
+      "page": 163,
+      "chars": 510,
+      "text": "4\n6\n8\n0\n3\n163\nJadvallar\n1-dars\n1. Savollarga jadvaldan foydalanib javob beramiz.\nQaysi kunning birinchi yarmida osmon quyoshli boʻlgan? \nQaysi kunning ikkinchi yarmida osmon bulutli boʻlgan? \nQaysi kuni yomgʻir yog‘gan? Kunning qaysi paytida?\nQaysi kun davomida osmon faqat quyoshli boʻlgan? \nQaysi kun davomida quyosh umuman ko‘rinmagan? \nHafta kuni\nKunning \nbirinchi yarmi\nKunning \nikkinchi yarmi\nDushanba\nSeshanba\nChorshanba\nPayshanba\nJuma\n2. Har bir jadvalda nechta qator, ustun va kataklar bor?\n@edurtm_uz"
+    },
+    {
+      "page": 164,
+      "chars": 344,
+      "text": "4\n6\n8\n0\n3\n164\n3. Modelga mos ifodani topamiz.\n4. Jadval asosida masala tuzamiz va yechamiz.\n5. Hisoblaymiz.\na\nb\nd\n \n38\n− 21\n11\n28\n− 21\n17\n38\n− 17\n21\nBor edi\nQo‘shildi\nBo‘ldi\n?\n40 ÷ 10 ÷ 2\n(90 − 30) ÷ 6\n(100 − 70) ÷ 3 \n80 − (73 − 3) \n6. Soatlarga mos vaqtni topamiz va yozamiz.\n3:55\n1:15\n9:50\n4:10\n6:10\n5:45\n3:35\n2:40\n8:20\n11:05\n12:25\n@edurtm_uz"
+    },
+    {
+      "page": 165,
+      "chars": 667,
+      "text": "4\n6\n8\n0\n3\n165\n2. Jadvalni daftarimizga koʻchirib, boʻsh kataklarini \ntoʻldiramiz.\nJadvallar\n2-dars\n1. Savollarga jadvaldan foydalanib javob beramiz.\nYoshi\nQiziqishi\nYoqtirgan \nuy hayvoni\nYoqtirgan \nrangi\nMahmud\n8\nkompyuter\nit\nqora\nNozima\n7\noʻqish\nmushuk\nqizil\nIkkinchi ustunda nima haqida ma’lumotlar keltirilgan? \nKim qora rangni yoqtiradi? Kimning yoshi kattaroq? \nNozima qaysi uy hayvonni yoqtiradi? Kim kompyuterga \nqiziqadi? 8 yoshli bola itni yoqtiradimi? \n2-“A”\n2-“B”\n2-“D”\nJami\nO‘quvchilar soni\n34\n31\n35\n?\nDarsga qatnashganlar soni\n?\n31\n34\n97\nDarsga qatnashmaganlar soni\n2\n0\n1\n?\n3. Natijalar nimaga teng?\n3 × 2\n3 + 3\n6 × 2\n6 + 6\n3 × 4\n3 + 3 + 3 + 3\n@edurtm_uz"
+    },
+    {
+      "page": 166,
+      "chars": 449,
+      "text": "4\n6\n8\n0\n3\n166\n5. Jadvalni to‘ldiramiz. Qaysi meva ko‘p? Jami meva­\nlar qancha?\nSanog‘i Soni\nOlma\n7\nApelsin\nQulupnay\nNok\nMa’lumotlarni jadval \nko‘rinishida ifodalash\n3-dars\n1. Jadvalni daftarimizga koʻchirib, boʻsh kataklarini \ntoʻldiramiz. \nGo‘sht yeydimi? Oʻt yeydimi?\nShoxi bormi?\nMushuk\n?\n?\nYo‘q\nSigir\n?\nHa\n?\nTovuq\nYo‘q\n?\n?\nQoʻy\n?\n?\n?\n2. Rasm asosida yig‘indilarni hisoblaymiz.\n+\n+\n+\n4. Bo‘sh kataklarga qaysi mevalarni qo‘yish mumkin?\n@edurtm_uz"
+    },
+    {
+      "page": 167,
+      "chars": 734,
+      "text": "4\n6\n8\n0\n3\n167\n3. Sabzavotlarni bolalarga teng taqsimlaymiz. Har bir \nbola nechtadan sabzavot oldi?\nZamira\n?\n?\n?\n?\nMardon\n?\n?\n?\n?\nJami\n4\n2\n10\n6\n4. Alisher 2 soat-u 15 minut avtobusda va 4 soat-u \n25 minut poyezdda yurdi. Uning transportda o‘tkazgan \nvaqtini topamiz.\n5. Har bir shakldan nechta? Shakllarni rangi bo‘yicha \nguruhlaymiz.\nMa’lumotlarni jadval \nko‘rinishida ifodalash\n4-dars\n1. Berilgan maʼlumotlar asosida jadvalni toʻldiramiz. \nSport toʻgaragi qatnashchilari jami 44 nafar; 24 nafar \noʻgʻil bola; 22 nafar oʻquvchi futbolga qatnashadi, ulardan \n8 nafari qiz bola; 8 nafar oʻgʻil bola tennis toʻgaragiga \nqatnashadi; 12 nafar qiz bola yugurish bilan shugʻullanadi. \nNechta oʻquvchi yugurish bilan shugʻullanadi?\n@edurtm_uz"
+    },
+    {
+      "page": 168,
+      "chars": 537,
+      "text": "4\n6\n8\n0\n3\n168\n2. Quyidagilar asosida jadvalni toʻldiramiz: qizlar bitta­\ndan meva yeyishdi. Lola olmani yoqtirmaydi. Dilbar \nmandarinni yoqtiradi. Har bir qiz qaysi mevani yedi?\nOlma\nNok\nMandarin\nLola\n−\nDilbar\nGo‘zal\n3. Noma’lumlarni topa­miz. Kim tezroq topadi?\n___ × 2 = 20\n4 × ___ = 16\n___ × 2 = 10\n___ × 4 = 24\n6 × ___ = 0\n___ × 6 = 36\n___ × 6 = 60\n4 × ___ = 40\n___ × 2 = 20\n4. Mos shakllarni topamiz va daftarimizga ularni chi­\nzib, bo‘yaymiz.\nFutbol\nTennis\nYugurish\nJami\nOʻgʻil bolalar\n8\n24\nQiz bolalar\n8\n-\n12\nJami\n22\n44\n@edurtm_uz"
+    },
+    {
+      "page": 169,
+      "chars": 634,
+      "text": "4\n6\n8\n0\n3\n169\nJadvalga doir masalalar\n5-dars\nShaxmat taxtasi − jadval sifatida\nShaxmat − ikki kishilik aql \no‘yi­ni. 64 ta oq va qora \nkatakli taxtada 32 ta o‘yin \ndonasi yordamida oʻynaladi.\n1.\n1 dan 8 gacha \nsonlar – \nQATORLAR\ne4 katak \ndeb oʻqiladi\na, b, c, d, e, f, g, h \nharflar – USTUNLAR\na b c d e f g h\n8\n7\n6\n5\n4\n3\n2\n1\na b c d e f g h\n8\n7\n6\n5\n4\n3\n2\n1\na b c d e f g h\n8\n7\n6\n5\n4\n3\n2\n1\n2. Poyezd Toshkentdan chiqib, soat 8:50 da Sa­mar­\nqandga yetib keldi. U yo‘lga 2 soat-u 10 minut vaqt \nsarfladi. Poyezd Toshkentdan soat nechada yoʻlga \nchiqqan?\n3. Har bir idishga necha litr suv sig‘adi?\n– 1 litr\n– ? litr\n– ? litr\n@edurtm_uz"
+    },
+    {
+      "page": 170,
+      "chars": 532,
+      "text": "4\n6\n8\n0\n3\n170\n5. Ma’lumotlar asosida jadvalni to‘ldiramiz.\n6. Ota-onamiz va boshqa oila a’zolarimizga oid ma’lu­\nmotlar kiritilgan yuqoridagi kabi jadval tuzamiz.\nJadvalga doir masalalar yechish \n6-dars\n1. Shaxmat taxtasidan a1, d5, h8, g4 kataklarni \ntopamiz? Namuna: d5.\na b c d e f g h\n8\n7\n6\n5\n4\n3\n2\n1\na b c d e f g h\na b c d e f g h\n8\n7\n6\n5\n4\n3\n2\n1\n8\n7\n6\n5\n4\n3\n2\n1\n2. Yig‘indi va ayirmalarni taqqoslaymiz.\n4. Mevalarga mos \nbo‘­lak­larni aytamiz.\nKim chaqqon?\nOg‘irligi\nBo‘yi\nQarich uzunligi\nMen\nPartadoshim\nO‘rtog‘im\n@edurtm_uz"
+    },
+    {
+      "page": 171,
+      "chars": 554,
+      "text": "4\n6\n8\n0\n3\n171\n3. Doiraga olingan\nshaxmat donalarining\nkataklarini yo­zamiz.\n4. Tarozilar teng bo‘lishi uchun necha kilogramm kerak?\na b c d e f g h\n8\n7\n6\n5\n4\n3\n2\n1\n5. Amallarni bajarib, bo‘sh kataklarni to‘ldiramiz.\n10\n15\n5\n20\n45\n6 5\n10\n21\n28\n35\n6 7\n8\n24\n36\n32\n16\n4\n3\n8\n2\nKoordinata – joylashuvni aniqlash\n7-dars\n2\n1\n3\n4\n5\n6\nMasalan, \nkino, \nkonsert, \nteatr zallari hamda sinf \nxonalarida har bir oʻrindiq \nqator va undagi joy raqami \norqali ifodalanadi. \nKundalik hayotda \nnarsalarning joyla­shuvini \naniqlashga toʻgʻri keladi. \n3-qator 5-joy\n@edurtm_uz"
+    },
+    {
+      "page": 172,
+      "chars": 396,
+      "text": "4\n6\n8\n0\n3\n172\n1. Panda, ayiq va kuchukning joylashuv oʻrnini topa­\nmiz va yozamiz.\n2. Mos bo‘laklarni topamiz. Kim chaqqon?\n4. Kuchukcha c4 katakda \njoylashgan. Rasmdagi qol­\ngan hayvonlarning joyla­\nshuv oʻrnini topamiz.\n3. Noma’lumlarni topa­miz.\n4 × ___ = 36\n___ × 8 = 24\n5 × ___ = 30\n7 × ___ = 42\n___ × 5 = 40\n7 × ___ = 49\n4 × ___ = 16\n___ × 2 = 14\n9 × ___ = 36\na\nb\nc\nd\ne\n5\n4\n3\n2\n1\n@edurtm_uz"
+    },
+    {
+      "page": 173,
+      "chars": 651,
+      "text": "4\n6\n8\n0\n3\n173\n5. Bo‘linmalarni topamiz.\n6. Hisoblaymiz. Qiymatlari teng ifodalarni topamiz va \nnamuna asosida yozamiz.\n34\n39\n61\n11 + 9\n11 + 9 = 32 −12 \n26 + 35\n55 − 16\n78 − 46\n32 − 12\n16 + 18\n16 + 16\n41 − 13\n45 − 17\n16 + 18 = 34\n25\n30\n5\n15\n20\n35\n10\n50\n÷5\n6\n12\n10\n16\n18\n2\n14\n20\n÷2\nKoordinata – joylashuvni aniqlash\n8-dars\n1. Rasmda nimani ko‘ryapsiz? \nTog‘ri, bu konsert chiptasi. \nChiptada qator va joy ra­\nqamlari ko‘rsatilgan. \n34\n54\nYOSH \nTOMOSHABINLAR \nTEATRI\nNAZORAT\nChiptadagi 34 soni – qatorning tartib raqami, \n54 esa undagi o‘rindiq (joy) raqami. \nO‘rindiq (joy)ni topish uchun dastlab 34-qatorni, \nsoʻng esa 54-o‘rindiqni topamiz.\n@edurtm_uz"
+    },
+    {
+      "page": 174,
+      "chars": 624,
+      "text": "4\n6\n8\n0\n3\n174\n2. Onangiz konsertga oʻzi va siz uchun quyidagi \nchiptalarni sotib oldi. Joylaringiz nechanchi qatorda? \nSizlar yonma-yon oʻtirasizmi?\n3. Rasmdan foydalanib \njoylarni topamiz: \n2-qator 4-joy, 2-qator \n12-joy, 1-qator 3-joy, \n3-qator 5-joy.\n2\n1\n3\n2\n1\n3\n4\n11\n12\n13\n2\n1\n3\n4\n2\n1\n3\n4\n5\n5\n6\n13\n14\n15\n4. Teatr davomiyligi 1 soat-u 45 minutdan iborat. U \nsoat 9:45 da boshlansa, qachon tugaydi?\n5. Qaysi stakandagi suv ko‘proq?\n6. Amallarni bajaramiz.\n15 ÷ 3\n(15 + 35) ÷ 5\n(68 − 28) ÷ 4\n79 − (15 + 48)\n55 + (35 − 17)\n36 ÷ 4\n“XALQLAR DO‘STLIGI” SAROYI\n15\n7\n“XALQLAR DO‘STLIGI” SAROYI\n15\n8\nqator\njoy\nqator\njoy\n@edurtm_uz"
+    },
+    {
+      "page": 175,
+      "chars": 390,
+      "text": "3\n4\n6\n8\n0\n175\nTAKRORLASH\n1 Shakllar qanday bo‘laklarga bo‘lingan?\n2 Ifodalarning qiymatini topamiz. \n3 Hisoblaymiz.\n4 Qo‘lqoplardagi jami barmoqlar nechta?\nyarim\nyarim\nchorak\nchorak\nchorak\nuchdan bir\n(11 + 4) ÷ 3\n2 + (12 × 0)\n6 × 3 + 18\n17 + (6 × 6)\n14 ÷ (19 − 12)\n5 × (12 − 2)\n7 + 13 + 6 × 9\n66 − 42 + 7 × 8\n5 Hisoblaymiz. \n44\n− 35\n37\n− 15\n29\n+ 31\n46\n+ 18\n39\n− 24\n34\n+ 25\n10\n5\n5\n@edurtm_uz"
+    },
+    {
+      "page": 176,
+      "chars": 457,
+      "text": "3\n4\n6\n8\n0\n176\n6 Sonlar ketma-ketligidagi qonuniyatni va tushirib \nqoldirilgan sonlarni topamiz. \n7 . Qoravoy va Mallavoyning qaysi biri bir haftada 40 \nlitrga yaqinroq sut beradi?\n35 litr\n34 litr\n79\n18\n34\n73\n26\n42\n46\n54\n64\n76\n22\n38\n70\n61\n55\n8 Rasmlarga mos o‘lchov birliklarini topamiz.\nqarich\nbarmoq\nquloch\noyoq\nqadam\n9 Hisoblaymiz. \n78\n− 40\n41\n− 21\n98\n− 30\n21\n−\n−\n−\n98\n40\n78\n30\n41\n10 Hisoblaymiz.\n52\n− 44\n32\n+ 29\n72\n− 18\n60\n− 19\n29\n+ 51\n45\n+ 33\n@edurtm_uz"
+    },
+    {
+      "page": 177,
+      "chars": 473,
+      "text": "3\n4\n6\n8\n0\n177\nOziq-ovqat do‘koni meva \nva \nsabzavotlarni \ntortishda \nqanday o‘lchov vositasidan \nfoydalanadi? \nOziq-ovqat va go‘sht do‘­\n12 Kim tez hisoblaydi?\n38\n− 14\n25\n− 11\n44\n− 21\nko­nida ishlatiladigan o‘lchov vositalarining o‘xshashligi \nbormi?\n11 Rasm asosida savollarga javob beramiz.\n13 Zuhraning jami sharlari nechta edi?\n14 Kim tez hisoblaydi?\nQo‘limdagidan \nikki barobar \nko‘pi uchdi.\nZuhra, nechta \nsharing uchib\nketdi?\n90\n−\n−\n+\n+\n+\n−\n18\n54\n29\n35\n24\n@edurtm_uz"
+    },
+    {
+      "page": 178,
+      "chars": 397,
+      "text": "3\n4\n6\n8\n0\n178\n15 Yig‘indi va ayirmalarga doir ifoda tuzamiz va \nqiymatini topamiz.\n16 To‘g‘ri javobni topamiz.\n17 Hisoblaymiz.\n18 Hisoblaymiz. So‘roqlar o‘rniga mos sonlarni qo‘yamiz. \n+\n−\n13 + 11 = \n20 + 12 =\n + = ?\nA) 68 B) 72 C) 56\n+\n−\n+\n13\n40\n21\n80\n96\n50\n7\n+\n×\n2\n8\n+\n+\n+\n−\n−\n+\n9\n+\n×\n6\n?\n?\n=12\n=7\n=16\n=23\n=27\n=8\n−\n+\n?\n5\n?\n×\n×\n?\n7\n×\n−\n×\n×\n+\n+\n8\n+\n×\n?\n5\n3\n=24\n=0\n=39\n=49\n=43\n=3\n−\n×\n0\n?\n@edurtm_uz"
+    },
+    {
+      "page": 179,
+      "chars": 603,
+      "text": "3\n4\n6\n8\n0\n179\n20. Noma’lum qo‘shiluvchi va ayriluvchilarni topamiz. \n19 Jadvalni to‘ldiramiz. \n22 Ifodalarning qiymatini topamiz.\n21 Akmal bilan Gulnora birgalikda necha sahifa kitob \no‘qishgan?\n+ 12\n59\n+ 30\n98\n23\n+ \n66\n70\n− \n21\n64\n− \n32\n99\n− \n20\n54\n+ \n72\nBugun men \n28 sahifa kitob \no‘qidim.\nMen ham \n46 sahifa kitob \no‘qidim.\n4 × (2 + 8) \n6 × (6 + 4)\n(9 + 1) × 7\n8 × (6 + 3)\n8 × 8 + 9 \n10 × 3 + 5\n23 So‘roq belgisi o‘rniga qaysi biri tushadi?\nA) B) C)\n?\n24 Rasm asosida ifoda tuzamiz va qiymatini topamiz.\nIfoda\nRost\nYolg‘on\n3×9+13=40\n25÷5×10=40\nIfoda\nRost\nYolg‘on\n(70−20)÷10=50\n20+8×10=100\n@edurtm_uz"
+    },
+    {
+      "page": 180,
+      "chars": 353,
+      "text": "3\n4\n6\n8\n0\n180\n25 Asfaltlovchi mashina qismlariga mos geometrik \nshakl­larni belgilaymiz. \n26 Shakllar qanday bo‘laklarga bo‘lingan?\n27 Binoning bo‘yi va eni­ga \n4 qatordan ustun qo‘yilgan. \nUndagi \nbarcha \nustunlar \nsoni nechta?\nBino bo‘laklarida qan­day \ngeometrik shakllar bor?\n28 Kim tez hisoblaydi?\n3×2\n3×9\n7×5\n2×3\n6×4\n1×8\n9×3\n5×7\n8×1\n4×6\n@edurtm_uz"
+    },
+    {
+      "page": 181,
+      "chars": 417,
+      "text": "3\n4\n6\n8\n0\n181\n29 Har bir xaltaga nechtadan olma mos keladi?\n30 Kim tez hisoblaydi?\n31 Hisoblaymiz. \n32 Ifoda tuzamiz va yechamiz.\n33 Rasm asosida ifoda tuzib, qiymatini topamiz.\n____ × ____ = ____\n68\n− 35\n− \n59\n− 23\n74\n− 32\n63\n+ 32\n55\n+ 13\n72\n+ 21\n=\n−\n...\n80\n90\n10\n40\n...\n...\n−\n−\n−\n?\n34 Ifodalarning qiymatini topamiz.\n8 × 0 + 25 2 ÷ 1 + 32 24 ÷ 3 − 2 21 ÷ 7 + 8\n8 × 8 − 45 1 ÷ 1 − 1 6 ÷ 3 + 18 63 ÷ 9 + 9 \n@edurtm_uz"
+    },
+    {
+      "page": 182,
+      "chars": 605,
+      "text": "3\n4\n6\n8\n0\n182\n35 Namuna asosida ko‘paytmalarni topamiz. \n18\n6\n2\n2\n3\n3\n4\n3\n1\n2\n2\n3\n38 Hisoblaymiz va bo‘sh joylarni to‘ldiramiz.\n36 Ifodalarga mos hisoblash usulini topamiz va \ntushuntiramiz.\n37 To‘g‘ri ko‘rsatilgan vaqtni topamiz va aytamiz.\n3:45\n9:15\n3:15\n3:45\n7:15\n7:45\n6:45\n9:45\n6:15\n12:45\n9:45\n12:15\n3:45\n10:15\n10:45\n3:15\n6:15\n3:45\n12 ÷ 2 = 6 16 ÷ 4 = __ 18 ÷ 3 = __ \n2 × 6 = 12 4 × __ = 16 3 × __ = 18 \n21 ÷ 7\n16 ÷ 8\n16 ÷ 4\n18 ÷ 6\n20 ÷ 4 \n16\n− 8\n8\n8\n− 8\n0\n18\n− 6\n12\n12\n− 6\n6\n6\n− 6\n0\n21\n− 7\n14\n14\n− 7\n7\n7\n− 7\n0\n20\n− 4\n16\n16\n− 4\n12\n12\n− 4\n8\n8\n− 4\n4\n4\n− 4\n0\n16\n− 4\n12\n12\n− 4\n8\n8\n− 4\n4\n4\n− 4\n0\n@edurtm_uz"
+    },
+    {
+      "page": 183,
+      "chars": 586,
+      "text": "3\n4\n6\n8\n0\n183\n39 Natijalar to‘g‘ri bo‘ladigan mos sonlarni topamiz.\n40 Taqqoslaymiz.\n41 Berilgan sonlar juftmi yoki toqmi? Agar son juft \nbo‘lsa, belgiga mos juft sonlarni, toq bo‘lsa, belgiga \nmos toq sonlarni aytamiz.\n42 \n 42 \n68 \n 87\n50 \n 52\n___ < 38 \n45 < ___\n___ > 32\n12 < ___\n29 < ___\n___ < 73\n54 < ___\n___ < 60\n98 \n 97\n89 \n 98\n43 \n 54\n76 \n 75\n82 \n 28\n46 \n 36\n62 \n 24\n96 \n 96\n84 \n 68\n5\n...\n×\n4\n=\n...\n8\n×\n=\n...\n2\n5\n0\n=\n8\n×\n...\n1\n3\n=\n6\n2\n...\n1\n42 Shaklni ikkiga boʻlib, \nshu boʻlaklardan kvadrat \nyasash mum­kinmi?\nKataklarni sa­nash yoki \nchamalash \nyordamida \ntopamiz. \n@edurtm_uz"
+    },
+    {
+      "page": 184,
+      "chars": 581,
+      "text": "3\n4\n6\n8\n0\n184\n43 Masala tuzamiz va yechamiz.\n47\n?\n4\n4\n4\n1\n?\n47\n4\n4\n4\n2\n44 Hisoblaymiz.\n36\n+ 29\n93\n– 11\n14\n+ 38\n99\n– 15\n39\n+ 13\n89\n– 10\n16\n+ 38\n77\n– 30\n48\n+ 45.\n85\n– 11\n34\n+ 20\n39\n– 10\n45 Shakllarning perimetri necha santimetr?\n47 Savatda bir nechta olma bor edi. Bogʻdan yana \n72 ta olma uzib kelib, savatga solinganidan keyin \nsavatdagi olmalar 97 ta boʻldi. Avval savatda nechta \nolma boʻlgan?\n5 cm\n2 cm\n3 cm\n3 cm\n2 cm\n6 cm\n5 cm\n4 cm\n3 cm\n6 cm\n5 cm\n4 cm\n3 cm\n3 cm\n3 cm\n3 cm\n3 cm\n3 cm\n4 cm\n4 cm\n4 cm\n4 cm\n46 Hisoblaymiz. \n88\n– 23\n76\n– 32\n94\n– 61\n80\n– 26\n47\n– 19\n75\n– 46\n@edurtm_uz"
+    },
+    {
+      "page": 185,
+      "chars": 694,
+      "text": "3\n4\n6\n8\n0\n185\n48 Qutilarga 28 ta kivi va 72 ta mandarin solindi. \nJami nechta kivi va mandarin qutilarga solingan?\n52 Shaxmat toʻgaragida 17 ta oʻgil bola va bir nechta \nqiz bola bor edi. Toʻgarakka yana 8 ta qiz qoʻshilganidan \nkeyin qizlar soni oʻgʻil bolalar sonidan 4 ta kam boʻldi. \nShaxmat toʻgaragida nechta qiz bola boʻlgan?\n28 ta kivi\n? ta\n72 ta mandarin\n49 Rasm asosida masala tuzing va yeching.\n10 ta\n5 ta ko‘p\n16 ta ko‘p\n50 Ifodalarning qiymatlari to‘g‘ri hisoblanganmi? \n51 Namuna asosida yig‘indilarni topamiz.\n(3 + 7) × 4 – 12 = 52\n7 – 1 + 55 ÷ 5 = 17\n15 + 8 – 4 ÷ 2 = 21\n5 + 8 × 2 – 4 = 22\n5 × 4 + 9 – 2 = 27\n11 + (10 – 4) × 9 = 65\n86\n47\n22\n18\n31\n25\n32\n17\n14\n18\n27\n39\n@edurtm_uz"
+    },
+    {
+      "page": 186,
+      "chars": 842,
+      "text": "3\n4\n6\n8\n0\n186\nQIZIQARLI VA MANTIQIY TOPSHIRIQLAR\n1 Oxirgi shaklning qaysi qismi bo‘yaladi?\n2 Kecha Diyoraning tug‘ilgan kuni edi. Agar ertaga \ndushanba bo‘lsa, Diyoraning tug‘ilgan kuni haftaning \nqaysi kuniga to‘g‘ri kelgan?\n3 Maktabga 29 ta parta olib kelinishi kerak. Yuk \nmashinasiga ko‘pi bilan 8 ta parta yuklash mumkin. \nYuk mashinasi kamida necha marta borib kelishi zarur?\n4 81 ta bir xil ko‘rinishli tanga bor. Ammo ulardan \nbittasi qalbaki va u boshqalaridan biroz yengil. 2 \npallali tarozi yordamida 4 marta tortish bilan qalbaki \ntangani toping. \n5 0 dan 8 gacha sonlarni \nbo‘sh kataklarga shunday \njoylangki, \nnatijada \nto‘rt­\nburchakning har bir to­mo­\nnidagi sonlar yig‘indisi teng \nbo‘lsin.\n6 \nChizmadagi \nyog‘och­ni \nuzunligi 1 metrlik bo‘laklarga \najratish uchun uning necha \njoyidan arralash kerak?\n5 metr\n2\n8\n4\n@edurtm_uz"
+    },
+    {
+      "page": 187,
+      "chars": 358,
+      "text": "3\n4\n6\n8\n0\n187\n7 19 soni raqamlarining o‘rnini almashtiramiz. Hosil \nbo‘lgan son qanchaga ortdi?\n8 Qaysi shaklning perimetri eng uzun? Qaysi biri \neng qisqa?\n9 Bo‘sh kataklar o‘rniga mos sonlarni qo‘yamiz.\n10 \n4\n8\n2\n+\n+\n+\n+\n+\n+\n+\n+\n+\n+\n+\n+\n×\n= 12\n−\n= ?\n+ 2 = 8\n11 \n12 \n15\n15\n15\n15\n15\n15\n= ?\n−\n+\n+\n= 11\n= 18\n= ?\n+\n= 47\n+\n+\n= 65\n8\n10\n4\n3\n8\n3\n4\n10\n6\n5\n@edurtm_uz"
+    },
+    {
+      "page": 188,
+      "chars": 690,
+      "text": "3\n4\n6\n8\n0\n188\n13 So‘zlardagi harflarga mos sonlarni yozamiz.\n14 Tengsizlik to‘g‘ri bo‘lishi uchun bo‘sh kataklarga \nqan­day sonlarni qo‘yishimiz mumkin?\nO‘\nZ\nB\nE\nK\nI\nS\nT\nO\nN\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n1) SO‘Z −\n2) BEK −\n3) BO‘STON − \n4) TEKIS − \n58\n73\n61\n100\n+\n+\n−\n−\n<\n<\n>\n>\n84\n90\n11\n28\n+\n−\n+\n+\n34\n16\n42\n67\n?\n?\n?\n?\n37\n23\n+\n+\n<\n<\n64\n90\n+\n−\n25\n61\n?\n?\n15 Davlatbek, Dilnoza, Davronbek jami 27 ta olma \nterishdi. Dilnoza Davlatbekdan 3 ta kam, Davronbekdan \nesa 3 ta ko‘p olma tergan bo‘lsa, Dilnoza nechta olma \ntergan?\n16 Quyida keltirilgan har bir harfga 0 dan 9 gacha \nraqamlardan faqat bittasi mos keladi.\nA, B, D, K, N, M = ?\nA\n×\n=\nA\nB\nM\n×\n= DN\nM\nD\n×\n= BK\nD\nA\n+\n+\n+\n=\n+\n+\nD\nK\nN\nM\n30\nB\n@edurtm_uz"
+    },
+    {
+      "page": 189,
+      "chars": 520,
+      "text": "3\n4\n6\n8\n0\n189\n18 Noma’lum \nsonlarni topamiz.\n19 Uzunlik qanday o‘lchangan?\n20 Berilgan og‘irlikdagi toshlarni shunday joy­lashti­\nringki, natijada tarozi pallalari teng bo‘lsin.\n21 Har bir harfga bitta raqam mos keladi. Hisoblaymiz.\nA\nA\nA\nA\n+\n+\n−\n=\n−\n+\n=\n=\n=\n+\n10\nK\n4\nK\nA\nD\n3\n?\nD\nD\n17 Bitta olma va bitta nokning birgalikdagi og‘irligi \n2 ta olma og‘irligidan 100 g ortiq. Olma og‘irmi yoki \nnok? Qancha og‘ir?\n?\n+\n+\n=\n−\n=\n+\n=\n−\n+\n=\n=\n+\n15\n22\n?\n?\n17\n?\n12\n?\nToshlar:\n3 kg\n5 kg\n8 kg\n10 kg\n?\n?\n?\n?\n?\n?\n?\n?\n?\n2 kg\n@edurtm_uz"
+    },
+    {
+      "page": 190,
+      "chars": 690,
+      "text": "3\n4\n6\n8\n0\n190\n23 Hisoblaymiz.\n25 Hisoblaymiz.\n22 Jadvaldagi tushib qolgan sonlarni topamiz.\n26 3, 6, 8, 12, ... \nSonlar ketma-ketligini davom ettiramiz.\n24 Shahar koʻchasidagi uylar 1 dan 24 gacha ra­\nqamlangan. Uylarni raqamlashda necha marta 2 soni \nishlatilgan?\n27 Aziz rasmda koʻr­sa­\ntil­gan futbolkani kiydi. U \noynada \nqanday \ntasvirni \nkoʻradi?\nA)\n2021\nB)\n1202\nD)\n2120\nE)\n1220\n2 + 2 − 2 + 2 − 2 + 2 − 2 + 2 − 2 + 2\n0 + 1 + 2 + 3 + 4 − 3 − 2 − 1 − 0 \n0\n1\n2\n3\n...\n5\n6\n7\n8\n...\n10\n...\n12\n13\n14\n...\n...\n17\n18\n19\n20\n...\n22\n23\n24\n...\n...\n27\n28\n29\n30\n...\n32\n33\n34\n35\n36\n37\n...\n39\n40\n...\n...\n43\n44\n45\n...\n47\n48\n49\n50\n...\n52\n...\n54\n55\n56\n...\n58\n59\n60\n...\n62\n63\n...\n65\n66\n...\n68\n...\n@edurtm_uz"
+    },
+    {
+      "page": 191,
+      "chars": 945,
+      "text": "Umumiy o‘rta ta’lim maktablarining 2-sinfi uchun darslik \nMuharrir Xurshidbek Ibrohimov \nBadiiy muharrir Sarvar Farmonov \nRassom Umid Sulaymonov \nDizayner Dilmurod Mulla-Axunov \nTexnik muharrir Akmal Sulaymonov \nSahifalovchi Xurshidbek Abdulboqiy o‘g‘li \nMusahhih Mohinur Ablahakimova \nBosishga 24.08.2021-yilda ruxsat etildi. Bichimi 60x84 1/8. \nArial garniturasi. Kegli 16 shponli. Ofset bosma. \nShartli bosma tabog‘i 22,32. Nashriyot-hisob tabog‘i 22,20. \nAdadi 544 724 nusxa. Buyurtma \n №\n 2734. \n“Kolorpak” MCHJ bosmaxonasida chop etildi.\nToshkent shahar, Yunusobod tumani, Yangishahar ko‘chasi, 1-A uy.\nMatematika 2-sinf [Matn]: darslik / L.O‘rinboyeva [va boshq.]. – Toshkent: \nRespublika ta’lim markazi, 2021. – 192 b.\nUO‘K 51(075.3) \nKBK 51ya71\nISBN 978-9943-7299-9-5\nO‘quv nashri \nLolaxon O‘rinboyeva, Shuxrat Ismailov, \nNigora Ruzikulova, Umid Raxmonov, Mamanazar Jumayev, \nNodira Ismailova, Nazimaxanum Usmanova\nMATEMATIKA\n@edurtm_uz"
+    },
+    {
+      "page": 192,
+      "chars": 1067,
+      "text": "Ijaraga beriladigan darslik holatini ko‘rsatuvchi jadval\n№\nO‘quvchining \nismi va \nfamiliyasi\nO‘quv \nyili\nDarslikning \nolingandagi \nholati\nSinf \nrahbari-\nning \nimzosi\nDarslikning \ntopshiril-\ngandagi \nholati\nSinf \nrahbari-\nning \nimzosi\n1.\n2.\n3.\n4.\n5.\n6.\nYangi\nDarslikning birinchi marta foydalanishga berilgandagi holati.\nYaxshi\nMuqova butun, darslikning asosiy qismidan ajralmagan. \nBarcha varaqlari bor, yirtilmagan, ko‘chmagan, betlarida \nyozuv va chiziqlar yo‘q.\nQoniqarli\nMuqova ezilgan, birmuncha chizilib, chetlari yedirilgan, darslik-\nning asosiy qismidan ajralish holati bor, lekin qoniqarli ta’mir-\nlangan. Ko‘chgan varaqlari qayta joylangan, ayrim betlariga \nchizilgan.\nQoniqarsiz\nMuqova yirtilgan, ustiga chizilgan, asosiy qismidan ajralgan \nyoki butunlay yo‘q, qoniqarsiz ta’mirlangan. Betlari yirtilgan, \nvaraqlari yetishmaydi, chizib, bo‘yab tashlangan. Darslikni \ntiklab bo‘lmaydi.\nDarslik ijaraga berilib, o‘quv yili yakunida qaytarib olinganda \nyuqoridagi jadval sinf rahbarlari tomonidan quyidagi \nbaholash mezonlariga asosan to‘ldiriladi:\n@edurtm_uz"
+    }
+  ]
+}

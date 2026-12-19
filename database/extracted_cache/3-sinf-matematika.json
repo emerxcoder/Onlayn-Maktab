@@ -1,0 +1,982 @@
+{
+  "grade": 3,
+  "subject": "Matematika",
+  "slug": "3-sinf-matematika",
+  "pdf_path": "3-sinf/MATEM_3 (Uzbek).pdf",
+  "size_mb": 42.53,
+  "page_count": 192,
+  "text_pages_count": 1,
+  "total_chars": 2249,
+  "avg_chars_per_page": 11.7,
+  "extraction_status": "scanned_image_only",
+  "script_info": {
+    "script": "latin",
+    "latin_letters": 129,
+    "cyrillic_letters": 2,
+    "weird_chars": 0
+  },
+  "embedded_toc": [],
+  "mundarija_pages": [],
+  "pages": [
+    {
+      "page": 1,
+      "chars": 339,
+      "text": "Umumiy o'rta ta'lim maktaЬ/arining \n3-sinfi uchun darslik\nO'zbekiston RespuЫikasi \nXalq ta'limi vazirligi \nnashrga tavsiya etgan \nYangi nashr \nToshkent - 2022 \n,,.---.....\ni\\, \n................. \n/ ',.... \n', \n/ \n......... ____) \n/ \n/ \n/ \n/ \n/ \n/ \n/ \n/ \n1- ---\n/ \n\\,, \n.................. \n/ \n......... \n', / \n.......... __ ---\" \n@edurtm_uz"
+    },
+    {
+      "page": 2,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 3,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 4,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 5,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 6,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 7,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 8,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 9,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 10,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 11,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 12,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 13,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 14,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 15,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 16,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 17,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 18,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 19,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 20,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 21,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 22,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 23,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 24,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 25,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 26,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 27,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 28,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 29,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 30,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 31,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 32,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 33,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 34,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 35,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 36,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 37,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 38,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 39,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 40,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 41,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 42,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 43,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 44,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 45,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 46,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 47,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 48,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 49,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 50,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 51,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 52,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 53,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 54,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 55,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 56,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 57,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 58,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 59,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 60,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 61,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 62,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 63,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 64,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 65,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 66,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 67,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 68,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 69,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 70,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 71,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 72,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 73,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 74,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 75,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 76,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 77,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 78,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 79,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 80,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 81,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 82,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 83,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 84,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 85,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 86,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 87,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 88,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 89,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 90,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 91,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 92,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 93,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 94,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 95,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 96,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 97,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 98,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 99,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 100,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 101,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 102,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 103,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 104,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 105,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 106,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 107,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 108,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 109,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 110,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 111,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 112,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 113,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 114,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 115,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 116,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 117,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 118,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 119,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 120,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 121,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 122,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 123,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 124,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 125,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 126,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 127,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 128,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 129,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 130,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 131,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 132,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 133,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 134,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 135,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 136,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 137,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 138,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 139,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 140,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 141,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 142,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 143,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 144,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 145,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 146,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 147,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 148,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 149,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 150,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 151,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 152,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 153,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 154,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 155,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 156,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 157,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 158,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 159,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 160,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 161,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 162,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 163,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 164,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 165,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 166,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 167,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 168,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 169,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 170,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 171,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 172,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 173,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 174,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 175,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 176,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 177,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 178,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 179,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 180,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 181,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 182,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 183,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 184,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 185,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 186,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 187,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 188,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 189,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 190,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 191,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    },
+    {
+      "page": 192,
+      "chars": 10,
+      "text": "@edurtm_uz"
+    }
+  ]
+}

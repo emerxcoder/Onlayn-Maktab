@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrator kirishi — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">OM</span>
+        <span>Online Maktab</span>
+        <span class="badge badge-primary" style="margin-left:4px;">Admin</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="max-width:440px;padding-top:52px;padding-bottom:64px;">
+    <div class="card" style="padding:28px;">
+      <div style="text-align:center;margin-bottom:20px;">
+        <div style="width:52px;height:52px;border-radius:14px;background:var(--primary-soft);color:var(--primary);display:inline-flex;align-items:center;justify-content:center;margin-bottom:10px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </div>
+        <h1 style="margin:0 0 6px;font-size:1.38rem;">Administrator kirishi</h1>
+        <p style="margin:0;color:var(--text-secondary);font-size:0.89rem;">
+          Boshqaruv paneliga kirish uchun administrator login va parolini kiriting.
+        </p>
+      </div>
+
+      <div id="admin-login-alert" style="display:none;"></div>
+
+      <form id="admin-login-form">
+        <div class="form-group">
+          <label class="form-label" for="admin-username">Login</label>
+          <input
+            class="form-control"
+            id="admin-username"
+            name="login"
+            type="text"
+            required
+            minlength="3"
+            maxlength="30"
+            placeholder="Administrator logini"
+            autocomplete="username"
+          >
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="admin-password">Parol</label>
+          <input
+            class="form-control"
+            id="admin-password"
+            name="password"
+            type="password"
+            required
+            placeholder="Parolni kiriting"
+            autocomplete="current-password"
+          >
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="admin-submit-btn">
+          Tizimga kirish
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <script src="/static/js/admin-common.js"></script>
+  <script>
+    const form = document.getElementById("admin-login-form");
+    const alertBox = document.getElementById("admin-login-alert");
+    const submitBtn = document.getElementById("admin-submit-btn");
+
+    function showAlert(msg) {
+      alertBox.style.display = "block";
+      alertBox.className = "alert alert-error";
+      alertBox.textContent = msg;
+    }
+
+    function clearAlert() {
+      alertBox.style.display = "none";
+      alertBox.textContent = "";
+    }
+
+    (async () => {
+      try {
+        const me = await OMAdmin.api("/api/admin/me");
+        if (me && me.user && me.user.role === "admin") {
+          window.location.replace("/admin");
+        }
+      } catch (_) {}
+    })();
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      clearAlert();
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Tekshirilmoqda...";
+      try {
+        const res = await OMAdmin.api("/api/admin/login", {
+          method: "POST",
+          body: {
+            login: document.getElementById("admin-username").value.trim(),
+            password: document.getElementById("admin-password").value,
+          },
+        });
+        window.location.href = res.redirect_url || "/admin";
+      } catch (err) {
+        showAlert(err.message);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Tizimga kirish";
+      }
+    });
+  </script>
+</body>
+</html>

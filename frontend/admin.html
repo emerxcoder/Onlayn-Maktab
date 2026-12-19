@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrator paneli — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/admin" class="brand">
+        <span class="brand-mark">OM</span>
+        <span>Online Maktab</span>
+        <span class="badge badge-primary" style="margin-left:4px;">Admin</span>
+      </a>
+      <nav class="nav-links">
+        <span id="admin-user-badge" style="font-size:0.86rem;color:var(--text-secondary);font-weight:600;padding:0 6px;"></span>
+        <button type="button" class="btn btn-outline btn-sm" id="admin-logout-btn">Chiqish</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:24px;padding-bottom:48px;">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:18px;">
+      <div>
+        <h1 style="margin:0 0 4px;font-size:1.55rem;">Boshqaruv paneli</h1>
+        <p style="margin:0;color:var(--text-secondary);font-size:0.92rem;">
+          O‘quvchilar ko‘rsatkichlari, fanlar, darslik mavzulari hamda nazorat testlarini boshqarish.
+        </p>
+      </div>
+    </div>
+
+    <!-- 3 ta asosiy bo‘lim (tab) -->
+    <div class="admin-tabs" role="tablist">
+      <button type="button" class="admin-tab-btn active" data-tab="overview">
+        1. Statistika va O‘quvchilar
+      </button>
+      <button type="button" class="admin-tab-btn" data-tab="curriculum">
+        2. Fanlar va Darslar boshqaruvi
+      </button>
+      <button type="button" class="admin-tab-btn" data-tab="tests">
+        3. Testlar va Savollar boshqaruvi
+      </button>
+    </div>
+
+    <div id="admin-global-alert" style="display:none;"></div>
+
+    <!-- ============================================================ -->
+    <!-- 1-BO‘LIM: STATISTIKA VA O‘QUVCHILAR                          -->
+    <!-- ============================================================ -->
+    <section id="tab-overview" class="admin-tab-pane">
+      <div class="stats-grid" style="margin-bottom:22px;">
+        <div class="stat-card">
+          <div class="stat-label">Jami o‘quvchilar soni</div>
+          <div class="stat-value" id="stat-students">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Faol fanlar soni</div>
+          <div class="stat-value" id="stat-subjects" style="color:var(--primary);">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Jami darslar soni</div>
+          <div class="stat-value" id="stat-lessons" style="color:var(--success);">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Topshirilgan testlar soni</div>
+          <div class="stat-value" id="stat-attempts" style="color:var(--midterm);">—</div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2 class="section-title">Ro‘yxatdan o‘tgan o‘quvchilar</h2>
+        <span class="badge badge-neutral" id="students-count-badge">0 ta o‘quvchi</span>
+      </div>
+
+      <form id="students-filter-form" class="filter-bar">
+        <div>
+          <label class="form-label" for="filter-q">Qidiruv</label>
+          <input type="text" id="filter-q" class="form-control" placeholder="Ism-familiya, login, telefon yoki maktab...">
+        </div>
+        <div>
+          <label class="form-label" for="filter-grade">Sinf</label>
+          <select id="filter-grade" class="form-control">
+            <option value="">Barcha sinflar</option>
+            <option value="1">1-sinf</option>
+            <option value="2">2-sinf</option>
+            <option value="3">3-sinf</option>
+            <option value="4">4-sinf</option>
+            <option value="5">5-sinf</option>
+            <option value="6">6-sinf</option>
+            <option value="7">7-sinf</option>
+            <option value="8">8-sinf</option>
+            <option value="9">9-sinf</option>
+            <option value="10">10-sinf</option>
+            <option value="11">11-sinf</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label" for="filter-region">Viloyat / hudud</label>
+          <select id="filter-region" class="form-control">
+            <option value="">Barcha hududlar</option>
+          </select>
+        </div>
+        <div style="display:flex;gap:8px;">
+          <button type="submit" class="btn btn-primary">Filtrlash</button>
+          <button type="button" class="btn btn-outline" id="filter-reset-btn">Tozalash</button>
+        </div>
+      </form>
+
+      <div class="table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Ism-familiya</th>
+              <th>Telefon raqam</th>
+              <th>Viloyat</th>
+              <th>Maktab</th>
+              <th>Sinf</th>
+              <th>Umumiy o‘zlashtirish</th>
+              <th>Topshirgan testlar</th>
+            </tr>
+          </thead>
+          <tbody id="students-tbody">
+            <tr>
+              <td colspan="7" style="text-align:center;color:var(--text-muted);padding:24px;">Yuklanmoqda...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 2-BO‘LIM: FANLAR VA DARSLAR BOSHQARUVI                       -->
+    <!-- ============================================================ -->
+    <section id="tab-curriculum" class="admin-tab-pane" style="display:none;">
+      <div class="card" style="margin-bottom:18px;padding:16px 18px;">
+        <div style="font-size:0.86rem;font-weight:700;color:var(--text-secondary);margin-bottom:10px;">
+          Sinfni tanlang (1–11-sinflar):
+        </div>
+        <div class="grade-pills" id="curr-grade-pills" style="margin-bottom:0;"></div>
+      </div>
+
+      <div class="admin-split">
+        <!-- Chap ustun: tanlangan sinf fanlari -->
+        <div>
+          <div class="section-header">
+            <h2 class="section-title" id="curr-subjects-heading">1-sinf fanlari</h2>
+            <span class="badge badge-neutral" id="curr-subjects-count">0 ta fan</span>
+          </div>
+          <div id="curr-subjects-list" style="display:grid;gap:12px;"></div>
+        </div>
+
+        <!-- O‘ng ustun: tanlangan fanning boblari va darslari -->
+        <div>
+          <div class="card" id="curr-detail-box">
+            <div style="text-align:center;padding:28px 16px;color:var(--text-muted);">
+              Chap tomondan fanni tanlang va uning boblari hamda darslarini ko‘ring yoki tahrirlang.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 3-BO‘LIM: TESTLAR VA SAVOLLAR BOSHQARUVI                     -->
+    <!-- ============================================================ -->
+    <section id="tab-tests" class="admin-tab-pane" style="display:none;">
+      <div class="card" style="margin-bottom:18px;padding:18px;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;">
+          <div>
+            <label class="form-label" for="tm-grade-select">Sinf</label>
+            <select id="tm-grade-select" class="form-control">
+              <option value="1">1-sinf</option>
+              <option value="2">2-sinf</option>
+              <option value="3">3-sinf</option>
+              <option value="4">4-sinf</option>
+              <option value="5">5-sinf</option>
+              <option value="6">6-sinf</option>
+              <option value="7">7-sinf</option>
+              <option value="8">8-sinf</option>
+              <option value="9">9-sinf</option>
+              <option value="10">10-sinf</option>
+              <option value="11">11-sinf</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="tm-subject-select">Fan</label>
+            <select id="tm-subject-select" class="form-control"></select>
+          </div>
+          <div>
+            <label class="form-label" for="tm-type-select">Test turi</label>
+            <select id="tm-type-select" class="form-control">
+              <option value="">Barcha test turlari</option>
+              <option value="lesson_quiz">Dars testi (mustahkamlash)</option>
+              <option value="midterm">Oraliq nazorat testi</option>
+              <option value="final">Yakuniy nazorat testi</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="tm-test-select">Test / Nazorat ishi</label>
+            <select id="tm-test-select" class="form-control"></select>
+          </div>
+        </div>
+      </div>
+
+      <div id="tm-test-header" style="margin-bottom:16px;"></div>
+      <div id="tm-questions-container"></div>
+    </section>
+  </main>
+
+  <!-- ============================================================ -->
+  <!-- MODAL: YANGI BOB QO‘SHISH                                    -->
+  <!-- ============================================================ -->
+  <div class="modal-backdrop" id="chapter-modal">
+    <div class="modal-box" style="max-width:520px;">
+      <h3 style="margin:0 0 14px;">Yangi bob qo‘shish</h3>
+      <form id="chapter-form">
+        <div class="form-group">
+          <label class="form-label" for="ch-title">Bob sarlavhasi</label>
+          <input type="text" id="ch-title" class="form-control" required minlength="2" maxlength="200" placeholder="Masalan: I bob. Natural sonlar">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="ch-pages">Darslik betlari (ixtiyoriy)</label>
+          <input type="text" id="ch-pages" class="form-control" maxlength="60" placeholder="Masalan: 4–28-betlar">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="ch-desc">Qisqacha tavsif (ixtiyoriy)</label>
+          <textarea id="ch-desc" class="form-control" rows="3" maxlength="500" placeholder="Bobda o‘rganiladigan asosiy tushunchalar..."></textarea>
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px;">
+          <button type="button" class="btn btn-outline" id="ch-cancel-btn">Bekor qilish</button>
+          <button type="submit" class="btn btn-primary" id="ch-save-btn">Bobni saqlash</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- MODAL: DARSNI QO‘SHISH YOKI TAHRIRLASH                       -->
+  <!-- ============================================================ -->
+  <div class="modal-backdrop" id="lesson-modal">
+    <div class="modal-box" style="max-width:740px;">
+      <h3 style="margin:0 0 14px;" id="lesson-modal-title">Darsni tahrirlash</h3>
+      <form id="lesson-form">
+        <input type="hidden" id="ls-mode" value="create">
+        <input type="hidden" id="ls-id" value="">
+
+        <div class="form-group" id="ls-chapter-group">
+          <label class="form-label" for="ls-chapter-id">Qaysi bobga tegishli</label>
+          <select id="ls-chapter-id" class="form-control" required></select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="ls-title">Dars sarlavhasi</label>
+          <input type="text" id="ls-title" class="form-control" required minlength="2" maxlength="200" placeholder="Mavzu nomini kiriting">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="ls-page">Darslik sahifasi (ixtiyoriy)</label>
+            <input type="text" id="ls-page" class="form-control" maxlength="60" placeholder="Masalan: 14–16-betlar">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="ls-minutes">Taxminiy o‘qish vaqti (daqiqa)</label>
+            <input type="number" id="ls-minutes" class="form-control" min="3" max="120" value="15" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="ls-summary">Qisqacha mazmuni (ixtiyoriy)</label>
+          <input type="text" id="ls-summary" class="form-control" maxlength="400" placeholder="Dars haqida bir jumlali izoh">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="ls-content">Dars matni (oddiy matn yoki HTML)</label>
+          <textarea id="ls-content" class="form-control" rows="11" required minlength="10" placeholder="Mavzu bayoni, asosiy qoidalar va misollarni kiriting..."></textarea>
+          <div class="form-hint">Oddiy abzaslarda yozsangiz avtomatik chiroyli dars bo‘limiga aylantiriladi; mavjud HTML teglar esa saqlanadi.</div>
+        </div>
+
+        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px;">
+          <button type="button" class="btn btn-outline" id="ls-cancel-btn">Bekor qilish</button>
+          <button type="submit" class="btn btn-primary" id="ls-save-btn">Saqlash</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- MODAL: SAVOLNI QO‘SHISH YOKI TAHRIRLASH                      -->
+  <!-- ============================================================ -->
+  <div class="modal-backdrop" id="question-modal">
+    <div class="modal-box" style="max-width:640px;">
+      <h3 style="margin:0 0 14px;" id="question-modal-title">Savol qo‘shish</h3>
+      <form id="question-form">
+        <input type="hidden" id="q-mode" value="create">
+        <input type="hidden" id="q-id" value="">
+
+        <div class="form-group">
+          <label class="form-label" for="q-text">Savol matni</label>
+          <textarea id="q-text" class="form-control" rows="3" required minlength="3" maxlength="1000" placeholder="Savol matnini aniq kiriting..."></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="q-opt-0">A variant</label>
+            <input type="text" id="q-opt-0" class="form-control" required placeholder="A javob varianti">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="q-opt-1">B variant</label>
+            <input type="text" id="q-opt-1" class="form-control" required placeholder="B javob varianti">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="q-opt-2">C variant</label>
+            <input type="text" id="q-opt-2" class="form-control" required placeholder="C javob varianti">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="q-opt-3">D variant</label>
+            <input type="text" id="q-opt-3" class="form-control" required placeholder="D javob varianti">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="q-correct">To‘g‘ri javob varianti</label>
+          <select id="q-correct" class="form-control" required>
+            <option value="0">A variant</option>
+            <option value="1">B variant</option>
+            <option value="2">C variant</option>
+            <option value="3">D variant</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="q-explanation">Izoh / tushuntirish (ixtiyoriy)</label>
+          <input type="text" id="q-explanation" class="form-control" maxlength="800" placeholder="Nima uchun ushbu javob to‘g‘riligi haqida qisqa izoh">
+        </div>
+
+        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px;">
+          <button type="button" class="btn btn-outline" id="q-cancel-btn">Bekor qilish</button>
+          <button type="submit" class="btn btn-primary" id="q-save-btn">Savolni saqlash</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- MODAL: SAVOLNI O‘CHIRISHNI TASDIQLASH                        -->
+  <!-- ============================================================ -->
+  <div class="modal-backdrop" id="delete-q-modal">
+    <div class="modal-box" style="max-width:440px;text-align:center;">
+      <h3 style="margin:0 0 8px;">Savolni o‘chirish</h3>
+      <p style="margin:0 0 18px;color:var(--text-secondary);font-size:0.93rem;" id="delete-q-desc">
+        Haqiqatan ham ushbu savolni bazadan o‘chirmoqchimisiz?
+      </p>
+      <div style="display:flex;justify-content:center;gap:10px;">
+        <button type="button" class="btn btn-outline" id="del-q-cancel-btn">Bekor qilish</button>
+        <button type="button" class="btn btn-primary" style="background:var(--danger);border-color:var(--danger);" id="del-q-confirm-btn">
+          Ha, o‘chirish
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-box" class="toast-banner" style="display:none;"></div>
+
+  <script src="/static/js/admin-common.js"></script>
+  <script>
+    (async () => {
+      const auth = await OMAdmin.requireAdmin();
+      if (!auth) return;
+
+      document.getElementById("admin-user-badge").textContent = `@${auth.user.username}`;
+      document.getElementById("admin-logout-btn").addEventListener("click", OMAdmin.logout);
+
+      const globalAlert = document.getElementById("admin-global-alert");
+      const toastBox = document.getElementById("toast-box");
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastBox.textContent = msg;
+        toastBox.style.display = "block";
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBox.style.display = "none";
+        }, 3200);
+      }
+
+      function showGlobalError(msg) {
+        globalAlert.style.display = "block";
+        globalAlert.className = "alert alert-error";
+        globalAlert.textContent = msg;
+      }
+
+      function clearGlobalError() {
+        globalAlert.style.display = "none";
+        globalAlert.textContent = "";
+      }
+
+      // ============================================================
+      // TAB NAVIGATSIYASI
+      // ============================================================
+      const tabBtns = document.querySelectorAll(".admin-tab-btn");
+      const tabPanes = {
+        overview: document.getElementById("tab-overview"),
+        curriculum: document.getElementById("tab-curriculum"),
+        tests: document.getElementById("tab-tests"),
+      };
+
+      let curriculumInitialized = false;
+      let testsInitialized = false;
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          clearGlobalError();
+          const key = btn.dataset.tab;
+          tabBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          Object.entries(tabPanes).forEach(([k, pane]) => {
+            pane.style.display = k === key ? "block" : "none";
+          });
+
+          if (key === "overview") {
+            await loadStats();
+            await loadStudents();
+          } else if (key === "curriculum" && !curriculumInitialized) {
+            curriculumInitialized = true;
+            await initCurriculumTab();
+          } else if (key === "tests" && !testsInitialized) {
+            testsInitialized = true;
+            await initTestsTab();
+          }
+        });
+      });
+
+      // ============================================================
+      // 1-BO‘LIM: STATISTIKA VA O‘QUVCHILAR
+      // ============================================================
+      let regionsPopulated = false;
+
+      async function loadStats() {
+        try {
+          const stats = await OMAdmin.api("/api/admin/stats");
+          document.getElementById("stat-students").textContent = stats.total_students;
+          document.getElementById("stat-subjects").textContent = stats.active_subjects;
+          document.getElementById("stat-lessons").textContent = stats.total_lessons;
+          document.getElementById("stat-attempts").textContent = stats.total_test_attempts;
+
+          if (!regionsPopulated && Array.isArray(stats.regions)) {
+            const regionSel = document.getElementById("filter-region");
+            stats.regions.forEach((reg) => {
+              const opt = document.createElement("option");
+              opt.value = reg;
+              opt.textContent = reg;
+              regionSel.appendChild(opt);
+            });
+            regionsPopulated = true;
+          }
+        } catch (err) {
+          showGlobalError(err.message);
+        }
+      }
+
+      async function loadStudents() {
+        const tbody = document.getElementById("students-tbody");
+        const q = document.getElementById("filter-q").value.trim();
+        const grade = document.getElementById("filter-grade").value;
+        const region = document.getElementById("filter-region").value;
+
+        const qs = new URLSearchParams();
+        if (q) qs.set("q", q);
+        if (grade) qs.set("grade", grade);
+        if (region) qs.set("region", region);
+
+        try {
+          const res = await OMAdmin.api(`/api/admin/students${qs.toString() ? "?" + qs.toString() : ""}`);
+          document.getElementById("students-count-badge").textContent = `${res.count} ta o‘quvchi`;
+
+          if (!res.students.length) {
+            tbody.innerHTML = `
+              <tr>
+                <td colspan="7" style="text-align:center;color:var(--text-muted);padding:26px;">
+                  Tanlangan filtr bo‘yicha o‘quvchilar topilmadi.
+                </td>
+              </tr>
+            `;
+            return;
+          }
+
+          tbody.innerHTML = res.students.map((st) => {
+            const pct = Number(st.overall_percent || 0).toFixed(1).replace(/\.0$/, "");
+            const gradeText = st.grade_number ? `<span class="badge badge-primary">${st.grade_number}-sinf</span>` : `<span class="badge badge-neutral">Kiritilmagan</span>`;
+            return `
+              <tr>
+                <td>
+                  <div style="font-weight:700;color:var(--text-main);">${OMAdmin.escapeHtml(st.full_name)}</div>
+                  <div style="font-size:0.78rem;color:var(--text-muted);">@${OMAdmin.escapeHtml(st.username)}</div>
+                </td>
+                <td>${OMAdmin.escapeHtml(st.phone)}</td>
+                <td>${OMAdmin.escapeHtml(st.region)}</td>
+                <td>${OMAdmin.escapeHtml(st.school)}</td>
+                <td>${gradeText}</td>
+                <td style="min-width:150px;">
+                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;font-weight:700;margin-bottom:4px;">
+                    <span>O‘zlashtirish</span>
+                    <span>${pct}%</span>
+                  </div>
+                  <div class="progress-track" style="height:7px;">
+                    <div class="progress-fill" style="width:${Math.min(100, Math.max(0, Number(st.overall_percent || 0)))}%;"></div>
+                  </div>
+                </td>
+                <td>
+                  <span class="badge badge-neutral">${st.attempts_count} ta urinish</span>
+                </td>
+              </tr>
+            `;
+          }).join("");
+        } catch (err) {
+          showGlobalError(err.message);
+        }
+      }
+
+      document.getElementById("students-filter-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        await loadStudents();
+      });
+
+      document.getElementById("filter-reset-btn").addEventListener("click", async () => {
+        document.getElementById("filter-q").value = "";
+        document.getElementById("filter-grade").value = "";
+        document.getElementById("filter-region").value = "";
+        await loadStudents();
+      });
+
+      // ============================================================
+      // 2-BO‘LIM: FANLAR VA DARSLAR BOSHQARUVI
+      // ============================================================
+      let currGrade = 1;
+      let currSelectedSubjectId = null;
+      let currSubjectData = null; // { subject, chapters }
+      const lessonCache = new Map();
+
+      function renderGradePills() {
+        const wrap = document.getElementById("curr-grade-pills");
+        let html = "";
+        for (let g = 1; g <= 11; g++) {
+          html += `<button type="button" class="grade-pill ${g === currGrade ? "active" : ""}" data-grade="${g}">${g}-sinf</button>`;
+        }
+        wrap.innerHTML = html;
+        wrap.querySelectorAll(".grade-pill").forEach((pill) => {
+          pill.addEventListener("click", async () => {
+            currGrade = Number(pill.dataset.grade);
+            currSelectedSubjectId = null;
+            renderGradePills();
+            await loadCurriculumSubjects();
+          });
+        });
+      }
+
+      async function initCurriculumTab() {
+        renderGradePills();
+        await loadCurriculumSubjects();
+      }
+
+      async function loadCurriculumSubjects() {
+        document.getElementById("curr-subjects-heading").textContent = `${currGrade}-sinf fanlari`;
+        const listEl = document.getElementById("curr-subjects-list");
+        try {
+          const res = await OMAdmin.api(`/api/admin/subjects?grade=${currGrade}`);
+          const subjects = res.subjects || [];
+          document.getElementById("curr-subjects-count").textContent = `${subjects.length} ta fan`;
+
+          if (!subjects.length) {
+            listEl.innerHTML = `<div class="card" style="color:var(--text-muted);">Ushbu sinfda fanlar topilmadi.</div>`;
+            return;
+          }
+
+          if (!currSelectedSubjectId || !subjects.some((s) => s.id === currSelectedSubjectId)) {
+            currSelectedSubjectId = subjects[0].id;
+          }
+
+          listEl.innerHTML = subjects.map((s) => {
+            const isActive = s.status === "active";
+            const isSelected = s.id === currSelectedSubjectId;
+            return `
+              <div class="card" style="padding:16px;border-color:${isSelected ? "var(--primary)" : "var(--border-light)"};box-shadow:${isSelected ? "0 0 0 2px rgba(37,99,235,0.14)" : "var(--shadow-sm)"};">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px;">
+                  <div>
+                    <div style="font-weight:800;font-size:1rem;color:var(--text-main);">${OMAdmin.escapeHtml(s.name)}</div>
+                    <div style="font-size:0.82rem;color:var(--text-muted);margin-top:2px;">
+                      ${s.chapters_count} ta bob • ${s.lessons_count} ta dars
+                    </div>
+                  </div>
+                  <span class="badge ${isActive ? "badge-success" : "badge-neutral"}">
+                    ${isActive ? "Faol" : "Tez orada"}
+                  </span>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+                  <button type="button" class="btn btn-sm ${isSelected ? "btn-primary" : "btn-outline"}" data-select-subj="${s.id}">
+                    Bob va darslar
+                  </button>
+                  <button type="button" class="btn btn-sm btn-ghost" style="border:1px solid var(--border-light);" data-toggle-subj="${s.id}" data-next-status="${isActive ? "coming_soon" : "active"}">
+                    ${isActive ? "«Tez orada» qilish" : "Faollashtirish"}
+                  </button>
+                </div>
+              </div>
+            `;
+          }).join("");
+
+          listEl.querySelectorAll("[data-select-subj]").forEach((btn) => {
+            btn.addEventListener("click", async () => {
+              currSelectedSubjectId = Number(btn.dataset.selectSubj);
+              await loadCurriculumSubjects();
+            });
+          });
+
+          listEl.querySelectorAll("[data-toggle-subj]").forEach((btn) => {
+            btn.addEventListener("click", async () => {
+              const sid = Number(btn.dataset.toggleSubj);
+              const nextStatus = btn.dataset.nextStatus;
+              btn.disabled = true;
+              try {
+                const updated = await OMAdmin.api(`/api/admin/subjects/${sid}/status`, {
+                  method: "PATCH",
+                  body: { status: nextStatus },
+                });
+                showToast(updated.message);
+                await loadStats();
+                await loadCurriculumSubjects();
+                if (testsInitialized) {
+                  await loadTmSubjects();
+                }
+              } catch (err) {
+                showGlobalError(err.message);
+                btn.disabled = false;
+              }
+            });
+          });
+
+          if (currSelectedSubjectId) {
+            await loadSubjectCurriculumDetail(currSelectedSubjectId);
+          }
+        } catch (err) {
+          showGlobalError(err.message);
+        }
+      }
+
+      async function loadSubjectCurriculumDetail(subjectId) {
+        const box = document.getElementById("curr-detail-box");
+        try {
+          const data = await OMAdmin.api(`/api/admin/subjects/${subjectId}/curriculum`);
+          currSubjectData = data;
+          lessonCache.clear();
+          const subj = data.subject;
+          const chapters = data.chapters || [];
+          chapters.forEach((ch) => {
+            (ch.lessons || []).forEach((ls) => lessonCache.set(ls.id, ls));
+          });
+
+          const statusBadge = subj.status === "active"
+            ? `<span class="badge badge-success">Faol fan</span>`
+            : `<span class="badge badge-neutral">Tez orada</span>`;
+
+          let chaptersHtml = "";
+          if (!chapters.length) {
+            chaptersHtml = `
+              <div style="text-align:center;padding:28px 16px;background:var(--bg-muted);border-radius:12px;color:var(--text-secondary);">
+                <p style="margin:0 0 12px;">Ushbu fanda hozircha bob va darslar kiritilmagan.</p>
+                <button type="button" class="btn btn-primary btn-sm" id="empty-add-chapter-btn">+ Birinchi bobni yaratish</button>
+              </div>
+            `;
+          } else {
+            chaptersHtml = chapters.map((ch) => {
+              const lessons = ch.lessons || [];
+              const lessonsRows = lessons.length
+                ? lessons.map((ls) => `
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border-top:1px solid var(--border-light);">
+                      <div>
+                        <div style="font-weight:700;font-size:0.92rem;">
+                          ${ls.order_index}. ${OMAdmin.escapeHtml(ls.title)}
+                        </div>
+                        <div style="font-size:0.8rem;color:var(--text-muted);">
+                          ${ls.book_page ? OMAdmin.escapeHtml(ls.book_page) + " • " : ""}${ls.estimated_minutes || 15} daqiqa
+                        </div>
+                      </div>
+                      <button type="button" class="btn btn-outline btn-sm" data-edit-lesson="${ls.id}">
+                        Tahrirlash
+                      </button>
+                    </div>
+                  `).join("")
+                : `<div style="padding:12px;border-top:1px solid var(--border-light);color:var(--text-muted);font-size:0.86rem;">Bu bobda hali darslar yo‘q.</div>`;
+
+              return `
+                <div style="border:1px solid var(--border-light);border-radius:12px;margin-bottom:14px;overflow:hidden;background:#fff;">
+                  <div style="background:var(--bg-muted);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                    <div>
+                      <div style="font-weight:800;font-size:0.95rem;">${OMAdmin.escapeHtml(ch.title)}</div>
+                      ${ch.page_range ? `<div style="font-size:0.78rem;color:var(--text-muted);">${OMAdmin.escapeHtml(ch.page_range)}</div>` : ""}
+                    </div>
+                    <button type="button" class="btn btn-primary btn-sm" data-add-lesson-ch="${ch.id}">
+                      + Yangi dars
+                    </button>
+                  </div>
+                  <div>${lessonsRows}</div>
+                </div>
+              `;
+            }).join("");
+          }
+
+          box.innerHTML = `
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--border-light);">
+              <div>
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
+                  <h3 style="margin:0;font-size:1.2rem;">${subj.grade_number}-sinf — «${OMAdmin.escapeHtml(subj.name)}»</h3>
+                  ${statusBadge}
+                </div>
+                <div style="font-size:0.85rem;color:var(--text-secondary);">
+                  Jami ${chapters.length} ta bob, ${lessonCache.size} ta dars
+                </div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-outline btn-sm" id="open-chapter-modal-btn">+ Yangi bob</button>
+                ${chapters.length ? `<button type="button" class="btn btn-primary btn-sm" id="open-lesson-modal-btn">+ Yangi dars qo‘shish</button>` : ""}
+              </div>
+            </div>
+            <div>${chaptersHtml}</div>
+          `;
+
+          const addChBtn = document.getElementById("open-chapter-modal-btn");
+          if (addChBtn) addChBtn.addEventListener("click", openChapterModal);
+          const emptyAddChBtn = document.getElementById("empty-add-chapter-btn");
+          if (emptyAddChBtn) emptyAddChBtn.addEventListener("click", openChapterModal);
+
+          const addLsTopBtn = document.getElementById("open-lesson-modal-btn");
+          if (addLsTopBtn) {
+            addLsTopBtn.addEventListener("click", () => openLessonModal("create", chapters[0].id, null));
+          }
+
+          box.querySelectorAll("[data-add-lesson-ch]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              openLessonModal("create", Number(btn.dataset.addLessonCh), null);
+            });
+          });
+
+          box.querySelectorAll("[data-edit-lesson]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              const ls = lessonCache.get(Number(btn.dataset.editLesson));
+              if (ls) openLessonModal("edit", ls.chapter_id, ls);
+            });
+          });
+        } catch (err) {
+          showGlobalError(err.message);
+        }
+      }
+
+      // Bob qo‘shish modali
+      const chapterModal = document.getElementById("chapter-modal");
+      function openChapterModal() {
+        document.getElementById("ch-title").value = "";
+        document.getElementById("ch-pages").value = "";
+        document.getElementById("ch-desc").value = "";
+        chapterModal.classList.add("open");
+      }
+      document.getElementById("ch-cancel-btn").addEventListener("click", () => chapterModal.classList.remove("open"));
+
+      document.getElementById("chapter-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        if (!currSelectedSubjectId) return;
+        const saveBtn = document.getElementById("ch-save-btn");
+        saveBtn.disabled = true;
+        try {
+          const res = await OMAdmin.api(`/api/admin/subjects/${currSelectedSubjectId}/chapters`, {
+            method: "POST",
+            body: {
+              title: document.getElementById("ch-title").value.trim(),
+              page_range: document.getElementById("ch-pages").value.trim(),
+              description: document.getElementById("ch-desc").value.trim(),
+            },
+          });
+          chapterModal.classList.remove("open");
+          showToast(res.message);
+          await loadCurriculumSubjects();
+        } catch (err) {
+          showGlobalError(err.message);
+        } finally {
+          saveBtn.disabled = false;
+        }
+      });
+
+      // Dars qo‘shish / tahrirlash modali
+      const lessonModal = document.getElementById("lesson-modal");
+      function openLessonModal(mode, chapterId, lesson) {
+        document.getElementById("ls-mode").value = mode;
+        document.getElementById("ls-id").value = lesson ? lesson.id : "";
+        document.getElementById("lesson-modal-title").textContent =
+          mode === "edit" ? "Darsni tahrirlash" : "Yangi dars qo‘shish";
+
+        const chSelect = document.getElementById("ls-chapter-id");
+        const chGroup = document.getElementById("ls-chapter-group");
+        const chapters = (currSubjectData && currSubjectData.chapters) || [];
+        chSelect.innerHTML = chapters.map((c) =>
+          `<option value="${c.id}">${OMAdmin.escapeHtml(c.title)}</option>`
+        ).join("");
+        if (chapterId) chSelect.value = String(chapterId);
+        chGroup.style.display = mode === "edit" ? "none" : "block";
+
+        document.getElementById("ls-title").value = lesson ? lesson.title : "";
+        document.getElementById("ls-page").value = lesson ? (lesson.book_page || "") : "";
+        document.getElementById("ls-minutes").value = lesson ? (lesson.estimated_minutes || 15) : 15;
+        document.getElementById("ls-summary").value = lesson ? (lesson.summary || "") : "";
+        document.getElementById("ls-content").value = lesson ? (lesson.content_html || "") : "";
+
+        lessonModal.classList.add("open");
+      }
+
+      document.getElementById("ls-cancel-btn").addEventListener("click", () => lessonModal.classList.remove("open"));
+
+      document.getElementById("lesson-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const mode = document.getElementById("ls-mode").value;
+        const lessonId = Number(document.getElementById("ls-id").value);
+        const chapterId = Number(document.getElementById("ls-chapter-id").value);
+        const saveBtn = document.getElementById("ls-save-btn");
+        saveBtn.disabled = true;
+
+        const payload = {
+          title: document.getElementById("ls-title").value.trim(),
+          book_page: document.getElementById("ls-page").value.trim(),
+          estimated_minutes: Number(document.getElementById("ls-minutes").value) || 15,
+          summary: document.getElementById("ls-summary").value.trim(),
+          content_html: document.getElementById("ls-content").value.trim(),
+        };
+
+        try {
+          let res;
+          if (mode === "edit") {
+            res = await OMAdmin.api(`/api/admin/lessons/${lessonId}`, {
+              method: "PUT",
+              body: payload,
+            });
+          } else {
+            res = await OMAdmin.api(`/api/admin/chapters/${chapterId}/lessons`, {
+              method: "POST",
+              body: payload,
+            });
+          }
+          lessonModal.classList.remove("open");
+          showToast(res.message);
+          await loadStats();
+          await loadCurriculumSubjects();
+          if (testsInitialized) {
+            await loadTmTests();
+          }
+        } catch (err) {
+          showGlobalError(err.message);
+        } finally {
+          saveBtn.disabled = false;
+        }
+      });
+
+      // ============================================================
+      // 3-BO‘LIM: TESTLAR VA SAVOLLAR BOSHQARUVI
+      // ============================================================
+      const tmGradeSelect = document.getElementById("tm-grade-select");
+      const tmSubjectSelect = document.getElementById("tm-subject-select");
+      const tmTypeSelect = document.getElementById("tm-type-select");
+      const tmTestSelect = document.getElementById("tm-test-select");
+      const questionCache = new Map();
+      let pendingDeleteQuestionId = null;
+
+      const TEST_TYPE_LABELS = {
+        lesson_quiz: { label: "Dars testi", badge: "badge-primary" },
+        midterm: { label: "Oraliq nazorat", badge: "badge-midterm" },
+        final: { label: "Yakuniy nazorat", badge: "badge-final" },
+      };
+
+      async function initTestsTab() {
+        await loadTmSubjects();
+      }
+
+      async function loadTmSubjects() {
+        const grade = Number(tmGradeSelect.value) || 1;
+        try {
+          const res = await OMAdmin.api(`/api/admin/subjects?grade=${grade}`);
+          const subjects = res.subjects || [];
+          if (!subjects.length) {
+            tmSubjectSelect.innerHTML = `<option value="">Fanlar yo‘q</option>`;
+            tmTestSelect.innerHTML = `<option value="">Testlar yo‘q</option>`;
+            renderEmptyTests("Ushbu sinfda fanlar topilmadi.");
+            return;
+          }
+          tmSubjectSelect.innerHTML = subjects.map((s) =>
+            `<option value="${s.id}">${OMAdmin.escapeHtml(s.name)} (${s.status === "active" ? "Faol" : "Tez orada"})</option>`
+          ).join("");
+          await loadTmTests();
+        } catch (err) {
+          showGlobalError(err.message);
+        }
+      }
+
+      async function loadTmTests() {
+        const subjectId = Number(tmSubjectSelect.value);
+        if (!subjectId) {
+          tmTestSelect.innerHTML = `<option value="">Testlar yo‘q</option>`;
+          renderEmptyTests("Fanni tanlang.");
+          return;
+        }
+        const testType = tmTypeSelect.value;
+        const qs = new URLSearchParams({ subject_id: String(subjectId) });
+        if (testType) qs.set("test_type", testType);
+
+        try {
+          const res = await OMAdmin.api(`/api/admin/tests?${qs.toString()}`);
+          const tests = res.tests || [];
+          if (!tests.length) {
+            tmTestSelect.innerHTML = `<option value="">Testlar topilmadi</option>`;
+            renderEmptyTests("Tanlangan fan va test turi bo‘yicha testlar mavjud emas.");
+            return;
+          }
+          const prevVal = tmTestSelect.value;
+          tmTestSelect.innerHTML = tests.map((t) => {
+            const meta = TEST_TYPE_LABELS[t.test_type] || { label: t.test_type };
+            return `<option value="${t.id}">[${meta.label}] ${OMAdmin.escapeHtml(t.title)} (${t.question_count} ta savol)</option>`;
+          }).join("");
+          if (prevVal && tests.some((t) => String(t.id) === prevVal)) {
+            tmTestSelect.value = prevVal;
+          }
+          await loadTmQuestions();
+        } catch (err) {
+          showGlobalError(err.message);
+        }
+      }
+
+      function renderEmptyTests(msg) {
+        document.getElementById("tm-test-header").innerHTML = "";
+        document.getElementById("tm-questions-container").innerHTML = `
+          <div class="card" style="text-align:center;color:var(--text-muted);padding:28px;">
+            ${OMAdmin.escapeHtml(msg)}
+          </div>
+        `;
+      }
+
+      async function loadTmQuestions() {
+        const testId = Number(tmTestSelect.value);
+        if (!testId) {
+          renderEmptyTests("Savollarni ko‘rish uchun testni tanlang.");
+          return;
+        }
+        try {
+          const data = await OMAdmin.api(`/api/admin/tests/${testId}/questions`);
+          const test = data.test;
+          const questions = data.questions || [];
+          questionCache.clear();
+          questions.forEach((q) => questionCache.set(q.id, q));
+
+          const typeMeta = TEST_TYPE_LABELS[test.test_type] || { label: test.test_type, badge: "badge-neutral" };
+
+          document.getElementById("tm-test-header").innerHTML = `
+            <div class="card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:16px 20px;">
+              <div>
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+                  <span class="badge ${typeMeta.badge}">${typeMeta.label}</span>
+                  <span style="font-size:0.84rem;color:var(--text-muted);">
+                    ${test.grade_number}-sinf • ${OMAdmin.escapeHtml(test.subject_name)}
+                  </span>
+                </div>
+                <h3 style="margin:0;font-size:1.12rem;">${OMAdmin.escapeHtml(test.title)}</h3>
+                <div style="font-size:0.83rem;color:var(--text-secondary);margin-top:4px;">
+                  Savollar soni: <strong>${questions.length} ta</strong> • Vaqt: <strong>${test.duration_minutes} daqiqa</strong> • O‘tish bali: <strong>${test.passing_percent}%</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary" id="open-add-question-btn">
+                + Yangi savol qo‘shish
+              </button>
+            </div>
+          `;
+
+          document.getElementById("open-add-question-btn").addEventListener("click", () => {
+            openQuestionModal("create", null);
+          });
+
+          const qContainer = document.getElementById("tm-questions-container");
+          if (!questions.length) {
+            qContainer.innerHTML = `
+              <div class="card" style="text-align:center;color:var(--text-muted);padding:26px;">
+                Ushbu testda hozircha savollar yo‘q. «+ Yangi savol qo‘shish» tugmasi orqali savol kiriting.
+              </div>
+            `;
+            return;
+          }
+
+          const LETTERS = ["A", "B", "C", "D"];
+          qContainer.innerHTML = questions.map((q) => {
+            const optsHtml = (q.options || []).map((opt, idx) => {
+              const isCorrect = idx === q.correct_index;
+              return `
+                <div class="admin-opt-item ${isCorrect ? "correct" : ""}">
+                  <strong>${LETTERS[idx] || idx + 1})</strong>
+                  <span>${OMAdmin.escapeHtml(opt)}</span>
+                  ${isCorrect ? `<span style="margin-left:auto;font-size:0.78rem;">✓ To‘g‘ri</span>` : ""}
+                </div>
+              `;
+            }).join("");
+
+            return `
+              <div class="admin-q-card">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;">
+                  <div style="font-weight:700;font-size:0.98rem;color:var(--text-main);">
+                    ${q.order_index}-savol. ${OMAdmin.escapeHtml(q.question_text)}
+                  </div>
+                  <div style="display:flex;gap:6px;flex-shrink:0;">
+                    <button type="button" class="btn btn-outline btn-sm" data-edit-q="${q.id}">Tahrirlash</button>
+                    <button type="button" class="btn btn-ghost btn-sm" style="color:var(--danger);border:1px solid #fecaca;" data-del-q="${q.id}">O‘chirish</button>
+                  </div>
+                </div>
+                <div class="admin-opt-grid">${optsHtml}</div>
+                ${q.explanation ? `<div style="margin-top:10px;font-size:0.83rem;color:var(--text-secondary);"><strong>Izoh:</strong> ${OMAdmin.escapeHtml(q.explanation)}</div>` : ""}
+              </div>
+            `;
+          }).join("");
+
+          qContainer.querySelectorAll("[data-edit-q]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              const q = questionCache.get(Number(btn.dataset.editQ));
+              if (q) openQuestionModal("edit", q);
+            });
+          });
+
+          qContainer.querySelectorAll("[data-del-q]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              const q = questionCache.get(Number(btn.dataset.delQ));
+              if (q) openDeleteQuestionModal(q);
+            });
+          });
+        } catch (err) {
+          showGlobalError(err.message);
+        }
+      }
+
+      tmGradeSelect.addEventListener("change", loadTmSubjects);
+      tmSubjectSelect.addEventListener("change", loadTmTests);
+      tmTypeSelect.addEventListener("change", loadTmTests);
+      tmTestSelect.addEventListener("change", loadTmQuestions);
+
+      // Savol qo‘shish / tahrirlash modali
+      const questionModal = document.getElementById("question-modal");
+      function openQuestionModal(mode, q) {
+        document.getElementById("q-mode").value = mode;
+        document.getElementById("q-id").value = q ? q.id : "";
+        document.getElementById("question-modal-title").textContent =
+          mode === "edit" ? `${q.order_index}-savolni tahrirlash` : "Yangi savol qo‘shish";
+
+        document.getElementById("q-text").value = q ? q.question_text : "";
+        const opts = (q && Array.isArray(q.options)) ? q.options : ["", "", "", ""];
+        for (let i = 0; i < 4; i++) {
+          document.getElementById(`q-opt-${i}`).value = opts[i] || "";
+        }
+        document.getElementById("q-correct").value = q ? String(q.correct_index) : "0";
+        document.getElementById("q-explanation").value = q ? (q.explanation || "") : "";
+        questionModal.classList.add("open");
+      }
+
+      document.getElementById("q-cancel-btn").addEventListener("click", () => questionModal.classList.remove("open"));
+
+      document.getElementById("question-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const mode = document.getElementById("q-mode").value;
+        const qId = Number(document.getElementById("q-id").value);
+        const testId = Number(tmTestSelect.value);
+        const saveBtn = document.getElementById("q-save-btn");
+        saveBtn.disabled = true;
+
+        const payload = {
+          question_text: document.getElementById("q-text").value.trim(),
+          options: [
+            document.getElementById("q-opt-0").value.trim(),
+            document.getElementById("q-opt-1").value.trim(),
+            document.getElementById("q-opt-2").value.trim(),
+            document.getElementById("q-opt-3").value.trim(),
+          ],
+          correct_index: Number(document.getElementById("q-correct").value),
+          explanation: document.getElementById("q-explanation").value.trim(),
+        };
+
+        try {
+          let res;
+          if (mode === "edit") {
+            res = await OMAdmin.api(`/api/admin/questions/${qId}`, {
+              method: "PUT",
+              body: payload,
+            });
+          } else {
+            res = await OMAdmin.api(`/api/admin/tests/${testId}/questions`, {
+              method: "POST",
+              body: payload,
+            });
+          }
+          questionModal.classList.remove("open");
+          showToast(res.message);
+          await loadTmTests();
+        } catch (err) {
+          showGlobalError(err.message);
+        } finally {
+          saveBtn.disabled = false;
+        }
+      });
+
+      // Savol o‘chirishni tasdiqlash modali
+      const deleteQModal = document.getElementById("delete-q-modal");
+      function openDeleteQuestionModal(q) {
+        pendingDeleteQuestionId = q.id;
+        document.getElementById("delete-q-desc").textContent =
+          `${q.order_index}-savol («${q.question_text.slice(0, 80)}${q.question_text.length > 80 ? "..." : ""}») bazadan butunlay o‘chirilsinmi?`;
+        deleteQModal.classList.add("open");
+      }
+
+      document.getElementById("del-q-cancel-btn").addEventListener("click", () => {
+        pendingDeleteQuestionId = null;
+        deleteQModal.classList.remove("open");
+      });
+
+      document.getElementById("del-q-confirm-btn").addEventListener("click", async () => {
+        if (!pendingDeleteQuestionId) return;
+        const btn = document.getElementById("del-q-confirm-btn");
+        btn.disabled = true;
+        try {
+          const res = await OMAdmin.api(`/api/admin/questions/${pendingDeleteQuestionId}`, {
+            method: "DELETE",
+          });
+          deleteQModal.classList.remove("open");
+          pendingDeleteQuestionId = null;
+          showToast(res.message);
+          await loadTmTests();
+        } catch (err) {
+          showGlobalError(err.message);
+        } finally {
+          btn.disabled = false;
+        }
+      });
+
+      // Modallarni fonni bosganda yopish
+      [chapterModal, lessonModal, questionModal, deleteQModal].forEach((m) => {
+        m.addEventListener("click", (e) => {
+          if (e.target === m) m.classList.remove("open");
+        });
+      });
+
+      // Dastlabki yuklash
+      await loadStats();
+      await loadStudents();
+    })();
+  </script>
+</body>
+</html>

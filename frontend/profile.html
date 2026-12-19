@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil sozlamalari — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="container" style="max-width:680px;padding-top:24px;padding-bottom:56px;">
+    <div class="card" style="padding:26px;">
+      <h1 style="margin:0 0 6px;font-size:1.5rem;">O‘quvchi profili</h1>
+      <p style="margin:0 0 20px;color:var(--text-secondary);font-size:0.92rem;">
+        Shaxsiy ma’lumotlaringizni yangilashingiz yoki keyingi o‘quv sinfiga (1–11-sinf) o‘tishingiz mumkin.
+      </p>
+
+      <div id="account-meta-box" style="background:#f8fafc;border:1px solid var(--border-light);border-radius:10px;padding:12px 15px;margin-bottom:20px;font-size:0.89rem;display:flex;gap:18px;flex-wrap:wrap;"></div>
+
+      <div id="profile-alert" style="display:none;"></div>
+
+      <form id="profile-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="p_first_name">Ism</label>
+            <input class="form-control" id="p_first_name" type="text" required minlength="2">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="p_last_name">Familiya</label>
+            <input class="form-control" id="p_last_name" type="text" required minlength="2">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="p_region">Viloyat / hudud</label>
+            <select class="form-control" id="p_region" required></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="p_school">Maktab (raqami yoki nomi)</label>
+            <input class="form-control" id="p_school" type="text" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="p_birth_date">Tug‘ilgan sana</label>
+            <input class="form-control" id="p_birth_date" type="date" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="p_grade_number">Sinfingiz (1–11-sinf)</label>
+            <select class="form-control" id="p_grade_number" required></select>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+          <button type="submit" class="btn btn-primary" id="save-profile-btn">O‘zgarishlarni saqlash</button>
+          <a href="/dashboard" class="btn btn-outline">Kabinetga o‘tish</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="/static/js/common.js"></script>
+  <script>
+    const alertBox = document.getElementById("profile-alert");
+    function showAlert(msg, type = "success") {
+      alertBox.style.display = "block";
+      alertBox.className = `alert alert-${type}`;
+      alertBox.textContent = msg;
+    }
+
+    (async () => {
+      const auth = await OM.requireAuth({ requireOnboarded: true });
+      if (!auth) return;
+      OM.renderNavbar("profile", auth.user);
+
+      const meta = await OM.api("/api/meta/options");
+      const user = auth.user;
+      const prof = user.profile;
+
+      document.getElementById("account-meta-box").innerHTML = `
+        <span>👤 <strong>Login:</strong> ${OM.escapeHtml(user.username)}</span>
+        <span>📞 <strong>Telefon:</strong> ${OM.escapeHtml(user.phone)}</span>
+      `;
+
+      const regSel = document.getElementById("p_region");
+      meta.regions.forEach((r) => {
+        const opt = document.createElement("option");
+        opt.value = r;
+        opt.textContent = r;
+        if (prof && prof.region === r) opt.selected = true;
+        regSel.appendChild(opt);
+      });
+
+      const gradeSel = document.getElementById("p_grade_number");
+      for (let g = 1; g <= 11; g++) {
+        const opt = document.createElement("option");
+        opt.value = String(g);
+        opt.textContent = g <= 5 ? `${g}-sinf (Faol darsliklar)` : `${g}-sinf (Tez orada)`;
+        if (prof && prof.grade_number === g) opt.selected = true;
+        gradeSel.appendChild(opt);
+      }
+
+      if (prof) {
+        document.getElementById("p_first_name").value = prof.first_name;
+        document.getElementById("p_last_name").value = prof.last_name;
+        document.getElementById("p_school").value = prof.school;
+        document.getElementById("p_birth_date").value = prof.birth_date;
+      }
+    })();
+
+    document.getElementById("profile-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      alertBox.style.display = "none";
+      const btn = document.getElementById("save-profile-btn");
+      btn.disabled = true;
+      btn.textContent = "Saqlanmoqda...";
+      try {
+        const res = await OM.api("/api/profile", {
+          method: "PUT",
+          body: {
+            first_name: document.getElementById("p_first_name").value.trim(),
+            last_name: document.getElementById("p_last_name").value.trim(),
+            region: document.getElementById("p_region").value,
+            school: document.getElementById("p_school").value.trim(),
+            birth_date: document.getElementById("p_birth_date").value,
+            grade_number: Number(document.getElementById("p_grade_number").value),
+          },
+        });
+        OM.renderNavbar("profile", res.user);
+        showAlert("Profil ma’lumotlari muvaffaqiyatli yangilandi!", "success");
+      } catch (err) {
+        showAlert(err.message, "error");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "O‘zgarishlarni saqlash";
+      }
+    });
+  </script>
+</body>
+</html>

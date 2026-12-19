@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profilni to‘ldirish — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">OM</span>
+        <span>Online Maktab</span>
+      </div>
+      <button type="button" class="btn btn-outline btn-sm" id="onb-logout-btn">Chiqish</button>
+    </div>
+  </header>
+
+  <main class="container" style="max-width:620px;padding-top:32px;padding-bottom:48px;">
+    <div class="card" style="padding:28px;">
+      <span class="badge badge-primary" style="margin-bottom:10px;">Majburiy bosqich</span>
+      <h1 style="margin:0 0 8px;font-size:1.5rem;">O‘quvchi ma’lumotlarini to‘ldiring</h1>
+      <p style="margin:0 0 22px;color:var(--text-secondary);font-size:0.93rem;">
+        O‘quvchi kabineti, sinfingizga mos darsliklar va nazorat testlarini ochish uchun quyidagi ma’lumotlarni to‘liq kiriting.
+      </p>
+
+      <div id="onb-alert" style="display:none;"></div>
+
+      <form id="onboarding-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="first_name">Ism</label>
+            <input class="form-control" id="first_name" type="text" required minlength="2" placeholder="Masalan: Madina">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="last_name">Familiya</label>
+            <input class="form-control" id="last_name" type="text" required minlength="2" placeholder="Masalan: Karimova">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="region">Viloyat / hudud</label>
+            <select class="form-control" id="region" required>
+              <option value="">Hududni tanlang...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="school">Maktab (raqami yoki nomi)</label>
+            <input class="form-control" id="school" type="text" required placeholder="Masalan: 45-umumta’lim maktabi">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="birth_date">Tug‘ilgan sana</label>
+            <input class="form-control" id="birth_date" type="date" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="grade_number">Sinfingiz (1–11-sinf)</label>
+            <select class="form-control" id="grade_number" required>
+              <option value="">Sinfni tanlang...</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="onb-submit-btn" style="margin-top:8px;">
+          Saqlash va o‘qishni boshlash
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <script src="/static/js/common.js"></script>
+  <script>
+    document.getElementById("onb-logout-btn").addEventListener("click", OM.logout);
+
+    const alertBox = document.getElementById("onb-alert");
+    function showAlert(msg, type = "error") {
+      alertBox.style.display = "block";
+      alertBox.className = `alert alert-${type}`;
+      alertBox.textContent = msg;
+    }
+
+    (async () => {
+      const authData = await OM.requireAuth({ requireOnboarded: false });
+      if (!authData) return;
+
+      if (authData.user.is_onboarded) {
+        window.location.replace("/dashboard");
+        return;
+      }
+
+      const meta = await OM.api("/api/meta/options");
+      const regionSel = document.getElementById("region");
+      meta.regions.forEach((reg) => {
+        const opt = document.createElement("option");
+        opt.value = reg;
+        opt.textContent = reg;
+        regionSel.appendChild(opt);
+      });
+
+      const gradeSel = document.getElementById("grade_number");
+      for (let g = 1; g <= 11; g++) {
+        const opt = document.createElement("option");
+        opt.value = String(g);
+        opt.textContent = g <= 5 ? `${g}-sinf (Faol darsliklar mavjud)` : `${g}-sinf (Tez orada)`;
+        gradeSel.appendChild(opt);
+      }
+    })();
+
+    document.getElementById("onboarding-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      alertBox.style.display = "none";
+      const btn = document.getElementById("onb-submit-btn");
+      btn.disabled = true;
+      btn.textContent = "Saqlanmoqda...";
+      try {
+        await OM.api("/api/profile/onboarding", {
+          method: "POST",
+          body: {
+            first_name: document.getElementById("first_name").value.trim(),
+            last_name: document.getElementById("last_name").value.trim(),
+            region: document.getElementById("region").value,
+            school: document.getElementById("school").value.trim(),
+            birth_date: document.getElementById("birth_date").value,
+            grade_number: Number(document.getElementById("grade_number").value),
+          },
+        });
+        window.location.href = "/dashboard";
+      } catch (err) {
+        showAlert(err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Saqlash va o‘qishni boshlash";
+      }
+    });
+  </script>
+</body>
+</html>

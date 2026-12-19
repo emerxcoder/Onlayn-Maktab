@@ -1,0 +1,927 @@
+{
+  "grade": 5,
+  "subject": "Matematika",
+  "slug": "5-sinf-matematika",
+  "pdf_path": "5-sinf/5-sinf 5-Sinf Matematika (1-qism).pdf",
+  "size_mb": 12.83,
+  "page_count": 180,
+  "text_pages_count": 178,
+  "total_chars": 105530,
+  "avg_chars_per_page": 586.3,
+  "extraction_status": "full_text",
+  "script_info": {
+    "script": "latin",
+    "latin_letters": 5368,
+    "cyrillic_letters": 26,
+    "weird_chars": 0
+  },
+  "embedded_toc": [],
+  "mundarija_pages": [
+    {
+      "page": 6,
+      "text": "MUNDARIJA\nNATURAL SONLAR \n1\nEsLang....................................................................................................................2\n1 milliongacha bo'lgan sonlar......................................................................... 4\n10 milliongacha bo'lgan sonlar.......................................................................8\nO'ylab ko'ring. Muammoli topshiriq..............................................................12\nSONLAR USTIDA TO‘RT AMAL \n13\nSonni 10, 100 va 1000 ga ko'paytirish.......................................................14\nSonni o'nlik, yuzlik va mingliklarga ko'paytirish........................................19\nSonni 10, 100 va 1000 ga bo lish............................................................... 21\nSonni o'nlik, yuzlik va mingliklarga bo'lish.................................................26\nQavssiz ifodal4Tda amallarni bajarish tartibi....;........................................ 29\nQavsli ifodalarda amallarni bajarish tartibi................................................ 37\nMatnli masalalar...............................................................................................39\nO'ylab ko'ring. Muammoli topshiriq............................................................. 44\nODDIY KASRLAR \n45\nSonlarni bo'lishni kasr ko'rinishida ifodalash \n46\nOddiy kasrni o'nli kasrga aylantirish............................................................52\nEslang................................................................................................................. 56\nAralash sonlarni qo'shish va ayirish............................................................ 58\nEslang.................................................................................................................64\nTo'g'ri kasrni natural songa ko'paytirish..................................................... 65\nNoto'g'ri kasrni natural songa ko'paytirish.................................................69\nIkkita to'g'ri kasrni ko'paytirish......................................................................70\nTo'g'ri va noto'g'ri kasrlarni ko'paytirish..................................................... 75\nIkkita noto'g'ri kasrni ko'paytirish................................................................. 76\nAralash sonlarni natural songa ko'paytirish...............................................79\nQolgan qismning qismi................................................................................... 82\nMatnli masalalar...............................................................................................83\nO'ylab ko'ring. Muammoli topshiriq .. . \n88"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "chars": 47,
+      "text": "<*joyib\nI I ayratlanarli \nniq\nMatematika\nI qism"
+    },
+    {
+      "page": 2,
+      "chars": 242,
+      "text": "Erik Chan Chun Ming\nAHA! MATEMATIKA \n5-sinf \nI qism\nUmumiy o‘rta ta’lim maktablari uchun darslik\n0‘zbekiston Respublikasi Maktabgacha va maktab ta’limi vazirligi \nnashrga tavsiya etgan\nMAKTABGACHA \nVA MAKTAB TA’LIMI \nVAZIRLIGI\nToshkent - 2024"
+    },
+    {
+      "page": 3,
+      "chars": 1607,
+      "text": "UO'K: 51(075.3)\nКВК 22.1+74.202уа72\nМ 52\nDoktor Erik Chan Chun Ming Matematika (I qism) 5-sinf [Matn]: darslik / \nDoktor Erik Chan Chun Ming. - Toshkent: Novda edutainment, 2024. - 180 b.\nMuallif: doktor Erik Chan Chun Ming\nMaslahatchi: professor Berinderjit Kaur\nMahalliylashtirish bo‘yicha ishchi guruh:\nBoxodir Xaydarov - professor, fizika-matematika fanlari nomzodi.\nAbbos Akmalov \n- dotsent, pedagogika fanlari nomzodi.\nXolmirza Yusupov \n?\\\nTarjimon (ingliz tilidan o'zbek tiliga): Javlon Vafoyev\nTaqrizchilar:\nMirfozil Mirzaahmedov \nDilraboTuranova\nNilufar Jalolova\nMavluda Mamaraximova\nNilufar Latipova\n- 0‘zbekistonda xizmat ko‘rsatgan o‘qituvchi, professor.\n- Toshkent shahri metodik xizmat ko'rsatish bo‘limi \nmatematika fani metodisti.\n- Toshkent shahri Yakkasaroy tumanidagi\n319-sonli umumiy o‘rta ta’lim maktabining matematika fani o‘qituvchisi.\n- Toshkent shahri Mirzo Ulug‘bek tumanidagi\n275-sonli umumiy o‘rta ta’lim maktabining matematika fani o‘qituvchisi.\n- Toshkent shahri Yunusobod tumanidagi\n96-sonli umumiy o‘rta ta’lim maktabining matematika fani o'qituvchisi.\nMahalliylashtirilgan ushbu darslik 0‘zbekiston Respublikasi FanlarakademiyasiV. I. Romanovskiy \nnomidagi matematika institutining xulosasi asosida takomillashtirildi.\nUshbu nashr mualliflik huquqi bilan himoyalangan. “Star Publishing Pre Ltd” nashriyoti hamda \n“Novda Edutainment” mas’uliyati cheklangan jamiyati yozma ruxsatisiz biron-birqismni qayta \nchop etish mumkin emas.\nO'zbek tiliga tarjima qilingan va mahalliylashtirilgan nashr, 2024\nISBN 978-9943-07-959-5\n© “Star Publishing Pre Ltd”\n© “Novda Edutainment”, 2024"
+    },
+    {
+      "page": 4,
+      "chars": 1751,
+      "text": "So‘zboshi\n“AHA! Matematika” - qo‘lingizdagi darslikni shunday nomladik. “AHA!” so‘zi, birtomondan, \nmatematika fani sirlarini kashf qilish jarayonidagi zavqli hayqiriq bo'lsa, ikkinchi tomondan, \nbu mo‘jizakorfanga berilgan “aniq\", “hayratlanarli” va “ajoyib” ta’riflarining bosh harflaridan \nyasalgan so‘zdir.\n“AHA! Matematika” 0‘zbekiston sharoitiga moslab mahalliylashtirilgan darslikdir. \nU “Moddiy-rasmli-timsolli” yondashuviga asoslangan bo‘lib, АКТ yordamida matematik \ntushunchalarni yaxshiroq o‘rganishga yordam beradi. Darslik tarkibidagi amaliy topshiriqlar \nmatematikani o‘qitish samaradorligini oshirishga xizmat qiladi.\nDarslikdagi ruknlar o‘quvchilarning faol o‘rganishini rivojlantirishga yo'naltirilgan. \n0‘quvchilar ushbu darslik yordamida nafaqat yangi matematik bilim va ko‘nikmalarni \no'zlashtiradi, balki muammoli vaziyatlarda kerak bo'ladigan mantiqiy fikrlash va mulohaza \nyuritish kabi hayotiy ko‘nikmalarga ham ega bo‘ladi.\nMatematika olamiga sayohatingiz qiziqarli va maroqli bo'lsin!\n।— Muhokama qiling\nrukni o‘qu vchilarni yangi \nmatematik tushunchalarni \no'rganishga tayyorlaydi. \n0‘qituvchi o'quvchilarni \nmavzuga oid rasm yoki video \nasosida suhbat (muhokama) \ngajalb qiladi va uni \nboshqaradi.\nQarang va o‘rganing \nrukni matematik tushunchalarni \nrasm orqali tanishtiradi, ularni \nabstrakt (timsolli) darajada \ntushunishga yordam beradi.\n— Eslang\nrukni o'quvchilarni yangi \nmavzuga oid oldin o'rgangan \ntayanch bilimlarini \ntakrorlashga yo'naltiradi.\nMashq ------------- 1\ndaftariga o'ting\ndarslikning tegishli joylariga \nqo'yilgan bo'lib, mashq daftari \nbilan ishlash zarurligini bildiradi.\n*— 0‘ylab ko'ring\nrukni o'quvchilarni topshiriq \nyoki mashqlarni bajarishdan \noldin o'ylashga va mulohaza \nyuritishga undaydi."
+    },
+    {
+      "page": 5,
+      "chars": 2063,
+      "text": "Turmushda \nmatematika------ \nrukni o‘quvchilarga kundalik \nturmushda uchraydigan \nvaziyatlarda matematikaning \nqo'llanishini ko‘rsatadi.\n© Qandolatchi bitta tort pishirish uchun har 5 piyota unga 2 bo'lak\n3 ta tort tayyortash uchun qancha un va sariyog' kerak bo'ladi?\n@ Sinfingizga dars o'tadigan o'qituvchilar sonining o'quvchilar soniga \nnisbati qanday?\nАКТ mashqi ^p\nUchburchakning yuzi unga mos to'g'ri to'rtburchak yuzining yarmiga teng \nekanini ko'rsatish uchun \"Uchburchak-to'g'ri to'rtburchak\" dasturidan foydalaning.\nг\n^\n- АКТ mashqi\nrukni egallangan bilimlarni \nmaxsus platformadagi axborot \ntexnologiyalaridan foydalangan \nholda namoyish qilish kerakligini \nanglatadi.\n— 0‘zingizni tekshiring ’\na) Men berilgan asosga ko'ra uchburchakningbalandligini topishni bilaman. \nb) Men berilgan balandlikka ko‘ra uchburchakningasosini topishni bilaman.\nIdoa-oe й * \nood®! \" *\n111!\n0‘zingizni tekshiring\nrukni o'quvchilarga bilimini \ntekshirish va o‘z-o‘zini baholashda \nyordam beradi.\nTekshirish\n0‘quvchilar masalalar \njavoblarini tekshirish uchun \nkalkulyatordan foydalanishi \nmumkin.\nJuftlikda ishlang «\n□ JuflliWalihlanB.\nШ О QuyidaBioddiykasrtarnio'nlikavko’riniihidailodatang.\n0‘rganing\nva bolishing\nQ Masalani \nyechishda \nkalkulyatordan \nfoydalanishga \nruxsat beriladi.\nrukni o'quvchilarga muloqot \nqilish va o'rgangan bilimlarini \nbir-birlari bilan bo'lishish \nimkonini beradi.\nO‘ynang va o‘rganing \nrukni o'quvchilarda topshiriq va о \norqali matematiktushunchalarni \nmustahkamlaydi.\nJuftlikda ishlang\nrukni o'quvchilarga bir- \nbiriningo‘rganganlarini \nbaholash uchun juft \nbo‘libishlash sharoitini \nyaratadi.\nL- Qolda bajariladigan \nmashq\nrukni o'quvchilarni matematik \ntushunchalarini rivojlantirish uchun \nmaxsus ko'rgazmali materiallardan \nfoydalanishga undaydi.\nr- Bajaring va \no‘rganing \nruknida o'quvchilar \nmashqlarni bajarish \norqali o'z bilimlarini \ntekshiradi.\nHamrohlar\nMadina, Aziza, Akmal, Sardor \nva Robi - qalin do'stlar. Ular \no'zlarining fikrlari, takliflari, \nizohlari va savollari orqali siz bilan \nbirgalikda matematikani o'rganadi."
+    },
+    {
+      "page": 6,
+      "chars": 2650,
+      "text": "MUNDARIJA\nNATURAL SONLAR \n1\nEsLang....................................................................................................................2\n1 milliongacha bo'lgan sonlar......................................................................... 4\n10 milliongacha bo'lgan sonlar.......................................................................8\nO'ylab ko'ring. Muammoli topshiriq..............................................................12\nSONLAR USTIDA TO‘RT AMAL \n13\nSonni 10, 100 va 1000 ga ko'paytirish.......................................................14\nSonni o'nlik, yuzlik va mingliklarga ko'paytirish........................................19\nSonni 10, 100 va 1000 ga bo lish............................................................... 21\nSonni o'nlik, yuzlik va mingliklarga bo'lish.................................................26\nQavssiz ifodal4Tda amallarni bajarish tartibi....;........................................ 29\nQavsli ifodalarda amallarni bajarish tartibi................................................ 37\nMatnli masalalar...............................................................................................39\nO'ylab ko'ring. Muammoli topshiriq............................................................. 44\nODDIY KASRLAR \n45\nSonlarni bo'lishni kasr ko'rinishida ifodalash \n46\nOddiy kasrni o'nli kasrga aylantirish............................................................52\nEslang................................................................................................................. 56\nAralash sonlarni qo'shish va ayirish............................................................ 58\nEslang.................................................................................................................64\nTo'g'ri kasrni natural songa ko'paytirish..................................................... 65\nNoto'g'ri kasrni natural songa ko'paytirish.................................................69\nIkkita to'g'ri kasrni ko'paytirish......................................................................70\nTo'g'ri va noto'g'ri kasrlarni ko'paytirish..................................................... 75\nIkkita noto'g'ri kasrni ko'paytirish................................................................. 76\nAralash sonlarni natural songa ko'paytirish...............................................79\nQolgan qismning qismi................................................................................... 82\nMatnli masalalar...............................................................................................83\nO'ylab ko'ring. Muammoli topshiriq .. . \n88"
+    },
+    {
+      "page": 7,
+      "chars": 2231,
+      "text": "О UCHBURCHAKNING YUZI89\nEslang...................................................................................................................90\nUchburchakning asosi va balandligi..............................................................91\nUchburchakning yuzini topish.........................................................................96\nTo‘g‘ri to'rtburchak va uchburchaklardan \ntuzilgan murakkab shakllarning yuzi.......................................................... 103\n0‘ylab ko'ring. Muammoli topshiriq............................................................108\n0 HAJM \n109\nEslang.................................................................................................................110\nFazoviy jismlarning hajmi..............................................................................Ill\nUch o'lchamli panjarada fazoviy jismlarni chizish................................... 115\nKvadratli panjarada fazoviy jismlarning turli ko'rinishlarini chizish...118\nHajmni santimetr kub va metr kubda o'lchash........................................120\nKuboid va kubning hajmini topish.................................................. 123\nSuyuqlik hajmini santimetr kub va metr kubda o'lchash...................... 129\nMatnli masalalar..............................................................................................131\nO'ylab ko‘ring. Muammoli topshiriq............................................................138\n0 NISBATLAR \n139\nNisbat tushunchasi..........................................................................................140\nTeng kuchli nisbatlar......................................................................................146\nBerilgan miqdor va nisbatga ko‘ra boshqa miqdorni topish.................155\nBerilgan jami miqdor va nisbatga ko‘ra uning qismlarini topish....... 157\nIkkita miqdorning nisbatiga doir matnli masalalar..................................160\nUchta miqdorning nisbati.............................................................................. 165\nUchta miqdorning nisbatiga doir matnli masalalar.................................168\nO'ylab ko'ring. Muammoli topshiriq............................................................172\nО"
+    },
+    {
+      "page": 8,
+      "chars": 281,
+      "text": "2023-yilda\nToshkent shahri \naholisi 3 000 000 \nnafardan oshdi.\n1960-yilda\nToshkent shahri \naholisi 1000 000 \nnafarni tashkil etgan\n1910-yilda\nToshkent shahri \naholisi\n146 000 nafaredi\nYillar davomida Toshkent shahri aholisi soni qanday o'zgarib borgan?\natural sonla\nMuhokama qiling"
+    },
+    {
+      "page": 9,
+      "chars": 695,
+      "text": "100 000 gacha bolgan sonlar\n10000 10000 10 000 10000 10000 10000 10000 10000 10000 10000\n10 ta o‘n ming = 100 ming\n5ta o‘n ming \nyoki 50 000 ni \nifodalaydi\n3ta ming \nyoki 3 000 ni \nifodalaydi\n4ta yuz \nyoki 400 ni \nifodalaydi\n6ta o'nyoki\n60 ni \nifodalaydi\n2ta bir yoki\n2 n' \nifodalaydi\n50 000 + 3000 + 400 + 60 + 2 = 53 462\n5 0 0 0 0\n3 0 0 0\n4 0 0\n6 0\n2\n5 3 4 6 2\n2 - birlar xonasida va uning qiymati 2 ga teng.\n6 - o'nlar xonasida va uning qiymati 60 ga teng.\n4 - yuzlar xonasida va uning qiymati 400 ga teng.\n3 - minglar xonasida va uning qiymati 3000 ga teng.\n5 - o‘n minglar xonasida va uning qiymati 50 000 ga \nteng.\nRaqamlarbilan: 53 462\nSo'zlar bilan: ellik uch ming to‘rt yuz oltmish ikki"
+    },
+    {
+      "page": 10,
+      "chars": 825,
+      "text": "43 029,43 209 va 43 092 sonlarini o'sish tartibida joylashtiring.\nUchala sonda ham \n43 ta minglik bor.\n2 ta yuzlik 0 ta \nyuzlikdan kattaroq. \nDemak, yuqoridagilar \norasida 43209-eng \nkatta son.\n2ta o‘nlik9ta \no'nlikdan kichikroq. \nDemak, bu o‘rinda \n43029-eng kichik \nson.\n43 029 \n43 092 \n43 209\neng kichik-----------------------------►eng katta\no'sish tartibi\nSonli ketma-ketlikning keyingi hadini toping. \nKetma-ketlik qanday qonuniyat asosida tuzilgan?\n74 395 \n73 395 \n72 395 \n71395 \n70 395 \n?\nQonuniyat: ketma-ketlikning keyingi hadini topish uchun oldingisidan 1000 ni ayiring.\nKetma-ketlikning keyingi hadi 69 395 ga teng.\nQuyidagi sonlarni yaxlitlang.\nSon\nEng yaqin\nO‘nliklargacha\nYuzliklargacha\nMingliklargacha\n2085\n2090\n2100\n2000\n15 562\n15 560\n15 600\n16 000\n192 759\n192 760\n192 800\n193 000\nMashq daftariga o'ting 1-4"
+    },
+    {
+      "page": 11,
+      "chars": 356,
+      "text": "1 milliongacha bo*lgan sonlar\nQarang va o‘rganing\nQ lOOOOOtalabsanang.\n200 000 300 000 400 000 500 000 600 000 700 000 800 000 900 000 1000 000\n100 ooo\nBitta yuz \nming\n0‘nta \nyuz ming\nKeling, sanaymiz.\nBitta yuz ming, ikkita yuz ming, \nuchtayuzming, ...,o‘ntayuzming.\n10 ta yuz ming\n1 million\n10 ta yuz ming = 1000 ta ming = 1 million\n1 million = 1 000 000"
+    },
+    {
+      "page": 12,
+      "chars": 565,
+      "text": "Sonli tugmalaryordamida ifodalangan sonni aniqlang.\n3 ta yuz \nmingyoki \n300 000 ni \nifodalaydi\n2tao‘n \nmingyoki \n20 000 ni \nifodalaydi\n5ta ming \nyoki 5000 ni \nifodalaydi\nita yuz yoki \n100 ni \nifodalaydi\n4ta o‘n yoki\n40 ni \nifodalaydi\n6ta biryoki\n6 ni \nifodalaydi\n325 146 = 300 000 + 20 000 + 5000 + 100 + 40 + 6\n3 0 0 0 0 0 ф \n2 0 0 0 0\n5 0 0 0\n10 0\n4 0\n6\n6 - birlarxonasida.\n4-o‘nlarxonasida.\n1-yuzlarxonasida.\n5 - minglarxonasida.\n2 - o‘n minglar xonasida.\n3 - yuz minglar xonasida.\nRaqamlar bilan: 325146\nSo'zlar bilan: uch yuzyigirma besh \nming biryuz qirq olti"
+    },
+    {
+      "page": 13,
+      "chars": 662,
+      "text": "О\nYuz \nminglar\nO'n \nminglar\nMinglar\nYuzlar\nO'nlar\nBirlar\n7\n0\n4\n8\n3\n5\nyetti yuz to rt ming\nsakkiz yuz o ttiz besh\n700 000 + 4000 + 800 + 30 + 5 = 704 835\n(7 х 100 000) + (4 х 1000) + (8 х 100) + (3 х 10) + (5 х 1) = 704 835\nRaqamlarbilan: 704 835 \nу,\nSo'zlar bilan: yetti yuz to‘rt ming sakkiz yuz o‘ttiz besh\nQ 704 835 = 704 000 + 835\n704835#704000\n8 3 5\nJuftlikda ishlang\n704 835 ni \nifodalashning\nboshqa yo'li bormi?\nQuyidagi sonlarni sonli tugmalardan foydalanib tasvirlang. So‘ng ularni \no'qing va so'zlar bilan yozing. O'rtog'ingizning ishini tekshiring.\na) 720 265 \nb) 800 040\nc) 506 203 d) 912 738\nMisol\nГ 121212\nBiryuzyigirma \nbir ming ikki \nyuz o‘n ikki"
+    },
+    {
+      "page": 14,
+      "chars": 478,
+      "text": "Bajaring va o‘rganing\nRaqamlarbilanyozing.\na) \nIkkiyuzolti ming\nb) \nYetti yuz ming to'qson to'qqiz\nc) \nTo‘rt yuz uch ming o‘n\nd) \nUch yuz o‘n to'rt ming to‘q qiz yuz oltmish yetti\ne) \nSakkiz yuz yigirma ikki ming besh yuz to'rt\nSo'zlarbilan yozing.\na) \n800 200\nb) \n750 040\nc) \n645 279\nd) \n507 507\ne) \n480 084\nTushirib qoldirilgan sonlarni yozing.\na) \n491862 =+ 862\nb) \n549 607 = 549 000 +\nc) \n345 660 = 345 000 +\nd) \n823 000 + 943 =\ne) \n= 681000 + 526\nMashq daftariga o'ting 5-8"
+    },
+    {
+      "page": 15,
+      "chars": 823,
+      "text": "10 milliongacha bo‘lgan sonlar\nQarang va o‘rganing\nQ 1000 000 talabsanang.\n2 ooo ooo\n1000000 \n1000000 \n1000000 \n1000000 \n1000000 \n1000000 \n1000000 \n1000000 \n1000000 \n1000000\n+1000 000\nBir ---- \nmillion\n10 million = 10 000 000\nKeling, sanaymiz.\nBir million, ikki million, \n...,to‘qqizmillion, \no‘n million.\nO‘n \nmillion\nQ Sonlar millionlarda qanday ifodalanadi? \na)\n3 000 000 + 500 000 + 90 000 + 4000 + 600 + 20 + 7 = 3 594 627\nMillionlar\nYuz \nminglar\nO‘n \nminglar\nMinglar\nYuzlar\n0‘nlar Birlar\n3\n5\n9\n4 1\n6\n2\n7\n3 0 0\n5 0\n0\n0\n0\n0\n0\n0\n0\n0\n3 5 9 4 6 2 7\n5 - yuz minglar xonasida.\n9\n0\n0\n0\n4 0 0\n0\n0\n3 - millionlar xonasida.\n6 0\n2\n0\n0\n7\nQaysi raqam o‘n minglar \nxonasida joylashgan? \nQaysi raqam minglar \nxonasida joylashgan?\nSo'zlar bilan: uch million besh yuz to‘qson to'rt ming olti yuz yigirma yetti\nRaqamlar bilan: 3 594 627"
+    },
+    {
+      "page": 16,
+      "chars": 575,
+      "text": "to'rt million\nMillionlar\nYuz \nminglar\nO‘n \nminglar\nMinglar\nYuzlar\nO'nlar Birlar\n4\n2\n0\n5\n1\n3\n6\nikki yuz besh ming\nbir yuz o‘ttiz olti\n4 205 136 = 4 000 000 + 200 000 + 5000 + 100 + 30 + 6\n4 0 0 0 0 0 0\n2 0 0 0 0 0\n5 0 0 0\n10 0\n3 0\n6\n4 2 0 5 1 3 6\n2 raqami 200 000 ni ifodalayapti.\n4 raqami 4 000 000 ni ifodalayapti.\nRaqamlarbilan: 4 205136\n4205 136 taqriban \n4 000 000 ga teng.\nSo'zlar bilan : to'rt million ikki yuz besh ming bir yuz o'ttiz olti\n4 205 136 = 4 000 000 + 205 000 + 136\n4 2 0 5 1 3 6 4 |4 000000\n2 0 5 0 0 0\n13 6\n4 205 136 ni\nifodalashning\nboshqa yo'li \nbormi?"
+    },
+    {
+      "page": 17,
+      "chars": 1179,
+      "text": "Qo‘lda bajariladigan mashq\n0123456789\nGuruh bo'lib ishlang.\nHarbirguruhga 0 dan 9 gacha bo‘lgan raqamli kartochkalar beriladi.\n1. Kartochkalarni aralashtiring va teskari qilib qo'ying.\n2. Navbat bilan yettitadan kartochka oling va 7 xonali son tuzing.\n3. Guruhning boshqa a’zosidan tuzgan soningizni o'qishni va yozishni so‘rang.\n4. Sonni “0” bilan boshlamang.\n7 291 406\nYetti million ikki \nyuzto'qson bir \nming to‘rt yuz olti\nQiziqarli matematika\n0‘rganing va bolishing Sa\nGuruh bo'lib ishlang.\nKundalik hayotda ishlatiladigan katta sonlarga doir ma’lumotlarni keltiring.\nQuyidagi misollarning ba’zilarini guruhdoshlaringiz bilan o'rtoqlashing.\na) 1 milliongacha \nb) 1 milliondan katta va 10 milliondan kichik\nГ Namuna I\n• 2024-yilda O'zbekistonda maktablar soni 10163 tani tashkil qilgan.\n• 1924-yilda 0‘zbekiston aholisi soni taqriban 4 400 000 nafar bo'lgan.\n“Bunyodkor” stadioni taqriban 34 000 nafar tomoshabinni sig'dira oladi. \nQashqadaryo viloyati aholisi 2023-yilda 3 million 400 ming kishini tashkil \nqildi. Qashqadaryo viloyati aholisi soni “Bunyodkor” stadioniga sig'adigan \ntomoshabinlar soniga qaraganda qanchalik ko'p ekanini guruh a’zolari bilan \nbirga aniqlang."
+    },
+    {
+      "page": 18,
+      "chars": 693,
+      "text": "Bajaring va o‘rganing jfc\nRaqamlar bilan yozing.\na) \nBir million beshyuzming\nb) \nUch million oltmish besh ming to‘rt yuz sakson bir\nc) \nSakkiz million bir ming o‘n\nd) \nBesh million bir yuz ming ikki yuzyetti\ne) \nTo‘qqiz million ikki yuz o'ttiz ming uch yuz oltmish to'rt\nSo'zlar bilan yozing.\na) \n2 360 500\nb) \n6 000180\nc) \n3 245 524\nd) \n4 320 016\ne) \n5 570 750\n) Tushirib qoldirilgan sonlarni yozing.\na) \n4 276 000 =+ 276 000\nb) \n3 000175 = 3 000 000+\nC) 9 000 000 + 402 000=\nd) \n7 040 005 = 7 000 000 ++ 5\ne) \n= 6 000 000 + 200 000 + 34\nO‘zingizni tekshiring Й 1 \n#ashq daftariga °'‘^Е)\nMen 10 milliongacha bo'lgan sonlarni raqamlar va so'zlaryordamida o'qish va yozishni \nbilaman.\nAV\na\na\na©"
+    },
+    {
+      "page": 19,
+      "chars": 599,
+      "text": "O‘ylab ko‘ring\nJadvalda Yevropadagi ba’zi mamlakatlar aholisining2023-yilgi \ntaqribiy soni keltirilgan.\nJadvaldan foydalanib quyidagi savollarga javob bering.\nManba: Worldometers vebsayti\nMamlakat\nAholi soni\nBelarus Respublikasi\n9 000 000\nLyuksemburg\n650 000\nAvstriya\n8 960 000\nNorvegiya\n5 470 000\nIslandiya\n380 000\nShveytsariya\n8 800 000\na) Qaysi mamlakat aholisi 5 millionga yaqin?\nb) Qaysi mamlakatlar aholisi 1 milliondan kam?\nc) Qaysi mamlakatda eng kam aholi yashaydi?\nd) Qaysi mamlakatlar aholisi 7 milliondan ko‘p?\ne) Qaysi mamlakat aholisi 10 millionga yaqin?\n0\nMashq daftariga o'ting 15-18"
+    },
+    {
+      "page": 20,
+      "chars": 311,
+      "text": "2 Sonlar ustida to‘rt amal\nBolalar sonli ifodaning qiymatini topishga harakat qilyapti.\nQaysi amal birinchi \nbajarilishi kerak?\nMuhokama qiling\n24 - 6 = 18 \n18x2 = 36 \nMeningjavobim 36.\n6x2 = 12 \n24 - 12 = 12 \nMeningjavobim 12.\nMening kalkulyatorim \n12 ni ko'rsatyapti.\nMening kalkulyatorim \n36 ni ko'rsatyapti."
+    },
+    {
+      "page": 21,
+      "chars": 210,
+      "text": "Sonni 10,100 va 1000 ga ko‘paytirish\n2 ni 10 ga ko'paytiring.\nО a)\nb) 10 ni 10 ga ko'paytiring.\n10 x 10 = 100\n2 x 10 = 20\nc) 32 ni 10 ga ko'paytiring.\n32 x 10 = 320\nd) 124 ni 10 ga ko'paytiring.\n124 x 10 = 1240"
+    },
+    {
+      "page": 22,
+      "chars": 150,
+      "text": "Q Sonlarni 10 ga ko'paytirayotganda qanday qonuniyatga duch keldingiz?\n10 x 100 = 10 x 10 x io \n= 1000\nc) 24 ni 100 ga ko'paytiring.\n24 x 100 = 2400\n©"
+    },
+    {
+      "page": 23,
+      "chars": 400,
+      "text": "d) 413 ni 100 ga ko'paytiring.\n413 x 100 = 41300\nQ Sonlarni 100 ga ko‘paytirayotganda qanday qonuniyatga duch keldingiz?\n2x100 =200\n10 x 100 = 1000\n24 x 100 = 2400\n413 x 100 =41300\n5296 va 100 ning \nko‘paytmasi \nnechaga teng?\n3ni 1000 ga ko'paytiring.\nXlO >\nxlO t\n3 x WOO\n10 ni 1000 ga ko‘paytiring.\n= 3 x 10\n= 3000\n10000\nXlO .\n1000 -------- - —►\nb)\nX io\nxlO >\n10 x 1000 = 10 x 10 x 10 x 10 \n= 10 000"
+    },
+    {
+      "page": 24,
+      "chars": 377,
+      "text": "с) 32 ni 1000 ga ko'paytiring.\n32 x 1000 = 32 000\nSonlarni 1000 ga ko'paytirayotganda qanday qonuniyatga duch keldingiz?\nGuruh bo'lib ishlang.\nSonni 10,100 yoki 1000 ga ko‘paytirishni sonli tugmalar bilan tasvirlang va javobni \nyozing.\n0 a) 43x10 \n0 a) 132x100 \n0 a) 14x1000\nb) \n10x1243 \nb) 100x2304 \nb) 1000x362\nSonlarni 10,100 yoki 1000 ga ko'paytirganda nimani sezdingiz?\nJ®"
+    },
+    {
+      "page": 25,
+      "chars": 662,
+      "text": "Turmushda matematika\nQ Bayram kuni Halimaga 20 000 so‘m pul berishdi. Kamolaga esa \nHalimadan 3 marta ko'proq pul berishdi.\nKamola necha so‘m olgan?\nQ Avtobusga 55 nafar odam sig'adi. \n“Paxtakor” stadioniga esa undan \n1000 marta ko'proq odam sig'adi. \n“Paxtakor” stadioniga necha \nnafar odam sig'adi?\nBajaring va o‘rganing\nQ Ko'paytiring.\na) \n53 x 10\nc) \n10 x 3003\ne) \n100 x 805\ng) \n12 x 1000\ni) \n2290 x 100\nQ Tushirib qoldirilgan sonlarni yozing.\na) \n648 x \n= 6480\nc) \n59 x \n= 59 000\ne) \nx 1000 = 8 030 000\nb) \n296 x 10\nd) \n17 x100\nf) \n1932 x 100\nh) \n1000 x 463\nj) \n1000 x 4008\nb) \n13 x \n= 1300\nd) \nx 100 = 45 000\nf) \nx 10 = 728 500\nMashq daftariga o'ting 19-20"
+    },
+    {
+      "page": 26,
+      "chars": 705,
+      "text": "Sonni o‘nlik, yuzlik va mingliklarga ko‘paytirish\nb)\nb)\n43 ni 20 ga ko'paytiring. \n43x20 =43x2x10\n= 86x 10\n= 860\nQarang va o‘rganing\n60 = 6 x lOyoki 10 x 6\nMen quyidagi qulay usulda\nham ko'paytira olaman:\nx10 xfi\n134-------► 1340 -^ 8040\n134 ning 60 ga ko'paytmasini toping.\n134 x 60 = 134 x 6 x 10\n= 804 x10\n= 8040\n68 ni 400 ga ko'paytiring. \n68x400 =68x4x100\n= 272 x100\n= 27 200\nJavobning maqbulligini \nchamalab tekshirish.\n68\n1\n70\n68\nX\nX\n400г\n400 = 28 000\n400 = 28 000\n27 200 soni 28 000 ga yaqin. \nDemak, 27 200 - maqbuljavob.\n314 va 600 ning ko'paytmasini \ntoping.\n314x600 =314x6x100\n= 1884 x100\n= 188 400\nBu belgini ko'rsangiz, javoblarni tekshirish uchun \nkalkulyatordan foydalaning.\n+ - Tekshirish"
+    },
+    {
+      "page": 27,
+      "chars": 710,
+      "text": "3000 ni 53 ga ko‘paytiring.\n3000 x 53 = 1000 x 3 x 53\n= 1000 x159\n= 159 000\nJavobto‘g‘rimi?\nb) 326 ni 7000 ga ko'paytiring. \n326x7000 =326x7x1000 \n= 2282 x1000\nJavobning maqbulligini \nchamalabtekshiring.\nJadvalning2-qatorida berilgan ko‘paytmalarni o‘rganing va qonuniyatni aniqlang. \nAniqlangan qonuniyat asosida bo‘sh kataklarni to‘ldiring va sherigingiz bilan muhokama \nqiling.\nx4\nx40\nx400\nx4000\n7\n28\n280\n2800\n28 000\n23\n92\n258\n1032\n+ - Tekshirish \nx =\nBajaring va o‘rganing\nKo‘paytirishni qulay usulda bajaring. Natijaning maqbulligini chamalab tekshiring.\na) 13 x 30\nb) 72 X 40\nc) 241 x 50\nd) 23 x 200\ne) 300 x 64\nf) 227 x 600\ng) 155 x 900\nh) 308 x 800\ni) 8 x 7000\nj) 6000 x 14\nMashq daftariga o'ting 21-24"
+    },
+    {
+      "page": 28,
+      "chars": 238,
+      "text": "Sonni 10,100 va :\nga bolish\nQarang va o‘rganing\n10 ga bo'lish qoidalarini takrorlang. \na) 30 ni 10 ga bo'ling.\nb) 100 ni 10 ga bo'ling.\n30 - 10 = 3\n100 v io = 10\nc) \n320 ni 10 ga bo'ling.\n-10\n320 - 10 = 32\n2340 -10 = 234\n234 x 10 = 2340\nО"
+    },
+    {
+      "page": 29,
+      "chars": 167,
+      "text": "Q Sonlarni 10 ga bo'layotganda qanday qonuniyatga duch keldingiz?\n200 - 100 = 200 4-10-10 \n= 2\n2 x 100 = 200\nb) 4100 ni 100 ga bo‘ling.\n4100 - 100 = 41\n41 x 100 = 4100"
+    },
+    {
+      "page": 30,
+      "chars": 293,
+      "text": "с) 15 000 ^-100 ning qiymatini toping.\n15 000 v 100 = 150\nU 150x 100 = 15 000\nd) \n245 300 -г 100 ning qiymatini toping.\n245 300 - 100 = 2453\n2453 x 100 = 245 300\nQ Sonlarni 100 ga bo'ling. Qanday qonuniyatga duch keldingiz?\n200 -100 = 2\n4100-100 =41\n15 000 - 100 = 150\n245 300 - 100 = 2453 \n.."
+    },
+    {
+      "page": 31,
+      "chars": 263,
+      "text": "Q a) 3000 ni 1000 ga bo'ling.\n3000 v 1000 = 3000 v io v io 4- io \n= 3\n26 000 v 1000 = 26\n26 x 1000 = 26 000\nQ Sonlarni 1000 ga bo'layotganda qanday qonuniyatga duch keldingiz?\n3000-1000 = 3\n26 000-1000 = 26\n8 032 000 ni 1000 ga \nbo'lganda bo'linma necha \nchiqadi?"
+    },
+    {
+      "page": 32,
+      "chars": 718,
+      "text": "Qolda bajariladigan mashq\n10 \n100\nGuruh bo'lib ishlang.\nSonlarni 10,100 yoki 1000 ga bo*lishni sonli tugmalardan foydalanib bajaring va javobni \nyozing.\nО a) 280-10 О a) 7400-100 О a) 16 000-1000\nb) 1390-10 \nb) 28 600-100 \nb) 139 000-1000\nSonlarni 10,100 yoki 1000 ga bo* Iga nd a javob bilan bog* liq qanday qonuniyatni sezdingiz?\n410 ni 10 ga bo'ling.\nm\nBajaring va o‘rganing ^^^^\nQ Bo‘lishni bajaring.\na)\n150-10\nb)\n1930-10\nc)\n20 740 -10\nd)\n700 -100\ne)\n5600 -100\nf)\n27 300 -100\ng)\n5000 -1000\nh)\n70 000 -1000\ni)\n238 000 -1000\nTushirib qoldirilgan sonlarni yozing.\na) 170- \n=17\nb)\n-10 = 50\nc) \n-10 = 930\nd)\n900 - \n=9\ne) \n-100 = 12\nf)\n-100 = 100\ng) 8000 - \n=8\ni) \n-1000 = 1000\nh)\n-1000 = 12\nMashq daftariga o'ting 25-26"
+    },
+    {
+      "page": 33,
+      "chars": 323,
+      "text": "Sonni o‘nlik, yuzlik va mingliklarga bolish\nQarang va o‘rganing\nQ a) 60ni20gabo‘ling. \n60-20 =60-10-2\n= 6-2\n= 3\n3x20 = 60\nb)\n540 ni 60 ga bo'ling.\n540-60 =540-10-6\n= 54-6\n= 9\n9 x 60 = 540\nc) 2080 ni 80 ga bo'ling.\n2080 - 80 = 2080 - 10 - 8\n= 208-8\n= 26\n+ - Tekshirish\nMen quyidagi quiay usulda ham bo'la \nolaman:\n-6 .AAU0 n"
+    },
+    {
+      "page": 34,
+      "chars": 245,
+      "text": "a) \n4800 ni 600 ga bo'ling.\n4800-600 = 4800-100-6\n= 48-6\n= 8\nb) \n63 000 ni 700 ga bo'ling.\n63 000 - 700 = 63 000 - 100 - 7\n= 630-7\n= 90\n+ - Tekshirish\n39 000 ni 3 000 ga bo'ling.\n39 0 00 - 3000 = 39 0 00 - 1000 - 3 \n39 000 ^100^ 39 -3 (i3\n= 39-3"
+    },
+    {
+      "page": 35,
+      "chars": 769,
+      "text": "Juftlikda ishlang\nJadvalni guruh bo'lib to'ldiring.\nJadvalning2-qatorida berilgan bo'linmalarni o'rganingva qonuniyatni aniqlang. Topilgan \nqonuniyat asosida bo'sh kataklarni to'ldiring va sherigingiz bilan muhokama qiling.\n2\n4 20\n4-200\n4 2000\n6000\n3000\n300\n30\n3\n40 000\n20 000\n528 000\n264 000\nBajaring va o‘i\nBo'lishni qulay usulda bajaring. Natijaning maqbulligini chamalab tekshiring.\na)\n90 4 30\nb)\n280 4 40\nc)\n8100 4 90\nd)\n900 4 300\ne)\n4200 4 700\nf)\n56 000 4 800\ng)\n44 000 4 2000\nh)\n690 000 4 6000\ni)\n495 000 4 9000\nj)\n4 080 000 4 8000\nO‘zingizni tekshiring\nMashq daftariga o'ting 27-30\na) \nMensonlarni:\n• 10, lOOyoki lOOOga;\no'nlik, yuzlik, mingliklarga ko'paytirishni bilaman.\nb) \nMensonlarni:\n• 10,100 yoki 1000 ga;\no'nlik, yuzlik, mingliklarga bo'lishni bilaman."
+    },
+    {
+      "page": 36,
+      "chars": 334,
+      "text": "Qavssiz ifodalarda amallarni bajarish tartibi\nQarang va o‘rganing\nFaqat qo‘shish va ayirish amali qatnashgan ifodalar\nQ Xonada 10 ta stul bor edi. Farrosh 4 ta stulni olib chiqib, 2 tasini qaytardi.\nXonadagi stullar nechta bo'ldi?\n10 ta stul bored!\n4ta stul olib chiqildi.\nXonada 8 ta stul bo'ldi.\n2tastulqaytarildi.\n8 ta stul bo'ldi."
+    },
+    {
+      "page": 37,
+      "chars": 800,
+      "text": "Lobar opa bog'dan 50 ta olma terib, 20 tasini qo'shnitariga berdi. So‘ng yana 15 ta \nolma terdi. Unda jami nechta olma bo'ldi?\n50-20 = 30\n30 + 15 = 45\n50-20+15 = 30 + 15 \n= 45\nUnda 45 taolma bo'ldi.\nIfodalarning qiymatini toping, \na) 25 + 32- 17 =57- 17 \n= 40\nb) 16-12 + 45-21 =4 + 45-21\n= 49-21\n= 28\nBirinchi bajarilishi kerak bo'lgan \namalning tagiga chizing.\nFaqat qo'shish va ayirishni o‘z ichiga olgan ifodalarda \namallar chapdan o‘ngga qarab ketma-ket bajariladi.\nJuftlikda ishlang\nAmallarni bajarish tartibini muhokama qiling va misollarni yeching. So'ng imkon bo‘lsa,\nkalkulyatordan foydalanib javoblarni tekshiring.\na) 30-14 + 4\nc) 20 +15 - 30 +13\nb) 60 + 30-18\nd) 70 - 20 + 18 - 34\nIfodalarning qiymatini toping.\na) 55 + 16 + 27\nc) 92 - 45 + 66 - 20\nb) 80 - 32 - 38\nd) 58 + 39-21-44\n 'ж О ^"
+    },
+    {
+      "page": 38,
+      "chars": 555,
+      "text": "Qarang va o‘rganing\nFaqat ko‘paytirish va bo'lish amali qatnashgan ifodalar\nSitora 12 ta pishiriqni teng miqdorda uchta xaltachaga soldi va ikkita xaltachani \ndo'stlariga berdi. U do'stlariga nechta pishiriq bergan?\n2 ta xaltachani \ndo'stlariga berdi.\n■ACM\nSitora do'stlariga 8 ta pishiriq berdi.\nMahmud 5 quti sharbat sotib oldi. Har bir qutida 6 ta sharbat bor edi. U hamma \nsharbatlarni uchtadan qilib kichik qutilarga solib chiqdi. U jami nechta kichik quti \nishlatdi?\n■ш\n5 x 6 = 30 \n30 v з = 10\n5x64-3 = 30 4-3\n= 10\nMahmud 10 ta kichik quti ishlatdi."
+    },
+    {
+      "page": 39,
+      "chars": 694,
+      "text": "Q Ifodalarningqiymatini toping, \na) 24x8x2 = 3x2\n= 6\nBirinchi bajarilishi kerak bo'lgan \namalningtagiga chizing.\nb) 82130 = 6x5 = 240x6x5\n= 40x5\n= 200\nFaqat ko'paytirish va bo‘lish qatnashgan ifodalarda \namallar chapdan o‘ngga qarab ketma-ket bajariladi.\nJuftlikda ishlang\nAmallarni bajarish tartibini muhokama qiling va misollarni yeching. So'ng imkon bo‘lsa, \nkalkulyatordan foydalanib javoblarni tekshiring.\na) 30 = 10x2\nc) 40x2 = 5 = 4\nBajaring va o‘rganing\nb) 20 x 3 = 5\nd) 60 = 5x3x2\nQ Ifodalarningqiymatinitoping.\na) 3x6x5\nc) 7x4 = 7\nb) \n60 = 3 = 4\nd) 120=10x6\nQ Ifodalarningqiymatinitoping.\na) \n40 = 5 x 9 x 8\nc) 72 = 9x5 = 2\nb) \n56x8 = 7 = 4\nd) 9x12 = 6x30\nMashq daftariga o'ting 31-32"
+    },
+    {
+      "page": 40,
+      "chars": 398,
+      "text": "Qarang va o‘rganing\nTo‘rt amal\nMaftunada 26 ta nok bor. U noklarni 4 tadan qilib 5 ta xaltaga solib chiqdi. Nechta \nnokortibqoldi?\nО\n6 ta nok ortib qoldi.\nXonada dastlab 16 ta stul bor edi. Laziza opa xonaga yana har birida 8 tadan stul \nbo'lgan 3 qator stul olib kirdi. Xonada jami nechta stul bo'ldi?\n1-usul\n2-usul\n3 X 8 = 24\n16 + 24 = 40\n16 + 3 x 8 = 16 + 24 \n= 40\nXonada jami 40 ta stul bo'ldi."
+    },
+    {
+      "page": 41,
+      "chars": 875,
+      "text": "Maktab sport maydonida 120 nafar o'quvchi boredi. Ular4ta guruhga teng \nbo'lindi. Har bir guruhdan 18 nafardan o'quvchi kurash musobaqasiga tanlab \nolindi. Har bir guruhdan nechta o'quvchi kurash musobaqasida ishtirok etish \nuchun tanlanmadi?\n1-usul\n2-usul\n120 - 4 = 30\n30-18 = 12\n120 4 -18 = 30 - 18 \n= 12\nHar bir guruhdan 12 nafar o'quvchi kurash musobaqasida ishtirok etish uchun\ntanlanmadi.\nIfodalarning qiymatini toping.\na) 80 +10 - 3 x 2 =8-32£2\n= 8-6\n= 2\nb) 90-30 218 = 4 =90-240 4 \n= 90-60\n= 30\nC)\n50218 + 15 = 3\n= 400 + 15 + 3\n= 400 + 5\n= 405\nd) 60-15 + 12 = 3x2 =60- 15 + 4212\n= 60-15 + 8\n= 45 + 8\n= 53\nBirinchi bajarilishi kerak bo'lgan \namalningtagiga chizing.\nQavslar ishtirok etmagan ifodalarda amallarni bajarish tartibi:\n• Dastlab chapdan o'ngga ko'paytirish yoki bo'lish amallari bajariladi. \nо So'ng chapdan o'ngga qo'shish yoki ayirish amallari bajariladi."
+    },
+    {
+      "page": 42,
+      "chars": 639,
+      "text": "Qolda bajariladigan mashq\nGuruh bo'lib ishlang.\nQuyidagijadvalda berilgan ifodalarningqiymatini kalkulyatordan foydalanib toping.\nAmallarni kalkulyatorda bajarish tartibini muhokama qiling.\nNima uchun amallarni bajarish tartibi muhim ekanini tushuntiring.\nAmallarni bajarish tartibi\nIfoda\n+\n-\nX\nJavob\n8-3x2\nikkinchi\nbirinchi\n2\n15 + 15 + 5\n12-4 + 2\n10x5 + 10\nл\n100 + 10-5\n4 x 5 + 2 x 6\n20 + 2-2 + 1\n4 x 2 - 30 + 6\n2+3x4=?\nAmallarni bajarish tartibi\nIfoda\n+\n-\nX\n2 + 3x4\nikkinchi\nbirinchi\nQuyida 2 + 3x4 misoldagi \namallarni kalkulyator\nqanday tartibda bajarishi \nko‘rsatilgan. Kalkulyator \ndastlab 3 x 4 ni hisoblaydi.\nSo'ng ko'paytmaga 2 ni"
+    },
+    {
+      "page": 43,
+      "chars": 522,
+      "text": "Juftlikda ishlang\nJuftlikda muhokama qiling.\nTenglik to‘g‘ri bo'lishi uchun bo'sh joylarga +, -, x yoki + amal belgilaridan mosini \nyozing. Javoblarni kalkulyatordan foydalanib tekshiring.\na) 5 \n3 \n4 = 19 \nb) 42 \n14 \n7 = 40\nc) \n24 \n3 \n5 \n4 = 28 \nd) 16 \n10 \n2 \n5 = 20\nBajaring va o‘rganing\nIfodalarning qiymatini toping.\na)\n7 x 9 - 3 x 3 \nb)8 + 4x3 + 2\nc)\n28-6x2 + 14 \nd) 16 + 36 + 9x5\ne)\n56 + 7 + 6 x 8 \nf) 100 x 10 + 50 + 100\ng)\n30 + 30x3 + 10 \nh) 25-6x4 + 1\ni)\n48-40 + 4x3 \nj) 39 + 3-2x5 + 1\nMashq daftariga o‘ting 33-34"
+    },
+    {
+      "page": 44,
+      "chars": 399,
+      "text": "Qavsli ifodalarda amallarni bajarish tartibi\nTo‘rt amal\nLobar opaning 5 ta likopchasi bor. U har bir likopchaga 4 tadan olma va 3 tadan \napelsin qo'ydi. Likopchalarga jami nechta meva qo’yildi?\nDastlab qavs ichidagi \namallarni bajaring.\nJamila har bir qutidan 2 tadan tuxum oldi. \nQutilarda jami nechta tuxum qoldi?\n1-usul\n2-usul\n6-2 = 4\n8x4 = 32\n8*16^ =8x4 \n= 32\n8 ta qutida jami 32 ta tuxum qoldi."
+    },
+    {
+      "page": 45,
+      "chars": 854,
+      "text": "Ifodalarning qiymatini toping.\na) \n32 - (48 - 24) = 32-24\n= 8\nb) \n32 - (40 у 5) =32-8\n= 4\nc) \n(88-3)-(15 = 3) =85 = 5\n= 17\nd) \n(700 - 150) - 5 - (5 x 2) =550 =\n= 110-\n= 11\nQavslar ishtirok etgan ifodalarda amallarni bajarish tartibi:\n® Dastlab qavs ichidagi amallarni bajaring.\ne Keyin chapdan o'ngga ko'paytiring yoki bo'ling.\nи So‘ng chapdan o'ngga qo'shing yoki ayiring.\nJuftlikda ishlang\nAmallarni bajarish tartibini muhokama qiling va ifodalarning qiymatini toping. \nSo'ng kalkulyatordan foydalanib javoblarni tekshiring.\na) (38-6)x2\nc) \n70 - (12 + 43)\ne) (60 - 6) x (5 + 7) - 45\nb) \n56-(4x2)\nd) (8 x 8) - (20 x 3)\nf) 5x(100-4)x(4 + 10)\nBajaring va o‘rganing й\nIfodalarning qiymatini topingva kalkulyatordan foydalanibjavoblarni tekshiring.\na) 27-(69-46)\nc) 280 - 70 x (15 + 45)\nb) (9970 + 830) - 30\nd) 108 + (93-57) x 8\nMashq daftariga o'ting\n35-36"
+    },
+    {
+      "page": 46,
+      "chars": 906,
+      "text": "Matnli masalalar\nQarang va o‘rganing\nYusuf aka har bir qutiga 40 donadan daftar joyladi. U har bir daftarni 3300 so'mdan\nsotgan bo‘Isa, 18 quti daftar necha so'mga sotilgan?\n18 quti\n40 dona —\n40 dona\n1 quti\n40 x 3300 = 132 000\n18x132 000 = 2 376 000\n18 quti daftar 2 376 000 so'mga sotilgan.\nMen masalani quyidagi usulda \nham yecha olaman:\n40 x 3300 x 18 = 2 376 000\n40 x 3300 x 18\ni i\n40 x 3000 x 20 = 2 400 000\n40x3300x18 = 2 400 000\n2 376 000 so‘m - to'g'ri javob, chunki \nu 2 400 000 so'mga yaqin.\nTolib aka televizor sotib olmoqchi. U buning uchun dastlab 480 000 so‘m to'ladi va \nkeyin 12 oy davomida har oy 73 000 so'mdan to'laydigan bo'ldi. Televizorning narxi \nqancha?\n480 000 so'm\n73 000 73 000\nMen masalani quyidagi usulda \nham yecha olaman:\n73 000 x 12 + 480 000 = 1356 000\n73 000 x 12 = 876 000\n876 000 + 480 000 = 1 356 000\nTelevizorning narxi 1356 000 so'm.\n+ - Tekshirish\nJavob to'g'rimi?\n©"
+    },
+    {
+      "page": 47,
+      "chars": 692,
+      "text": "Madina opaning 28 quti tugmasi bo‘lib, har bir qutida 200 tadan tugma bor.\nU 600 ta tugma sotdi va qolgan tugmalarni 40 tadan qilib qopchalarga solib qo'ydi.\n0 nechta qopchaga tugma solgan?\n40 ta tugma\n40 ta tugma\n1 ta qopcha\n200 x 28 = 5600\n5600 - 600 = 5000\n5000 ^ 40 = 125\nU 125 ta qopchaga tugma solgan.\n1\nQ Sarvar amaki 45 yoshda. Lining o‘g‘li Oybek 9 yoshda. Necha yildan keyin Sarvar \namaki o'g’lidan 4 marta katta bo‘ladi?\n45 - 9 = 36\nSarvar amaki\nOybek\nYoshdagi farq 36 yil.\nBu yosh farqi hech qachon ozgarmaydi.\n3 bo‘lak = 36\n1 bo‘lak = 36^3 \n= 12\nOybek 12 yosh bo‘Iganda otasi undan 4 marta katta bo‘ladi.\n12-9 = 3\nSarvar amaki uch yildan keyin o‘g‘lidan 4 marta katta bo‘ ladi.\n0"
+    },
+    {
+      "page": 48,
+      "chars": 1022,
+      "text": "Q Dastlab Kamolaning puli Dononikidan 6000 so‘m ko‘p edi. So'ng Dono Kamolaga \n8000 so‘m berdi. Endi Kamolaning puli Dononikidan ikki baravar ko‘p bo‘Idi. \nKamolada dastlab qancha pul bo'lgan?\nKeyin\n1 bo'lak = (2 x 8000) + 6000\n= 22 000 (so‘m)\nOldin\n22 000 + 8000 + 6000 = 36 000 (so‘m)\nKamolada dastlab 36 000 so'm pul bo'lgan.\nQiziqarli matematika\n0‘rganing va bolishing\nGuruh bo'lib ishlang.\nQuyidagi masalalarni muhokama qiling va yeching.\n0 Do‘kondan 205 400so‘mga 9ta daftarva 17 ta qalam sotib olindi. Bitta qalam \n6550 so'm tursa, bitta daftarning narxini toping.\n0 Tadbirda dastlab 90 nafar o‘g‘il bola va 150 nafar qiz bor edi. Tushga borib \ntadbirni tengsondagi o‘g‘il bolalarva qizlartark etdi. Shundan so'ngtadbirda \nqolgan qizlarsoni o‘g‘il bolalar sonidan uch baravar ko‘p bo'ldi. Jami nechta \no‘g‘il bola va qizlar tadbirdan ketgan?\n0 Dono va Kamolada jami 478 ta stiker bor edi. Akmal va Donoda esa 232 \nta stiker bor edi. Kamolaning stikerlari soni Akmalnikidan 4 baravar ko'p. \nDonoda nechta stiker bor?"
+    },
+    {
+      "page": 49,
+      "chars": 1661,
+      "text": "Bajaring va o‘rganing\nMatnli masalalarni yeching.\nQ O'quv kursida ishtirok etish uchun 28 nafar o'quvchi ro'yxatdan o'tdi. Har bir o'quvchi \noyiga 50 000 so‘m to'ladi va kurs 4 oy davom etdi. 0‘quv kursi uchun уig‘iIgan \numumiy mablag' ning miqdori qancha?\nQ Perimetri 272 m bo'lgan to'g'ri to'rtburchak shaklidagi da la n i ng eni bo'yidan 16 m \nuzun. Dalaning enini toping.\nJadvalda ko'ngilochar bog'dagi chiptalar narxi \nko‘rsatiIgan. 87 nafar katta yoshli va 96 nafar bola \nchipta uchun jami qancha pul to‘lashi kerak?\nKo'ngilochar bog'\nKattalarchiptasi\n25 000 so'm\nBolalarchiptasi\n13 000 so'm\nIshchiga haftaning birinchi 5 kuniga ^2 DOO so‘mdan va shanba kuni uchun 85 000 \nso‘m ish haqi to'lanadi. Agar ishchi dushanbadan shanbagacha ishlagan bo'lsa, jami\nqancha ish haqi olgan?\nJamshid amaki 6 948 000 so'mga xonadoniga uchta konditsioner o'rnatdi. U dastlab \n2 508 000 so‘m to'ladi va qolgan pulni 24 oy davomida teng miqdorda to'lab bordi. U \nhar oy qancha pul to'lagan?\nQ Stol va 7ta bir xil stul jami 8 550 000 so‘m turadi. Bitta stulstoldan 250 000 so'm \narzonroq bo'lsa, stolning narxini toping.\nNovvoy 308 ta nonni savatlarga 12 tadan soldi. U har bir savat nonni 23 000 so'mdan, \nqolgan nonlarning donasini 3000 so'mdan sotdi. Novvoy nonlarni jami necha so'mga \nsotgan?\n^ Akmal va Sardorda dastlab bir xil miqdorda pul boredi. Har kuni Akmal 6000 so'm, \nSardor 8000 so'm sarfladi. Bir necha kundan keyin Sardorda 4000 so'm qoldi, \nAkmalda esa Sardordan 4 baravar ko'p pul qoldi. Bolalarning har birida dastlab \nqanchadan pul bo'lgan?\n12 000 so'm\nAkmal\nSardor\n4000\nMasalani yechish uchun chizmali modeldan foydalaning.\nMashq daftariga o'ting 37-46"
+    },
+    {
+      "page": 50,
+      "chars": 886,
+      "text": "Qiziqarli matematika\nGuruh bo'lib ishlang.\nJavoblarni guruhdoshlaringiz bilan muhokama qiling.\n0 10 nafar tennischi bor edi.\nHar bir tennischi qolgan 9 nafar raqibi bilan bittadan o'yin o'tkazadi. Jami \nnechta o'yin rejalashtirilgan?\nJadvaltuzing. Rejalashtirilgan o'yinlarni belgilangva ularni sanang.\nA\nВ\nc\nD\nE\nF\nG\nH\n1\nJ\n_A_\nВ\nC\nЛ\nD\nE\nF\nG\nH\n1\nJ\nBu \nmasalalarni \nyechishning \nboshqa \nusullari \nbormi?\nQ Jamoa matematika musobaqasida 20 ta savolga javob berib, 120 ball to'pladi. \nHar bir to'g'ri javob uchun 8 ball beriladi, harbirnoto'g'ri javob uchun esa \n2 ball olib tashlanadi.\nJamoa jami nechta savolga to'g'ri javob bergan?\n0‘zingizni tekshiring ^/\nMashq daftariga o'ting 47-50\na) Men qavssiz ifodalarda amallarni bajarish tartibini bilaman.\nb) Men qavsli ifodalarda amallarni bajarish tartibini bilaman.\nc) Men to'rtta amal qatnashgan masalalarni yechishni bilaman.\nIt к\n-iu .14"
+    },
+    {
+      "page": 51,
+      "chars": 379,
+      "text": "O‘ylab ko'ring\nBerilgan 4 ta sonni quyidagicha tartiblab, sonlar ketma-ketligi hosil qilindi.\n1 + 2 + 3 + 4 = 10\n4 ta raqamning yig‘indisi 10 ga teng.\nSonlar ketma-ketligidagi \nqonuniyatni toping.\nBoshqa 4 ta sonni xuddi shunday usulda tartiblab, sonlar ketma-ketligi hosil qilindi. \nBerilgan 4 ta sonningyig'indisi 250 bo'lsa, ushbu sonlarni toping.\nMashq daftariga o'ting 51-54"
+    },
+    {
+      "page": 52,
+      "chars": 256,
+      "text": "Bolalar bayramda\nSardor, shirin \nkulchalarning \nqancha qismi \nshokoladli?\nOyimtortni 12 ta \nbo'lakka bo'ldi. \nAkmal, sening \nlikopchangda \ntortning qancha \nbo'lagi bor?\nMening \nlikopchamda \ntortning \n4 bo'lagi bor.\nHimm...\ni qismimi\nkasrlar\nMuhokama qiling"
+    },
+    {
+      "page": 53,
+      "chars": 289,
+      "text": "Sonlarni bolishni kasr ko‘rinishida ifodalash\nQarang va o‘rganing\nQ a) Pitsa uch nafar bolaga teng bo'lib berildi. Har bir bola pitsaning qanday \nqismini olgan?\n1 butun\n3 nafar bola va 1 ta pitsa bor.\nHar bir bola pitsaning | qismini \nolgan.\n= 1 + 3\nHar bir bola pitsaning | qismini olgan."
+    },
+    {
+      "page": 54,
+      "chars": 134,
+      "text": "b) 2 ta pitsa 3 nafar bolaga teng bo‘Ub berildi. \nHarbirbola pitsaning qanday qismini olgan?\nHar bir bola pitsaning - qismini olgan.\nО"
+    },
+    {
+      "page": 55,
+      "chars": 691,
+      "text": "Q 6 m uzunlikdagi tasma 10 ta teng bo'lakka bo'lindi. Har bir bo'lakning uzunligi \nqancha? Javobni oddiy kasr ko‘rinishida ifodalang.\n6 m\n6H0 = -\n10 \n_3\n5\nHarbirtasma boMagininguzunligi - m.\n5\nQiziqarli matematika\nO‘rganing va bolishing\nGuruh bo'lib ishlang.\n0 Har bitta doira bitta quymoqni ifodalaydi. \na) Har bir bola nechta quymoq oladi?\n4 ta quymoqni 3 nafar bolaga teng bo'lib bering.\nb) Har bir bola quymoqning qancha qismini oladi?\n4 ta quymoqni 6 nafar bolaga teng bo'lib bering.\n4 ta quymoqni 8 nafar bolaga teng bo'lib bering.\nBo'lishning kasrga qanday aloqasi borligini tushuntiring.\nKerakli sondagi \nquymoqlarnigina \nteng bo'laklarga \nbo'lish orqali \nbolalarga \nquymoqlarni teng"
+    },
+    {
+      "page": 56,
+      "chars": 749,
+      "text": "1\nJuftUkda ishlang\nJuftlikda muhokama qiling.\nBerilgan masalalardagi kasrva bo'lish o'rtasidagi aloqani ko'rsating.\na) 12 metrli arqon 3 ta teng bo'lakka bo'lingan. Har bir bo'lakning uzunligi qancha?\nb) 3 metrli arqon 12 ta teng bo'lakka bo'lingan. Har bir bo'lakning uzunligi qancha?\nBajaring va o‘rganing\n} a) Bitta pitsani 6 nafar bolaga tengtaqsimlab bering. \nHar bir bola pitsaning qancha qismini oladi?\nb) 3 ta shokoladni 5 nafar bolaga teng taqsimlab bering. \nHar bir bola shokoladning qancha qismini oladi?\nQ Javobni oddiy kasr ko'rinishida ifodalang.\na) 4-6 \nb) 3-12 \nc) 6-8 \nd) 2-10\nQ Javobni aralash son ko'rinishida ifodalang.\nBo'lish qanday amalga oshirilganini ko'rsating.\na) 7-4 \nb) 5-2 \nc) 20-9 \nd) 23-6\nMashq daftariga o'ting 55-58"
+    },
+    {
+      "page": 57,
+      "chars": 665,
+      "text": "Oddiy kasrni o‘nli kasrga aylantirish\nQarang va o‘rganing\nQ 3 kg li tort 5 nafar bola o‘rtasida teng taqsimlandi. Har bir bola tortning qancha \nqismini olgan? Javobni o‘nli kasr ko'rinishida ifodalang.\n1-usul\n3-5 = - \n5\n10\n= 0,6\n2-usul\n3-5 = 0,6\n3,0 5\n30 [oj\"\n0\nHar bir bola 0,6 kg tort olgan.\nMaxraji 10,100 \nyoki 1000 ga teng \nbo'lgantengkuchli \nkasrni toping.\nKasrni o'nli kasrga \naylantirishda \nburchakusulida \nbo'lishdan ham \nfoydalanish mumkin.\nQ Quyidagi oddiy kasrlarni o‘nli kasr ko'rinishida ifodalang.\nx4\na)\n7\n20\n_ 35\n100\nx 5\nb)\n9\n50\n_ 18\n100\n= 0,35\n7\n20\n=\n35\n100\n= 0,18\nx5\nc)\n13\n25\n__52_ \n\" 100\nx4\nd)\n1 _\n8\n125\n1000\n= 0,52\n13\n25\n=\n52\n100\n= 0,125\nx2\nxl25"
+    },
+    {
+      "page": 58,
+      "chars": 554,
+      "text": "2\na) -ni o'nli kasr ko'rinishida ifodalang. Javobni o‘ndan birlarxonasigacha yaxlitlang.\n2 \n2,00 9\n- = 0,2 (o'ndan birlarxonasigacha) _ 18 0 22\n720\n18\nb) n n' 0<n^ ^asr ^orinishida ifodalang. Javobni yuzdan birlarxonasigacha yaxlitlang.\n— = 0,55 (yuzdan birlarxonasigacha) 6,000 11\n5 5 \n0,545\n“50\n44\n“To '\n55\n9- ni o'nli kasr ko'rinishida ifodalang.\n9 225 \n9\n- =----- \nx 25 \n- = 94-4\n4 100 \n-------- 4\n= 2,25 \n9 \n_ \n225 \n= 2,25\n4 \n~ \n100\n*25\n*25\n9 4,4,1 \n/- \n^\n— = - + - + - \ni \n25\n4 4 4 4 \nA \n= \n—\n= 1 \n4 \n100\n4\n= 2,25 \nX 25\n9,00 14\n8 \n2,25\nIO\"\n8\n“To\n20"
+    },
+    {
+      "page": 59,
+      "chars": 871,
+      "text": "Qiziqarli matematika\nGuruh bo'lib ishlang.\na) \nBerilgan oddiy kasrlarni o‘nli kasrga aylantirish usullarini muhokama qiling. \nOddiy kasrlarni o'nli kasrga aylantirish jarayonida maxrajlarbilan bog'liq \nnimani payqadingiz?\nI \n1\n2 \n4\n3 \n13 \n8_ \n6 \n47\n8 \n20 \n5 \n25 \n50\nb)\nc)\nMaxraji 3,6,7 va 9 bo'lgan kasrlarni yozing.\nKasrlarni o'nli kasrga aylantirish usullarini muhokama qiling.\nb) topshiriqdagi o'nli kasrlarni yuzdan birlar xonasigacha yaxlitlang.\n+ - Tekshirish\nJuftlikda ishlang\nQ Juftlikda ishlang.\n^ Quyidagi oddiy kasrlarni o'nli kasr ko'rinishida ifodalang.\nb) n\nc)\n3\n11\nd)\n4\n11\nYozilgan o'nli kasrlarda birorqonuniyat bormi?\nQ 1-misoldagi qonuniyat asosida quyidagi kasrlarni navbat bilan, kalkulyatordan \nfoydalanmasdan o'nli kasr ko'rinishida ifodalang. So'ng sherigingizningjavobini \nkalkulyatordan foydalanib tekshiring.\na)\n5\n11\nы П\nc> H\nd)\n8\n11\n4\n. . \n। .u"
+    },
+    {
+      "page": 60,
+      "chars": 791,
+      "text": "Bajaring va o‘rganing ^^\nQuyidagi kasrlarni o'nli kasr ko'rinishida ifodalang.\nз\n4\n9\n25\n21\n50\n6\n125\nQuyidagi kasrlarni o'nli kasr ko'rinishida ifodalang. \nJavoblarni o'ndan birlar xonasigacha yaxlitlang.\n3 € apelsin sharbati 4 ta stakanga teng miqdorda quyildi. Har bir stakanda qancha \napelsin sharbati bor? Javobni o'nli kasr ko'rinishida ifodalang.\n10 kg shakar 8 ta idishga teng taqsimlandi. Har bir idishda necha kilogramm \nshakar bor? Javobni o'nli kasr ko'rinishida ifodalang.\n6 kg pechenye 4 nafar bola o'rtasida teng taqsimlandi. Har bir bola necha kilogramm \npechenye olgan? Javobni o'nli kasr ko'rinishida ifodalang.\ndaftariga o'ting 59-62\n0‘zingizni tekshiringI’\na) \nMen sonlarni bo'lishni kasr ko'rinishida ifodalashni bilaman.\nb) \nMen kasrni o'nli kasrga aylantirishni bilaman."
+    },
+    {
+      "page": 61,
+      "chars": 382,
+      "text": "Eslang 6\nKasrlarni qo‘shish va ayirish\n1 va - ni qo'shing. \n3 \n5\nM=i°+A\n3 5 15 15\n15\nA 1 dan 1 ni ayiring.\n6 \n4\n5 _ 3 _ W__9_\n6 4 12 12\n12\nQ Idishda | € apelsin sharbati bor. Maftuna ichimlik tayyorlash uchun idishga — £ \nsuv quydi. Idishdagi ichimlik miqdorini aniqlang. Javobni aralash son ko'rinishida \nifodalang.\n8 10 \n40 40\n= 11\n40\n40\nIdishdagi ichimlik miqdori li £.\nт^ о\n ^ R"
+    },
+    {
+      "page": 62,
+      "chars": 540,
+      "text": "1\nQ Birinchi ustun uzunligi | m ga teng va u ikkinchi ustundan | m ga uzun bo'lsa, \nikkinchi ustun uzunligini toping.\nJavobni oddiy kasr ko'rinishida yozing.\n4 5 20 20\n_ 11\n- 20\nIkkinchi ustun uzunligi ^ mga teng.\nQ Dilnoza opa 1 kg kartoshka sotib oldi. U kartoshkalarning - qismini taom \n3 \n' 5\ntayyorlash uchun ishlatdi, — qismini esa qo'shnisiga berdi. Dilnoza opada \nqancha kartoshka qoldi?\nJavobni oddiy kasr ko'rinishida yozing.\n5 5\n5 - 10 ~ 10 10\n10\nDilnoza opada — kg kartoshka qolgan.\nMashq daftariga o'ting 63-64\nVAVAV*VAVAv,J» ,"
+    },
+    {
+      "page": 63,
+      "chars": 369,
+      "text": "Aralash sonlarni qo‘shish va ayirish\nQarang va o‘rganing\nO\nAkma Id a 1 — ta, Sa rd о rd a 14 \n2 3\nta pitsa bor. Ularda jami qancha pitsa borligini toping.\nJavobni aralash son ko‘rinishida yozing.\nW=1W \n2 \n3 \n6 \n6\n= 2- \n6\nAkmal va Sardordajami 2f ta pitsa bor.\nDastlab ^ va | ni umumiy \nmaxraji 6 bo'lgan kasrlarga \nalmashtiring. So'ng butun va \nkasrqismlarini qo'shing."
+    },
+    {
+      "page": 64,
+      "chars": 304,
+      "text": "Q Kamolada 1-| ta, Donoda 1| ta tort bor. Ularda jami qancha tort bor? Javobni aralash \nson ko'rinishida yozing.\n2\nBirinchi arqonning uzunligi 3 - m ga teng. Ikkinchi arqon undan 2 m uzun bo'lsa, \nikkinchi arqon uzunligini toping. Javobni aralash son ko'rinishida yozing.\nBirinchi arqon\nIkkinchi arqon\n0«"
+    },
+    {
+      "page": 65,
+      "chars": 254,
+      "text": "Lobar opaning 2- ta quymog'i boredi. U 1| ta quymoqni dugonasiga \nqancha quymoq qoldi? Javobni aralash son ko'rinishida yozing.\n2 va 5 ningdastlabki \numumiy karralisi qaysi s\nLobar opada 1^ ta quymoq qoldi.\nJavobingizni \nkalkulyatoryordamida \ntekshiring."
+    },
+    {
+      "page": 66,
+      "chars": 503,
+      "text": "Dasturxonda 3- ta pitsa boredi. Bolalar 1| ta pitsani yeyishdi.\n6 \n3\nDasturxonda qancha pitsa qoldi? Javobni aralash son ko'rinishida yozing.\n3--1- =3~-l-\n6 \n3 \n6 \n6\n=11 \n6\n=11\n2\nDasturxonda 11 ta pitsa qoldi.\nTarvuzning massasi 4 kg. U handalakdan 1- kg og'irroq bo'lsa, handalakning massasi\n8\nqancha? Javobni aralash son ko'rinishida yozing.\n4-11 = 31-11 \n8 \n8 \n8\n= 2^\n8\nHandalakning massasi 2^ kg.\n8\n+ - Tekshirish\nChamalash:4 - 1 = 3.\n2 g kgjavobni to‘g‘ri deyish \nmumkin, chunki u 3 kg ga \nyaqin.\nО"
+    },
+    {
+      "page": 67,
+      "chars": 299,
+      "text": "Qolda bajariladigan mashq\nGuruh bo‘lib ishlang.\nAralash sonlarni qo‘shish va ayirish uchun kasrli doira bo'laklaridan foydalaning.\nJavobingizni kalkulyatoryordamida tekshiring.\na) ijvali\nb) 2|vall c) 3|val| d) 2^ va 2^ \n3 \n6 \nЗУ \nэ\nMisol\n2^+1- = ?\n2 \n4\nООФ-ОФ \n0000®\n♦ - Tekshirish\n-+l- = 4-\n2 \n4 \n4"
+    },
+    {
+      "page": 68,
+      "chars": 893,
+      "text": "Bajaring va o‘rganing\nQ Qo'shing. Javoblarni aralash son ko‘rinishida yozing.\na) 3 + 2- \nb) 2- + 41 \nc) 3- + 2-\n6 \n5 \n4 \n3 \n5\nQ Ayiring. Javoblarni oddiy kasr ko'rinishida yozing.\na’ ^i b> 7iH c) бтИ\nBO^ ga 2 - va 1 - ning ayirmasini qo shing.\n6 \n4\nSo Akmal A punktdan В punktgacha 2- km, В punktdan D punktgacha 3- kmyugurdi.\n5 \n8\na) \nAkmal jami qancha masofaga yugurgan?\nb) \nВ va D punktlar orasidagi masofa A va В punktlar o’rasidagi masofadan \nqancha uzun?\nJavoblarni aralash son ko‘rinishida yozing.\nE Lobar opada 4^ m mato bor edi. U matoning 2| m qismini parda tikish uchun \nishlatdi. U yana з| m mato sotib oldi. Lobar opada qancha mato bo'ldi? Javobni\naralash son ko'rinishida yozing.\nO‘zingizni tekshiring\nMashq daftariga o'ting 65-70\na) \nMen aralash sonlarni kalkulyatordan foydalanib qo'shishni bilaman.\nb) \nMen aralash sonlarni kalkulyatordan foydalanib ayirishni bilaman.\n’ йV\nЛ®"
+    },
+    {
+      "page": 69,
+      "chars": 810,
+      "text": "Eslang\nTo‘plamning qismi\nft Kamolada 12 ta marka bor. Ularning - qismi - 0‘zbekiston markalari.\n4\na) \nb)\nKamolada qancha 0‘zbekiston markasi bor?\nMarkalarning qanchasi 0‘zbekiston markasi emas?\nMarka\nMarka\nMarka\nMarka\nMarka\nMarka\na)\nb)\nMarka\nMarka\nMarka\nMarka\nMarka\nMarka\n12 4-4 = 3\nBitta bo'lakda 3 ta marka bor.\n3x3 = 9\n9 ta 0‘zbekiston markasi bor.\n3\n12 ning ^ qismi = ?\n12 ta markani 4 ta teng bo‘lakka \nbo'ling. Har bir bo‘lakdagi markalar \nsonini toping. So'ng uchta \nbo‘lakdagi markalar sonini toping.\n12-9 = 3\nMarkalarning 3 tasi 0‘zbekiston markasi emas.\nQ Tasmaning - qismi qizil rangga bo'yalgan. Agar bo'yalgan qismining uzunligi 6 m \nbo'lsa, tasmaning umumiy uzunligini toping.\n6 m\n2 bo‘lak = 6 m \nlbo‘lak = 6 4-2\n= 3 m\n5 bo‘lak = 5 x 3\n= 15 m\nTasmaning uzunligi 15 m.\nMashq daftariga o'ting 71-72"
+    },
+    {
+      "page": 70,
+      "chars": 378,
+      "text": "To‘g‘ri kasrni natural songa ko‘paytirish\nQarang va o‘rganing\nJami lOta shar bor. Agarsharlarning 3\n5 qismi qizil bo'lsa, nechta qizil shar bor?\n1-usul\n10 rung-qismi = ?\n5 bo‘lak = 10\n1 bo‘lak = 10^5 \n= 2\n3 bo‘lak = 3 x 2 \n= 6\n2-usul\nQ \n2 \n3\n10 ninglqismi =10 x-\n5 \n5\n= 2x3\n= 6\n6ta qizil shar bor.\nBiz kasrni songa ko'paytirishni \n“qisqartirish” orqali bajarishimiz ham \nmumkin."
+    },
+    {
+      "page": 71,
+      "chars": 476,
+      "text": "Q Konsert zalida jami 150 nafartomoshabin bor. Ularning | qismi-katta \nyoshdagilar.\na) \nKonsert zalida necha nafar katta yoshli kishi bor?\nb) Jami nechta bola bor?\n1-usul\n? katta yoshli kishilar ?bolalar\n150 ning — qismi = ? \n3\n3 bo‘lak = 150\nlbo‘lak = 150-3\n= 50\n2 bo‘lak = 2 x 50 \n= 100\n2-usul\nT 50 \n2\n150 ning_qismi = 150 x- \n= 100\nKonsert zalida 100 nafar katta yoshli kishi bor.\n1-usul\n2-usul\n150-100 = 50\nKonsert zalida 50 nafar bola bor.\n150 ning j qismi = 150 x- \n= 50"
+    },
+    {
+      "page": 72,
+      "chars": 399,
+      "text": "5 nafar bola chorak bo'lakdan tort yedi. Bolalar qancha tort yegan? \nJavobni aralash son ko‘rinishida yozing.\nь ь ь в ь * Q ff;\n1 r 1x5\n-x 5 =-----\n4 \n4\n_5\n\"4\n=1J\nBolalar lb ta tort yegan.\n2\n12 ta stakanning har birida dan suv bor. Hamma stakanlardagi suv bitta \nidishga quyildi. Idishga jami qancha suv quyildi? Javobni aralash son ko'rinishida \nyozing.\n2x12^\n5 \n5\n= ?4\n5\nIdishga 4^8 suv quyildi.\n0"
+    },
+    {
+      "page": 73,
+      "chars": 996,
+      "text": "Juftlikda ishlang\n3 \n5\na) \nQuyidagi sonlarning doirachalar bilan tasviriga asoslanib, - x 20 va у x 21 qanday \nhisoblanishini muhokama qiling.\n3 \n5\n20ning - qismi = ? \n21 ning - qismi = ?\n3 \n5\nb) \n— x 20 va — x 21 ning qiymatlarini toping.\nKasrlarni ko'paytirishdan oldin “qisqartirish” usulining afzalliklarini muhokama \nqiling. Fikrlaringizni sherigingiz bilan o'rtoqlashing.\nBajaring va o‘rganing\nQ Qiymatini toping. \n2 \n3\na) 20ning-qismi \nb) 20 x —\nQ Hisoblang va javobni aralash son ko‘ rinishid a ifodalang. \na) |*7 \nb) 9x|\nQ Kvadratningtomoni | m ga teng bo'lsa, uning perimetrini toping.\nQ Lobar opada 120 ta tugma bor. Tugmalarning | qismi qizil. Unda qancha qizil \ntugma bor?\nQ Istirohat bog'idagi dam oluvchilarning | qismi - bolalar. Istirohat bog'ida 480 nafar \ndam oluvchi bo'lsa, ularning nechtasi katta yoshlilar?\nIchida 136 £ suv bo'lgan idish teshilib, suv oqa boshladi. Teshik yopilgunga qadar\nsuvning 1 qismi oqib ketdi. Idishda qancha suv qolgan?\nMashq daftariga o'ting 73-76"
+    },
+    {
+      "page": 74,
+      "chars": 243,
+      "text": "Noto*g‘ri kasrni natural songa ko‘paytirish\nQarang va o*rganing\nО Iх 2 ning qiymatini toping.\nГ2 = 3\n4 va | ning ko'paytmasini toping.\n4xZ^\n3 34\nBajaring va o‘i\nKo'paytmani toping.\nx 5 \nк\na) yva4 \nb) 8va|\nc) |va8\n©\nMashq daftariga o'ting 77-78"
+    },
+    {
+      "page": 75,
+      "chars": 379,
+      "text": "Ikkita to‘g‘ri kasrni ko‘paytirish\nQ Kamolada | ta pitsa bor edi. U pitsasining | qismini dugonasiga berdi. \nKamola dugonasiga qancha pitsa bergan?\n^^ Akmal to'g'ri to'rtburchak shaklidagi qog'ozni rasmda ko'rsatilganidek uchga bukladi. \nU qog'ozning - qismini bo'yadi va bo'yalgan qog'ozning | qismini qizil rang bilan \nshtrixladi. Akmal qog'ozning qancha qismini shtrixlagan?\n0"
+    },
+    {
+      "page": 76,
+      "chars": 305,
+      "text": "Madina to’g'ri to'rtburchak shaklidagi qog'ozni rasmda ko'rsatilganidek 6 ga bukladi. \n2 \n1\nU qog'ozning - qismini bo'yadi va bo'yalgan qog'ozning - qismini qizil rang bilan \nshtrixladi. Madina qog'ozning qancha qismini shtrixlagan?\n_2 \n6\n|ningjqismi=|x||\n_ 1\n-6\nMadina qog'ozning 1 qismini shtrixlagan.\nФ"
+    },
+    {
+      "page": 77,
+      "chars": 381,
+      "text": "Q Lobar opada ^ kg un bor edi. U unning | qismini tort uchun ishlatdi.\na) \nU qancha un ishlatdi?\nb) \nLobar opada qancha un qoldi?\nJavoblarni oddiy kasr ko'rinishida ifodalang.\na)\n|ning|qismi\n3 ■ \n1 ■ . '3-1 1\n-ning-qismi = -x-\n_ 1\n\" 4\nLobar opai kg un ishlatdi.\n3_1 = 2 \n^444\n_ 1\n“ 2\nLobar opada | kg un qoldi.\n3\nLobar opa 2 kg unning \n^qismini ishlatmadi.\nI'S 21 1\n4X'3~2\n2 \n1\n* 4"
+    },
+    {
+      "page": 78,
+      "chars": 829,
+      "text": "4\nх - ko‘paytmani toping.\n1-usul\n1 4\n— x —\n2 5\n1x4\n2x5\n4\n10\n2\n5\n2-usul\n14 14 \n— X - = — X —2 \n2 5-2- 5\n_2\n- 5\nSuratlarni ko‘paytiring.\nMaxrajlarni ko'paytiring.\nKasrni qisqarmas \nko'rinishga keltiring.\nDastlabki umumiy \nkarralisiga bo'lish \norqali kasrni qisqarmas \nko'rinishga keltiring.\nJuftlikda ishlang\nJuftlikda muhokama qiling.\nQ Kasrlarni ko'paytirish jarayonini ko'rsatish uchun to'g'ri to'rtburchakni tegishli \nqismlarga bo'ling va bo'yang.\na)Shaklning | qismining j qismi\n1 \n3\nb) Shaklning - qismining - qismi\nQ Quyidagi masalalarni qanday yechganingizni do'stingizga tushuntiring. Javoblarni \noddiy kasr ko'rinishida yozing.\n3 \nо\na) \nIdishda - £ suv bor edi. Kamola suvning - qismini choynakka quydi.\nChoynakka qancha suv quyilgan?\nb) \n1 kg uzum bor edi. Zafar uzumning 1 qismini yedi. \n5 \n8\nZafar necha kg uzum yegan?"
+    },
+    {
+      "page": 79,
+      "chars": 1042,
+      "text": "Bajaring va o'rganing\n^ Ko'paytmani toping.\na) -x- \nb)-x2\n7 3 5 \n3 4\nQ Ustunning uzunligi | m. Dono uning | qismini ko'k rangga bo'yadi. Ustunning \nnecha metri ko‘k rangga bo'yalgan? Javobni oddiy kasr ko'rinishida yozing.\nQ Tomoni | m boTgan kvadratningyui^ihi toping. Javobni kasr shaklida yozing.\nQ Akmal kitob sotib olish uchun shaxsiy jamg'armasining | qismini sarfladi.\nSarflangan pulning - qismiga hikoyalarto'plami sotib oldi. Akmal jamg'armasining \nqancha qismini hikoyalar to'plami sotib olishga sarfladi?\nQ Kinoteatrdagi tomoshabinlarning - qismi - katta yoshlilar, qolgan qismi - bolalar.\nBolalarning | qismi esa qizlardan iborat.\na) \nTomoshabinlarning qancha qismi bolalar?\nb) \nTomoshabinlarning qancha qismi qiz bolalar?\nc) \nTomoshabinlarning qancha qismi o'g'il bolalar?\nJavoblaringizni oddiy kasr ko'rinishida yozing.\nQ Ichimlik tayyorlash uchun 1 € olma sharbati va - 2 suv idishga solib aralashtirildi.\n1 \n5 \n4\nIchimlikning ± qismi boshqa idishga quyildi. Birinchi idishda qancha ichimlik qoldi?\nMashq daftariga o'ting 79-80"
+    },
+    {
+      "page": 80,
+      "chars": 355,
+      "text": "To‘g‘ri va noto‘g‘ri kasrlarni ko‘paytirish\nQarang va o‘rganing\n1-usul\n2-usul\nI ning i qismini topish uchun \nbirbutunning | qismini va |ning \n| qismini bo'yang.\n-x- = 218\n4 7 4x7\n_ 24\n\" 28\n_ 6\n7\n3 8-_3x2\n4 7 ~ 7 \n6\nBajaring va o‘rganing\nKo paytmani toping. Javoblarni oddiy kasr ko'rinishida yozing.\na) \n|va| Ь) |УЦ c) A^vaZ d) A5 з\n5 \n5 \n6 \n5 \n5 \n3 \n7 \n5"
+    },
+    {
+      "page": 81,
+      "chars": 485,
+      "text": "Ikkita noto‘g‘ri kasrni ko'paytirish\nQarang va o‘rganing\nQ $ vanningko'paytmasini toping. \n4 \n3\n1-usul\n2-usul\n6 8 6-2 -S-2 \n— x-= -x- \n4 3 *1-3-!\n= 4\n6 8 6*8 \n— x —=-------\n4 3 4*3\n_ 48\n_ 12\nQ |x|ko’paytmanitoping.\n5 3 5*3 \n— x — =-------\n4 2 4*2\n15\n8\n+ - Tekshirish\nJuftlikda ishlang\n5 3\n4*2 ko'paytmaning \nqiymatini topish uchun \n1-usuldan foydalana \nolamizmi?\nQuyidagi kasrlarning ko'paytmasini ikki xil usulda toping.\nx 9 \n4\na ^va-\n' \n8 \n3\nSa^\n5 \n3\nQaysi usul qulayroq? Nima uchun?"
+    },
+    {
+      "page": 82,
+      "chars": 523,
+      "text": "Qiziqarli matematika\nO‘rganing va bolishing\nGuruh bo‘lib ishlang.\nQuyidagi kasrlarning ko'paytmasini kalkulyatordan foydalanib toping.\n1-to'plam\n2x1\n3 5\n1x1\n8 2\n1x1\n4 3\n2-to‘plam\n1x1\n4 2\n1x1\n5 4\nllxl\n5 2\n3-to‘plam\n1x1\n4 5\nZxl\n2 2\n1x1\n4 3\nQaysi to'plam uchun quyidagi tasdiqlarto‘g‘ri?\nKo'paytmalar birdan kichik.\nKo'paytmalar ko'paytuvchilardan kichik.\nKo'paytmalar ichida birdan kichik, birga tengva birdan kattasi bor.\n• Ko'paytmalarning hech biri birdan kichik emas.\nFikrlaringizni guruhdoshlaringiz bilan o'rtoqlashing."
+    },
+    {
+      "page": 83,
+      "chars": 709,
+      "text": "Qiziqarli matematika\nO‘ynang va o‘rganing\nUch kishi bo'lib o'ynang.\n1-o‘yinchi istalgan bitta to'plamdagi savollarga javob beradi.\n2-o‘yinchi ayni vaqtda javoblarni kalkulyatordan foydalanib tekshiradi.\nKim javoblarni tezroq topyapti?\n3-o‘yinchi vaqtga qarab turadi.\nHar bir to'plamning javoblari topilganidan keyin rollar almashiladi.\n1-to‘plam\n2 10 \n— x — =\n5 \n3\n5 4\n18 21 \n— x — =\n7 \n4\n2-to‘plam\n9 2\n— x — =\n8 3\n15 7\n— x — =\n4 3\n17 2\n— x - =\n6 9\nJavoblarningqaysi birini kalkulyatorsiztopish osonroq?\n3-to‘plam\n14 5 \n— x — =\n9 3\n20 3 \n— x - = \n7 \n4\n16 3 \n— x - =\n5 8\nBajaring va o‘rganing ,*Я\n□ Ko'paytiring.\n8 5\n9 10\na -x-\nb)\n— X---\n5 4\n3 3\n. \n13 8\n8 12\n4 \n6 3\nd)\n- X---\n3 7\nMashq daftariga o'ting 83-84\n."
+    },
+    {
+      "page": 84,
+      "chars": 274,
+      "text": "Aralash sonlarni natural songa ko‘paytirish\nQarang va o‘rganing\n3 nafar bolaning har biri 1- tadan pirog sotib oldi. Ular jami qancha pirog sotib oldi? \nJavobni aralash kasr ko'rinishida yozing.\nTomoni 3- m bo'igan kvadratning perimetrini toping.\nKvadratning perimetri 15 m."
+    },
+    {
+      "page": 85,
+      "chars": 985,
+      "text": "^ 0‘simliklarni sug'orish uchun har kuni 2^ £ suv ishlatiladi. 7 kunda sug‘orish uchun\nqancha suv ishlatiladi?\n7x21 =7xH\n8 \n8\n_ 7x21\n8\n_147\n8\n= 18-\n8\nChamalaymiz:\n2 x 7 = 14\n3x7 = 21\n18 g g javobni to‘g‘ri deyish mumkin, \nchunki u 14 £ va 21J oralig'ida.\nJavobingizni tekshirish uchun \nkalkulyatordan foydalaning.\n7 kun davomida o‘simliklarni sug'orish uchun 18- 2 suv ishlatiladi.\n8\nJuftlikda ishlang\nKo'paytiring. Sherigingizningjavobini tekshirish uchun boshqa usuldan foydalaning. \na) 6x5^ b) 2^x8 \nc) 10x81 d) б1х12\n4 \n3 \n5 \n9\nQiziqarli matematika\n0‘rganing va bo'lishing\nGuruh bo'lib ishlang.\nKo'paytmalar qanday hisoblanishini guruhdoshlaringiz bilan o'rtoqlashing.\na) 5|x6\nb) 4|xl0\nMi\n2j x 4 ning qiymatini toping.\n1-qadam Aralash sonni butun va kasr qismlarga ajrating.\n21 = 2 va A\n2\n2\n2-qadam Har birini 4 ga ko'paytiring.\n2x4=8 \n1x4=2\n2\n3-qadam Topilgan ko'paytmalarni qo'shing.\n8 + 2 = 10 \n21x4 = 10\n2\nEndi 2-|x4ning \nqiymatinitopish \nuchun kalkulyatordan \nfoydalaning.\nA V"
+    },
+    {
+      "page": 86,
+      "chars": 1124,
+      "text": "Bajaring va o‘rganing ,3\nIfodalarning qiymatini toping va javobning to‘g‘ri ekanini tekshiring.\nQ Ko'paytiring.\na) 3x42 \n9\nc) 9x7-\n6\nb) \n20 x 5|\nd) 11x24 \n4\nTomoni 5^ m bo'lgan kvadratning perimetrini toping.\nJavobni kasr ko'rinishida ifodalang.\nQ Agar bitta g'ishtning massasi 21 kg bo'lsa, 6 ta g'ishtning massasi qancha bo'ladi? \nJavobni aralash son ko'rinishida ifodalang. \n'\nIdishningsig'imi l|f. Shunday idishlarning 15 tasiga qancha suv sig'adi? \nJavobni kasr ko'rinishida ifodalang.\nQ To'g'ri to'rtburchak shaklidagi yer maydonining o'lchami: 41 m va 8 m. Yer \nmaydoniningyuzini toping. Javobni aralash son ko'rinishida ifodalang.\nQ 1 kg shirinlik narxi 60 000 so'm. 3 1 kg shirinlikning narxi qancha?\nMashq daftariga o'ting 85-88\nO‘zingizni tekshiring 7 f\na) \nMen to'g'ri kasrni natural songa ko'paytirishni bilaman.\nb) \nMen noto'g'ri kasrni natural songa ko'paytirishni bilaman.\nc) \nMen ikkita to'g'ri kasrning ko'paytmasini topa olaman.\nd) \nMen to'g'ri kasrni noto'g'ri kasrga ko'paytira olaman.\ne) \nMen ikkita noto'g'ri kasrning ko'paytmasini topa olaman.\nf) \nMen aralash sonni natural songa ko'paytira olaman.\n0"
+    },
+    {
+      "page": 87,
+      "chars": 297,
+      "text": "Qolgan qismning qismi\nQarang va o‘rganing\nA Tasmaning - qismi sariq rangga bo'yalgan. Tasmaning bo'yalmagan qismining \n2 \n6\n- qismini toping. Javobni oddiy kasr ko‘rinishida ifodalang.\nв Tasmaning A qismi bo‘yalgan bo'lsa, bo'yalmagan qismining i qismini toping. \n4 \n2\nMashq daftariga o'ting 89-90"
+    },
+    {
+      "page": 88,
+      "chars": 673,
+      "text": "Matnli masalalar\nQarang va o‘rganing '\nQ Jahongir pulining | qismini yo'lkiraga, qolgan pulining - qismini ovqatlanishga \nsarfladi. U ovqatlanishga jami pulining qancha qismini sarflagan?\nYo'lkira\nQolgan qism\nOvqatlanish?\n1-^| (qo'gan qism)\nChizma-modelda qolgan qismning \njqismi butunning jqismiga teng.\n-ningAqismi = -x- = -\n4 \n63 \n4 3 \n4\nU jami pulining Aqismini ovqatlanishga sarflagan. \n4\nQ Sardorningjami 60 000 so‘m puli bor edi. U pulining - qismini simkarta \nxarid qilishga, qolgan pulining - qismini esa batareyka sotib olishga sarfladi. \nSardorda qancha pul qoldi?\n60 000 so‘m\n1 4\nQolgan pulning - qismi \n(batareyka uchun)\nSimkarta uchun\nUnda 24 000 so‘m qolgan."
+    },
+    {
+      "page": 89,
+      "chars": 787,
+      "text": "Q 5-sinfda 480 nafar o'quvchi ta’lim oladi.\nUlarning 2 qismi qizlar.\n5\nO‘g‘il bolalarning A qismi ko'zoynaktaqadi.\n4\na) \nNechta o‘g‘il bola ko‘zoynak taqadi?\nb) \nNechta o‘g‘il bola ko'zoynak taqmaydi?\nChizma-model \nmasalani tushunish \nva yechishga yordam \nberadimi?\n0‘quvchilarning - qismi o‘g‘il bolalar.\n1-usul\n2-usul\n2 • \n1 •\n- ning - qismi = -x-2 \n__1_\n10\nO‘quvchilarning qismi - ko'zoynak taqadigan o'g'il \nbolalar.\n2- x 480 = 48\n10\n48 nafaro‘g‘il bola ko'zoynaktaqadi.\n2x480 =192\n5\nJami 192 nafar o'g'il\nbola bor.\n1x192 =48 \n4\nb)\n1-usul\n2-usul\ni-H\n4 4\nO'g'il bolalarning 2 qismi ko'zoynak taqmaydi.\n4\n2 • \n3 • \n■ \n3\n-ning-qismi = -x-\n- 10\n3 \nO'quvchilarning — qismi - ko'zoynak taqmaydigan \no'g'il bolalar.\n3— X 480 = 144\n10\n144 nafar o'g'il bola ko'zoynak taqmaydi.\n192 - 48 = 144"
+    },
+    {
+      "page": 90,
+      "chars": 909,
+      "text": "Konsert zalidagi tomoshabinlarning - qismini ayollar, qolganlarning - qismini erkaklar \nva erkaklar sonidan 42 nafar kam bo‘Igan bolalar tashkil etadi. Konsert zalida jami \nnechta tomoshabin bor?\n7\na a a e e e b\nqolgan qism\n3 bo‘lak -1 bo'lak = 2 bo‘lak\n2 bo‘lak = 42\n1 bo'lak = 42 ^2 = 21\nKonsert zalida jami 21 nafar bola bor.\n7 bo'lak = 7 x 21\n= 147\nKonsert zalida jami 147 nafar tomoshabin bor.\nMaktabda 1701 nafar o'quvchi bo'lib, ularning - qismini o'g'il bolalartashkil qiladi. \nAgar o'g'il bolalar soni o'qituvchilardan 9 marta ko'p bo'lsa, maktabda nechta \no'qituvchi bor?\n| x 1701 = 729\n729 nafar o'g'il bola bor.\n729 = 9 = 81\n81 nafar o'qituvchi bor.\nQutida qizil, ko'k, yashil va oq tugmalar bor. Tugmalarning A qismi qizil, | qismi ko'k, \nqolganining - qismi yashil.\na) \nTugmalarning qancha qismi yashil rangda?\nb) \nOq tugmalar yashil tugmalardan 36 ta ko'p bo'lsa, jami nechta tugma bor?\n^У\nа^ ."
+    },
+    {
+      "page": 91,
+      "chars": 483,
+      "text": "_ i _i_n_А_±=А\n4 3 12 12 12 12\n15 \n1\n-X — = —\n5 12 12\nTugmalarning i qismi yashil rangda.\nb' 1 12 12 12\n1-usul\nTugmalarning — qismi oq.\n±_±=A \n*A\n12 12 12\n3\nTugmalarning — qismi—>36\nTugmalarning ^ qismi —► 36 : 3 = 12\nTugmalarning — qismi ->12x12 = 144\nJami 144 ta tugma bor.\n2-usul\n4 + 3 12\n| Q I Q I Q I K1\n4boTak-lbo‘lak = 3bo‘lak\n3 boTak=36\n1 bo'lak = 36-5-3\n= 12\n12 bo‘lak = 12 x 12 \n= 144\nJami 144 ta tugma bor.\nW* V\n. i • ■\nQolgan qismning-qismi\n0\n4 • ■\nQolgan qismnmg - qismi"
+    },
+    {
+      "page": 92,
+      "chars": 1412,
+      "text": "Bajaring va o‘rganing\nMatnli masalalarni yeching.\nQ Akmal 18 000 so‘mga hamyon sotib oldi. Bu unda bo'lgan pulning — qismini \ntashkil qildi. Akmalda dastlab qancha pul bo'lgan?\nQ Laziza opada 270 tanok bor edi. Lazizaopa ularning - qismini qutilargajoyladi \nva qolgan noklarning | qismini do'stlariga ulashdi. U do'stlariga qancha \nnok ulashgan?\nQ Madina pulining qismini tufli, qolgan pulning | qismini shippak sotib olishga \nsarfladi. Shippak narxi 20 000 so‘m bo'lsa, tuflining narxini toping.\nQ A va В shahar o'rtasidagi masofa 32 km. Jamshid A shahardan В shahargacha \nmasofaning - qismini yugurib, qolgan masofaning | qismini yurib bosib o'tdi. So'ng \ndam olgani to'xtadi. U dam olish uchun to'xtagan nuqta В shahardan qancha \nuzoqlikda? Javobni aralash son ko'rinishida yozing.\n32 km\nAshahar\nЛ—\nYugurib \nbosibo'tilgan \nma sofa\n-------------------' В shahar\nYurib bosib \no'tilgan \nmasofa\nQ Jasur akadagi to‘rtta bankaning har birida 1| € meva sharbati bor edi. Jasur aka \nhamma sharbatni 1 litrlik idishlarga to'ldirib quydi va ularning har birini 9000 \nso'mdan sotdi. Jasur aka sharbatni jami qancha pulga sotgan?\nQ Ichimliktayyorlash uchun A £ apelsin sharbatiga A £suvaralashtirildi. \n2 \n4\nAgar ichimlikning 1 qismi ichilgan bo'lsa, qanchasi qoldi?\n0‘zingizni tekshiring\nMashq daftariga o'ting 91-96\nMen kasrlarni qo'shish, ayirish va ko'paytirish amallariga doir masalalarni yechishni \nbilaman.\n*Y\n„9 ,"
+    },
+    {
+      "page": 93,
+      "chars": 320,
+      "text": "0‘ylab ko'ring\n2\nSinfda40 nafar o‘quvchi bo'lib, ularning - qismini qizlartashkil etadi. Agar o‘g‘il\n1 \nз \n$\nbolalarning - qismi va qizlarning - qismi suzishni bilsa, quyidagilarni toping:\n2 \n8\na) 0‘quvchilarning qancha qismi suzishni biladi?\nb) \n0‘quvchilarning nechtasi suzishni bilmaydi?\nMashq daftariga o'ting 97-100"
+    },
+    {
+      "page": 94,
+      "chars": 0,
+      "text": ""
+    },
+    {
+      "page": 95,
+      "chars": 685,
+      "text": "Kvadrat va to'g'ri to'rtburchak\nQ ABCD-to‘g‘rito‘rtburchak.\nAD va BC — to'g'ri to‘rtburchakning bo'yi.\nAB va DC — to‘g‘ri to'rtburchakning eni.\nAB va BCtomonlar o'zaro perpendikulyar (ABI BC). Yana \nboshqa o'zaro perpendikulyar kesmalarni ayta olasizmi?\nIkkita to'g'ri chiziq \nto'g'ri burchak ostida \nkesishsa, ular o'zaro\nTo'g'ri to'rtburchakning yuzi = bo'yi x eni\nQ ABCD - kvadrat.\nAB, BC, CD va AD — kvadratningtomonlari.\nAB va BC tomonlar o'zaro perpendikulyar (AB ± BC).\nYana boshqa o'zaro perpendikulyar kesmalarni ayta olasizmi?\nKvadratning yuzi = tomoni x tomoni\no'tkazsangiz, qanday\nShu sahifadagi to'g'ri \nto'rtburchakyoki \nkvadratda AC kesma\nMashq daftariga o'ting Г115-116"
+    },
+    {
+      "page": 96,
+      "chars": 316,
+      "text": "Uchburchakning asosi va balandligi\nQarang va o‘rganing\nABC uchburchakning 3 ta tomoni va 3 ta burchagi bor.\na) ABC uchburchakda BC uning asosi, AC uning balandligi hisoblanadi.\nc) \nWXY uchburchakda XY uning asosi, WZ uning balandligi hisoblanadi.\nWZ1XY\nUchburchakning balandligi uning asosiga perpendikulyar bo'ladi."
+    },
+    {
+      "page": 97,
+      "chars": 268,
+      "text": "Q EFG uchburchakda berilgan asosga tushirilgan balandlikni toping.\nUchburchakning asosi uning uchta tomonidan istalgan biri bo'lishi mumkin. \n0‘tkir burchakli uchburchakning balandligi uning asosi qarshisidagi \nuchidan tushirilgan perpendikulyar kesma uzunligiga teng."
+    },
+    {
+      "page": 98,
+      "chars": 458,
+      "text": "Juftlikda ishlang\nQ Berilgan ABC uchburchakda AC asos bo'lsa, BD kesma balandtik bo'ladimi? \nJavobingizni tushuntiring.\nUchburchakning asosi berilgan. To‘g‘ri burchakli chizg'ichdan foydalanib \nuchburchaklarning balandligini aniqlang.\nNavbat bilan katakli qog'ozga turli o'lchamdagi uchburchaklarni chizing. \nSherigingizdan berilgan asosga ko‘ra uchburchaklarning balandligini aniqlashni \nso’rang. Zarur holatlarda to'g'ri burchakli chizg'ichdan foydalaning."
+    },
+    {
+      "page": 99,
+      "chars": 165,
+      "text": "Bajaring va o'rganing\nQ Berilgan asosga ko'ra uchburchakning balandligini aniqlang.\nPQR uchburchakda PQ - asos, \nKLM uchburchakda LM - asos,\n-balandlik. \n-balandlik."
+    },
+    {
+      "page": 100,
+      "chars": 419,
+      "text": "Q Berilgan balandlikka ko'ra uchburchakning asosini aniqlang.\nABC uchburchakda BD - balandlik, EFG uchburchakda FH - balandlik, \n- asos. \n- asos.\nc) \nd)\nPQR uchburchakda PS - balandlik, WXY uchburchakda YZ - balandlik, \n- asos. \n- asos.\nMashq daftariga o'ting 117-118\na) \nMen berilgan asosga ko'ra uchburchakning balandligini topishni bilaman.\nb) \nMen berilgan balandlikka ko'ra uchburchakning asosini topishni bilaman."
+    },
+    {
+      "page": 101,
+      "chars": 402,
+      "text": "Uchburchakning yuzini topish\nQarang va o‘rganing\nQuyida uchburchakka mos to‘g‘ri to'rtburchakni aniqlash keltirilgan.\na) ABCD to'g'ri to'rtburchakning bo‘yi 4 cm, eni 6 cm.\nABCD to‘g‘ri to'rtburchakning yuzi = 6x4\n= 24 (cm2)\nACD uchburchak yuzi = | x ABCD to'g'ri to'rtburchak yuzi\n= 2*24\nACD uchburchak bilan ABCD \nto‘g‘ ri to'rtburchakning yuzlari \norasida qanday bog‘liq likni \nsezdingiz?\n= 12 (cm2)"
+    },
+    {
+      "page": 102,
+      "chars": 311,
+      "text": "ABCD to‘g‘ri to'rtburchak - ACD uchburchakka mos to‘g‘ri to'rtburchak. \nAEFD to‘g‘ri to'rtburchak yuzi =| x ABCD to'g'ri to'rtburchak yuzi\n=2X6x4\n= 12 (cm2)\nS----------------------------------R S \nR\nPQRS kvadrat - STR uchburchakka mos kvadrat.\nSTR uchburchak yuzi = | x pqrs kvadrat yuzi\n1 \nЛ\n=2x4x4\n= 8 (cm2)\ne"
+    },
+    {
+      "page": 103,
+      "chars": 335,
+      "text": "JFGK to‘g‘rito'rtburchak - EGK uchburchakka mos to’g’ri to‘rtburchak.\nEGK uchburchakyuzi ф JFGKto‘g‘ri to‘rtburchak yuzi\n=ix2x4\n2 *л\n= 1x8\n= 4 (cm2)\nUchburchakning yuzi unga mos to‘g‘ri to'rtburchak yuzining yarmiga teng.\nJuftlikda ishlang\nJuftlikda muhokama piling.\na) \nUchburchaklarga mos to‘g‘ri to'rtburchaklarni chizib ko'rsating."
+    },
+    {
+      "page": 104,
+      "chars": 931,
+      "text": "b) \nYuqorida berilgan uchburchaklarning asosi, balandligi va yuzini toping.\nUchburchakiarga mos to‘g‘ri to'rtburchaklarning bo‘yi, eni va yuzi qanday?\nJavoblaringizni jadvalga yozing.\nUchburchakningyuzi =\nUchbur­\nchak\nUchbur­\nchakning \nasosi (cm)\nUchbur­\nchakning \nbalandligi \n(cm)\nUchbur­\nchakning \nyuzi (cm2)\nMos to'g'ri \nto'rtbur­\nchak\nTo'g'ri \nto'rtbur­\nchakning \nbo'yi (cm)\nTo'g'ri \nto'rtbur­\nchakning \neni (cm)\nTo'g'ri \nto'rtbur­\nchakning \nyuzi (cm2)\n1\n1\n2\n2\n3\n3\nx mos to'g'ri to'rtburchak yuzi\nx mos to‘g‘ri to'rtburchakning bo‘yi x eni\nx uchburchakning asosi x balandligi\nUchburchakning asosi va balandligi\nHar bir uchburchak\nto'g'ri to'rtburchakning \nbo'yi va eni o'rtasida qanday\nhamda unga mos\n*«\nva unga mos to'g'ri \nto'rtburchakning \nyuzi o'rtasida qanday\nАКТ mashqi\nUchburchakningyuzi unga mosto'g'ri to'rtburchakyuziningyarmiga teng \nekanini ko'rsatish uchun “Uchburchak-to'g'ri to'rtburchak” dasturidan foydalaning."
+    },
+    {
+      "page": 105,
+      "chars": 254,
+      "text": "Uchburchakningyuzini toping.\nUchburchakning yuzi = j x asosi x balandligi\nC\nABC uchburchakningyuzi\nb)\n10 cm\nDEF uchburchakningyuzi\n=|x4x3\n= 6 (cm2)\n| X 10 X 6\n30 (cm2)\nJKL uchburchakning yuzi =\nPQR uchburchakningyuzi\n^x7xl6 \n56 (cm2)\n| x 24 x10\n120 (cm2)"
+    },
+    {
+      "page": 106,
+      "chars": 483,
+      "text": "АКТ mashqi\nQuyidagilarni aniqlash uchun “Uchburchakningyuzi” dasturidan foydalaning.\na) \nAsosi ham, balandligi ham teng bo'lgan uchburchaklarningyuzi teng bo'ladimi?\nb) \nUchburchakning balandligi ortsa, uningyuzi qanday o'zgaradi?\nQiziqarli matematika\nGuruh bo'lib ishlang.\nSinfxonasidan yuzi 20 cm2 ga teng bo'lgan uchta turli uchburchak toping.\nUchburchaklarning \nbalandligi va \nasosining \nuzunligi qancha?\nZuchburchaklarga mos \nto'g'ri to'rtburchak\ntomonlarining uzunligi \nqancha?"
+    },
+    {
+      "page": 107,
+      "chars": 94,
+      "text": "Bajaring va o‘rganing\nBo'yalgan uchburchaklarningyuzini toping.\na)\nb)\n13 cm\niga o'ting 119-122"
+    },
+    {
+      "page": 108,
+      "chars": 700,
+      "text": "To‘g‘ri to‘rtburchak va uchburchaklardan tuzilgan \nmurakkab shakllarning yuzi\nQarang va o‘rganing\nPQRS - to'g'ri to'rtburchak, PTUS esa kvadrat. Bo'yalgan shaklning yuzini toping.\n2-usul\n1-usul\nA kvadratning yuzi = 6x6\n= 36 (cm2)\nPQRS to'g'ri to'rtburchakningyuzi = 10 x 6\n= 60 (cm2)\nRU = 10 - 6 \n= 4 (cm)\nВ uchburchakning yuzi = | x 4 x 6\n= 12 (cm2)\nPTRS shaklning yuzi =36 + 12 \n= 48 (cm2)\nTQ = 10 - 6\n= 4 (cm)\nTQR uchburchakningyuzi = |x4x6\n= 12 (cm2)\nPTRS shaklning yuzi = 60-12\n= 48 (cm2)\nABCD to'g'ri to'rtburchakning bo'yalgan qismi yuzini toping.\nABCD to'g'ri to'rtburchakning yuzi = 12 x 8\n= 96 (cm2)\nDEC uchburchakning yuzi = | x 12 x 8\n= 48 (cm2)\nBo'yalgan qismning yuzi = 96-48\n= 48 (cm2)"
+    },
+    {
+      "page": 109,
+      "chars": 552,
+      "text": "Q JKLM to'g'ri to‘rtburchaк berilgan. Bo'yalgan uchburchak yuzini toping.\nMN kesma KMN uchburchakningasosidir.\nMN = 16-7 = 9 (cm)\nBo'yalgan uchburchak yuzi = ^ * 9 x 18\n= 81 (cm2)\nQuyidagi rasmda keltirilgan shakl nimalardan tashkil topganini aniqlang va \nuning yuzini toping.\nВ to'g'ri to'rtburchakning yuzi = 15 x 5 = 75 (cm2)\nC to'g'ri to'rtburchakning yuzi = 5 x 3 = 15 (cm2)\nShaklningyuzi = 7,5 + 75 +15 = 97,5 (cm2)\nA uchburchakning yuzi = 2 x 5 x 3 = 7,5 (cm2)\nMen А, В, C va D \nshakllarning yuzini qo'shib, \numumiyshaklning yuzini \ntopa olaman."
+    },
+    {
+      "page": 110,
+      "chars": 456,
+      "text": "Q Uchburchak, to'g'ri to'rtburchak va kvadratdan tashkil topgan shaklning yuzini \ntoping.\nA uchburchakning yuzi = | x 5 x 4 = ю (m2)\nВ to'g'ri to'rtburchakning yuzi = 6 x 5 = 30 (m2)\nC kvadratning yuzi = 6 x 6 = 36 (m2)\nShaklning yuzi = 10 + 30 + 36 = 76 (m2)\nQiziqarli matematika\nO‘rganing va bolishing\nQuyidagi rasmda keltirilgan shakllar nimalardan tashkil topganini aniqlangva \nularning yuzini toping. Javobingizni sinfdoshlaringiz bilan o'rtoqlashing."
+    },
+    {
+      "page": 111,
+      "chars": 215,
+      "text": "Bajaring va o‘rganing\nQ Berilgan shakllardagi bo‘ya Iga n qismning yuzini toping.\na) ABCD-to‘g‘rito‘rtburchak.\nb) EFGH kvadrat va bo'yalmagan 4 ta \nuchburchak o'zaro teng.\nc) PQRS - to‘g‘ri to'rtburchak.\n16 cm\n14 cm"
+    },
+    {
+      "page": 112,
+      "chars": 714,
+      "text": "1\nQ Shakllarning bo'yalgan qismi yuzini qanday topish mumkinligini tushuntiring.\n6 cm\n4 cm\nb) WXYZ - kvadrat.\n6 cm\nc) Bo'yalgan shakl tomoni 2 cm bo'lgan \nkvadrat panjarada chizilgan.\nd) Bo'yalgan uchburchak 1 cm li \nnuqtali panjarada chizilgan.\nQ ABHJ, BCDK va KEFG - kvadratlar. Bo'yalgan ACF uchburchakning yuzini 2 xil usul \nbilan toping va tushuntiring.\nА \nв c\n6 cm\nE\n12 cm \nК D\nG----- *F\n4 cm\nJ \nH\n0‘zingizni tekshiring\nb) \nc)\nMen uchburchakningyuzi unga mos to'g'ri to'rtburchakyuziningyarmiga tengekanini \nbilaman.\nMen uchburchakning yuzini qanday topishni bilaman.\nMen kvadrat, to'g'ri to'rtburchak va uchburchaklardan tashkil topgan shaklningyuzini\nqanday topishni bilaman.\nMashq daftariga o'ting 123-134"
+    },
+    {
+      "page": 113,
+      "chars": 288,
+      "text": "A va В kvadratlar berilgan. C shaklni hosil qilish uchun rasmda ko'rsatilganidek kichkina \nkvadratningyarmi katta kvadrat bilan yopildi. Hosil bo'lgan C shaklningyuzini toping.\nC shaklda ko‘rsatiIgan kvadratni 4 ta teng \nuchburchakka bo'la olasizmi? Har bir\nMashq daftariga o'ting\n135-138"
+    },
+    {
+      "page": 114,
+      "chars": 69,
+      "text": "1\nHajm\nMuhokama qiling ЛД\nKub hajmini topishning qanday yo'llari bor?"
+    },
+    {
+      "page": 115,
+      "chars": 536,
+      "text": "Eslang\nKub, kuboid, hajm va sigim\nKub 6 ta kvadrat shaklidagi yoqlarga ega. \nKubning barcha qirralari o'zaro teng bo'ladi.\nKub yoki kuboid fazoda \nmuayyan joyni egallagani \nuchun ularning hajmi bor.\nKuboid 6 ta to‘g‘ri to'rtburchak yoki 4 ta to‘g‘ri to'rtburchak \nva 2 ta kvadrat shaklidagi yoqlarga ega.\nQ Idishga solingan suyuqlik muayyan joyni egallaydi.\nDemak, uning hajmi bor. Suyuqlik hajmi litr yoki millilitrda o'lchanadi.\n—300\n—200\nr100 {\nIdishning sigimi uni to‘ldirish uchun zarur boladigan suyuqlik hajmiga teng.\nftY\n T fl H"
+    },
+    {
+      "page": 116,
+      "chars": 605,
+      "text": "f\nFazoviy jismlarning hajmi\nQarang va o‘rganing\nQ Bu - birlik kub. Birlik kub o‘Ichamlari: 1 birlik x 1 birlik x 1 birlik. \nlining hajmi — 1 kub birlikka teng.\n1 birlik\n1 birlik/—71\n1 birlik\nBirlik kub hajmi u \negallagan fazo qismining\nQ Quyidagi kub va kuboidlar birlik kublardan yasalgan.\na) \nBu kub 8 ta birlik kubdan tashkil topgan.\nqirrasi\nKubning hajmi = 8 kub birlik.\nb) \nBu kuboid 3 ta birlik kubdan tashkil topgan.\nc)\neni\nbalandligi\nKuboidning hajmi = 3 kub birlik.\nBu kuboid 10 ta birlik kubdan tashkil topgan.\nKuboidning bo'yi, \neni va balandligi bor.\nKuboidning hajmi = 10 kub birlik.\n>'лv\nvA®"
+    },
+    {
+      "page": 117,
+      "chars": 487,
+      "text": "Q Quyidagijismlar birlik kublardan yasalgan.\nTurli jismlar birxil hajmga ega bo'lishi mumkinmi?\nBirlik kublarsoni 5 ta.\nA jism hajmi = 5 kub birlik.\nBirlik kublarsoni 6ta.\nВ jism hajmi = 6 kub birlik\nDjism\nE jism\nBirlik kublarsoni 8 ta.\nDjism hajmi = 8 kub birlik.\nBirlik kublarsoni 6 ta.\nE jism hajmi = 6 kub birlik.\nKo‘rib turganingizdek, Ajism eng kichik, Djism eng katta hajmga ega.\nTurli jismlar bir xil hajmga ega bo'lishi\nmumkin. Yuqoridagi jismlardan qaysilari\nbirxil hajmga ega?"
+    },
+    {
+      "page": 118,
+      "chars": 488,
+      "text": "Qo‘lda bajariladigan mashq\nGuruh bo'lib ishlang.\nО a) 3 ta birlik kubdan foydalanib ikki xil jism yasang. \nHar bir jismning hajmini aniqlang.\nb) 4ta birlik kubdan foydalanib4 xil jism yasang.\nHar bir jismning hajmini aniqlang.\n0 Quyidagi jismlarni yasash uchun birlik kublardan foydalaning va ularning \nhajmini taqqoslang.\nJismni yasash uchun\nJism\nkerak bo'lgan birlik \nkublarsoni\nJismning hajmi \n(kub birliklarda)\nZjism\nQaysi jism eng katta hajmga ega? \nQaysi jism eng kichik hajmga ega?"
+    },
+    {
+      "page": 119,
+      "chars": 201,
+      "text": "Bajaring va o‘rganing\nQuyidagi jismlarning hajmini toping.\nO‘zingizni tekshiring\na) \nMen birlik kublardan foydalanib jismlarni yasay olaman.\nb) \nMen jismlarning hajmini kub birliklarida o'lchay olaman."
+    },
+    {
+      "page": 120,
+      "chars": 112,
+      "text": "Uch olchamli panjarada fazoviy jismlarni chizish\nQarang va o‘rganing\nQ Kublarni uch o'lchamli panjarada chizing."
+    },
+    {
+      "page": 121,
+      "chars": 46,
+      "text": "Q Kuboidlarni uch o'lchamli panjarada chizing."
+    },
+    {
+      "page": 122,
+      "chars": 760,
+      "text": "Qo‘lda bajariladigan mashq\nGuruh bo'lib ishlang.\nQuyidagi kub va kuboidlarni uch o'lchamli panjarada ikki xil ko'rinishda (joylashuvda) \nchizingva muhokama qiling.\nc)\no'lchamlari 2 birlik (eni), 2 birlik (bo'yi), b)\n2 birlik (balandligi) bo'lgan kub\no'lchamlari 3 birlik (eni), 1 birlik (bo'yi), d)\n1 birlik (balandligi) bo'lgan kuboid\no'lchamlari 4 birlik (eni), 4 birlik (bo'yi), \n4 birlik (balandligi) bo'lgan kub\no'lchamlari 4 birlik (eni), 1 birlik (bo'yi), \n2 birlik (balandligi) bo'lgan kuboid\nMisol\nO'lchamlari 3 birlik (eni), 3 birlik (bo'yi), 2 birlik (balandligi) bo'lgan \nkuboidni ikki xil ko'rinishda (joylashuvda) chizing.\nBajaring va o'\nQuyidagilarni uch o'lchamli panjarada chizing.\nb) Men uch o'lchamli panjarada kuboid chiza olaman.\n? Л V\nУл®"
+    },
+    {
+      "page": 123,
+      "chars": 476,
+      "text": "Kvadratli panjarada fazoviy jismlarning turli \nkorinishlarini chizish\nQarang va o‘rganing\nHar birfazoviyjism birlik kublardan iborat.\nKvadratli panjarada har bir jismningyuqoridan, olddan va yondan ko'rinishini chizing.\na)\nyuqoridan ko'rinishi\n... ...... yondan ko'rinishi \nolddan ко rinishi\nyuqoridan ko'rinishi\nqaraganimda 3 ta kvadrat\nMen yuqoridan\nyondan ko'rinishi\nMen olddan qaraganimda \n2ta kvadrat yuzni \nko'raman.\nMen yondan \nqaraganimda 4 ta kvadrat \nyuzni ko'raman."
+    },
+    {
+      "page": 124,
+      "chars": 186,
+      "text": "Juftlikda ishlang\nGuruh bo‘lib ishlang. Har birjismningyuqoridan, olddan va yondan ko'rinishini kvadrat\npanjarada chizing.\nyondan ko'rinishi\nyuqoridan ko'rinishi \nJ) yuqoridan ko'rinishi"
+    },
+    {
+      "page": 125,
+      "chars": 281,
+      "text": "Hajmni santimetr kub va metr kubda olchash\nQarang va o'rganing\nQ Bu kubning o'lchamlari: 1 cm, 1 cm, 1 cm. Uni birlik kub sifatida olamiz.\n1 cm\nQirrasi 1 cm bo'lgan birlik kubning hajmi 1 santimetr kub \nyoki 1 cm3ga teng.\nQ Quyidagi jismlar qirrasi 1 cm bo'lgan kublardan yasalgan."
+    },
+    {
+      "page": 126,
+      "chars": 586,
+      "text": "Q Bu kubning o‘lchamlari: 1 m, 1 m, 1 m. Uni birlik kub sifatida olamiz.\n1 m\n1 m/ j\n1 m\nQirrasi 1 m bo‘lgan birlik kubning hajmi 1 metr kub \nyoki 1 m3 ga teng.\n1 m = 100 cm\nQirrasi 1 m bo'lgan kubning hajmi qirrasi \n1 cm bo'lgan kubdan kattaroqmi?\nQ Quyidagi jismlar qirrasi 1 m bo'lgan kublardan yasalgan.\na)\nb)\nW kub\nBirlik kublarsoni 8 ta\nBirlik kublarsoni 18 ta\nWjismning hajmi = 8 m3\nX jismning hajmi = 18 m3\nc)\nY kuboid\nd)\nBirlik kublarsoni 8ta\nYjismning hajmi = 8 m3\nBirlik kublarsoni 6ta\nZ jismning hajmi = 6 m3\nQaysi jism eng katta hajmga ega? \nQaysi jismlar birxil hajmga ega?"
+    },
+    {
+      "page": 127,
+      "chars": 387,
+      "text": "Bajaring va o‘rganing\nQ Quyidagi jismlar qirrasi 1 cm bo'lgan kublardan yasalgan. Jismlarning hajmini \nsantimetr kublarda toping.\nQ Quyidagi jismlar qirrasi 1 m bo'lgan kublardan yasalgan. Jismlarning hajmini metr \nkublarda toping.\nMashq daftariga o'ting 145-146\n0‘zingizni tekshiring\na) \nMen hajmni santimetr kublarda o'lchashni bilaman.\nb) \nMen hajmni metr kublarda o'lchashni bilaman."
+    },
+    {
+      "page": 128,
+      "chars": 622,
+      "text": "Kuboid va kubning hajmini topish\nQo'lda bajariladigan mashq\nGuruh bo'lib ishlang.\n0 Quyidagi kuboidlarni yasash uchun birlik kublardan foydalanilgan. Har bir \nkuboidning hajmini toping.\nKuboidlarning hajmini o'lchashning birlik kublarsonini sanashdan boshqa \nyana qanday yo‘li bor?\nKuboid\nBirlik kublarni sanash \norqali topilgan hajm \n(kub birliklarda)\nBo‘yi \n(birliklarda)\nEni \n(birliklarda)\nBalandligi \n(birliklarda)\nA\n3\n3\n1\n1\nВ\n6\n3\n2\n1\nC\nD\n0 Kuboid chizing va uning hajmini toping.\nNima uchun kuboidning hajmi uning bo'yi, eni \nva balandligiga bog'liq?\nKuboidning hajmini topish formulasi qanday?\nKuboidning hajmi =\nX\nX"
+    },
+    {
+      "page": 129,
+      "chars": 358,
+      "text": "Q Quyidagi kublarni yasash uchun birlik kublardan foydalanilgan. Kublarning \nhajmini toping.\nKublarning hajmini o'lchashning birlik kublar sonini sanashdan boshqa yana \nqandayyo'li bor?\nX\nKub\nBirlik kublarni sanash \norqali topilgan hajm \n(kub birliklarda)\nQirrasi \n(birliklarda)\nQirrasi \n(birliklarda)\nQirrasi \n(birliklarda)\nw\n1\n1\n1\n1\nX\nY\nz\nX\nKubning hajmi ="
+    },
+    {
+      "page": 130,
+      "chars": 374,
+      "text": "Qarang va o‘rganing\nKuboid yoki kub hajmi quyidagicha topiladi:\nKuboid hajmi = bo‘yi x eni x balandligi \nKub hajmi = qirrasi x qirrasi x qirrasi\na) \nO‘lchamlari 3 cm, 2 cm, 3 cm bo'lgan kuboidning hajmini toping.\nKuboid hajmi = bo‘yi x eni x balandligi = 3x2x3 = 18 (cm3)\nb) \n0‘lchamlari 12 m, 8 m, 4 m bo'lgan kuboidning hajmini toping.\nKuboid hajmi = 12 x 8 x 4 = 384 (m3)"
+    },
+    {
+      "page": 131,
+      "chars": 488,
+      "text": "a)\n0‘lchamlari 2 cm, 2 cm, 2 cm bo'lgan kubning hajmini toping.\n2 cm\nKub hajmi = qirrasi x qirrasi x qirrasi\n=2x2x2\n= 8 cm3\nb) 0‘lchamlari 3 m, 3 m, 3 m bo'lgan kubning hajmini toping.\n3 m\n3 m\nKub hajmi = qirrasi x qirrasi x qirrasi\n=3x3x3\n= 27m3\nKuboid shaklidagi shisha idish pastda ko'rsatilganidek qirrasi 1 cm bo‘lgan kublar \nbilan qisman to'ldirilgan. Ma’lumotlar asosida idishning hajmini toping.\nBo‘yi = 10 cm\nEni = 6 cm\nBalandligi = 4cm\nShisha idish hajmi = 10 x 6 x 4 \n= 240 cm3"
+    },
+    {
+      "page": 132,
+      "chars": 835,
+      "text": "Qolda bajariladigan mashq\nGuruh bo'lib ishlang.\nО Tomoni 1 cm bo'lgan kvadrat va qirrasi 1 cm bo'lgan kubni taqqoslang. \nKvadratningyuzi va kubning hajmi o'rtasidagi farqni toping. Qanday farqni \npayqadingiz?\nО Pol ustida yopishqoq tasmadan foydalanib rasmda ko'rsatilgandek, tomoni \n1 m bo'lgan kvadrat hosil qiling. So'ng eski gazetatarni o'rab, uzunligi 1 m bo'lgan \no'ramlarni qirqib oling. Qirrasi 1 m bo'lgan kub hosil qilish uchun 12 ta gazeta \no'ramlarini bir-biriga skotch bilan birlashtiring. Kvadratning yuzi va kubning hajmini \ntoping.\nTurmushda matematika\nXalqaro savdo-sotiqda katta hajmdagi yuklar \nodatda konteynerlardatashiladi. Dengiz \nportlarida har kuni minglab konteynerlaryuk \ntashuvchi kemaga yuklanadi yoki tushiriladi.\nKonteynero'lchami\nHajmi\n20 futli yuk konteyneri\n33,150 m3\n40 futli yuk konteyneri\n67,700 m3"
+    },
+    {
+      "page": 133,
+      "chars": 405,
+      "text": "Bajaring va о\nKuboidlarning hajmini toping.\na) 9\n2 cm\n5 cm\nKubning hajmini toping.\n6 cm\nAsosi kvadrat bo‘Igan kuboidning hajmini toping.\n18 cm\n<___ I/ 5 cm\n5 cm\nKuboidlarning hajmini toping.\n5 m\nO‘zingizni tekshiring\nMashq daftariga o'ting 147-150\nMen kub va kuboidni farqlay olaman.\nMen formula yordamida kuboidning hajmini topishni bilaman.\nMen formula yordamida kubning hajmini topishni bilaman.\nb) \nc)"
+    },
+    {
+      "page": 134,
+      "chars": 749,
+      "text": "Suyuqliklar hajmini santimetr kub va metr \nkubda olchash\nQo‘lda bajariladigan mashq\nGuruh bo‘lib ishlang.\nО Silindr shaklidagi o'lchov idishini 1 £ suv bilan to'ldiring. So'ng undagi suvni \no'lchamlari 10 cm, 10 cm, 10 cm bo‘lgan kub shaklidagi idishga quying.\na) \nIdishning hajmi qanday?\nIdishhajmi= \ncmx \ncmx \ncm\n= \ncm3\nb) ml va cm3 o'rtasida qanday bog'liqlik bor?\nl£ = 1000 ml\n1000 ml = \ncm3\nlml= \ncm3\n1€ = \ncm3\nО Uydan 4 ta bo‘sh idish olib keling. Ularga А, В, C va D harflarini yopishtiring. \nIdishlarni suv bilan liq to'ldiring. So'ng suvni kub shaklidagi idishga quying va har safar \nsuv sathini aniqlang. Formuladan foydalanib har bir idishning sig'imini toping.\nIdish\nSuv hajmi \n(cm3)\nIdishdagi suv \nhajmi\nIdish \nsig'imi\nA\n10 x 10 x\nВ\nC\nD"
+    },
+    {
+      "page": 135,
+      "chars": 496,
+      "text": "Qarang va o‘rganing\nQ lml = lcm3\na) 4ml = 4cm3\nc) 27 cm3 = 27 ml\nb) 125 ml = 125 cm3 \nd) 308 cm3 = 308 ml\nQ Kuboid shakliga ega idishdagi suv hajmini toping. Javobni millilitrlarda ifodalang.\nIdishdagi suv hajmi = 22 x 15 x 7 \n= 2310 cm3\n2310 cm3 = 2310 ml\nIdishdagi suv hajmi 2310 ml.\nBajaring va o‘rganing\nQ Santimetr kubda ifodalang.\na) 9ml =\nc) 6f =\nb) 159 ml =\nd) 8€34ml =\nQ Litrva millilitrlarda ifodalang.\na) 69cm3 =\nc) 7080 cm3 =\nb)\n5004 cm3 =\nd)\n3105 cm3 =\nMashq daftariga o'ting 151-152"
+    },
+    {
+      "page": 136,
+      "chars": 543,
+      "text": "Matnli masalalar\nQarang va o‘rganing\nQ O‘lchamlari 30 cm, 16 cm va 23 cm bo'igan kuboid shaklidagi idishga suv quyilgan.\na) \nb)\nIdishdagi suvninghajmi qancha? \nIdishni to'Idirish uchun yana qancha \nsuv kerak?\na) Idishdagi suv hajmi = 30 x 16 x 12\n= 5760 cm3\n1-usul\n@ b)\nldishninghajmi = 30 x 16 x23 \n= 11040 cm3\nIdishni to'ldirish uchun kerak bo'ladigan suv hajmi = 11040 - 5760 \n= 5280 cm3\n2-usul\nГ\nIdishning suv bilan to'lmagan qismi balandligi = 23-12 \n= 11 cm\nIdishni to'ldirish uchun kerak bo'ladigan suv hajmi = 30 x 16 x ц \n= 5280 cm3\nW"
+    },
+    {
+      "page": 137,
+      "chars": 507,
+      "text": "Q Mahallada o'lchamlari 8,5 m, 6 m, 2,5 m bo'lgan hovuz bor. Hovuzning sig'imini \ntoping.\nHovuzning sig'imi = 8,5 x 6 x 2,5\n= 127,5 m3\nЯ\n^^ O'lchamlari 36 cm, 28 cm, 20 cm bo'lgan kuboid shaklidagi idish yarmigacha \nsuv bilan to'ldirilgan. Idishdagi suv bir xil bo'sh stakanlarga quyildi. Agar har bir \nstakanning sig'imi 120 cm3 bo'lsa, idishdagi suv nechta stakanga quyilgan?\nIdishdagi suv hajmi = 1 x 36 x 28 x 20\n= 10 080 cm3\nSuv bilan to'ldirilgan stakanlar soni = 10 080 = 120\n= 84\nI W ЦМ w w\nW' ига w"
+    },
+    {
+      "page": 138,
+      "chars": 563,
+      "text": "Q O'lchamlari 32 cm, 20 cm, 18 cm bo'lgan kuboid shaklidagi idishda dastlab 3,2 £ suv \nbor edi. Keyin idishning | qismi suv bilan to'ldirildi. Idishga qancha suv quyilganini \ntoping.\n2\nmi = -x 32 x 20 x 18\nIdishning- qismi to'ldirilgandagi suv haj\n= 7680 cm3\n3,2 £=3200 ml\n= 3200 cm3\nIdishga quyilgan suv hajmi = 7680 - 3200 \n= 4480 cm3\n2 \n2\nIdishning-qismi to'ldirilgandagi suvsathi balandligi = -x 18\n= 12 cm\nIdishning-qismi to'ldirilgandagi hajmi = 32 x 20 x 12 \n= 7680 cm3\n3,2 £ = 3200 ml\n= 3200 cm3\nIdishga quyilgan suv hajmi = 7680 - 320 = 4480 cm3\nи’лУ\nУл^"
+    },
+    {
+      "page": 139,
+      "chars": 596,
+      "text": "Bajaring va o‘rganing\nMatnli masalalarni yeching.\nQ 0‘lchamlari 36 cm, 20 cm, 24 cm bo'lgan kuboid shaklidagi idishga qanchadirsuv \nquyilgach, undagi suv sathi 13 cm ni tashkil qilgan.\n(a) \nIdishdagi suvning hajmini toping.\n(b) Idishni to'ldirish uchun kerak bo'ladigan suv hajmini toping.\nJavoblarni litr va miliilitrlarda ifodalang.\n(l£ = 1000cm3)\nQ Katta idishda dastlab 5 £ suv bor edi. Aziza opa idishdagi suvdan o‘ Ichamla ri\n16 cm, 15 cm, 12 cm bo'lgan kuboid shaklidagi bo'sh idishga quydi. Idish bir \ntomchi suv to'kilmasdan liq to'ldi. Katta idishda qolgan suv miqdorini aniqlang.\n16 cm"
+    },
+    {
+      "page": 140,
+      "chars": 414,
+      "text": "Q O'lchamlari 40 cm, 15 cm, 20 cm bo'lgan kuboid shaklidagi idishga suv sathi \nbalandligi 8 cm bo'lgunga qadar suv quyilgan. Idishni to'ldirish uchun sig'imi \n800 ml bo'lgan ko'zada necha marta suv quyish kerak?\n40 cm\nQ 6 ta birxil shisha idishdagi suv o'lchamlari 24 cm, 20 cm, 18 cm bo'lgan, kuboid \nshaklidagi bo'sh idishga quyildi. Shunda idishning 2 qismi to'ldi. Har birshisha \n3 \nidishning sig'imini toping."
+    },
+    {
+      "page": 141,
+      "chars": 481,
+      "text": "Q 0‘lchamlari 18 cm, 10 cm, 9 cm bo'lgan kuboid shaklidagi idishning 1 qismi suv \nbilan to'ldirilgan. So'ng idishdan 432 ml suv to'kib tashlandi. Idishda qolgan \nsuvning hajmini toping. Javobingizni litrda ifodalang.\nQirrasi 14 cm bo’lgan kub shaklidagi idish suv bilan to'ldirilgan. Suvning bir \nqismi o'lchamlari 18 cm, 16 cm, 16 cm bo'lgan kuboid shaklidagi idishga yarmi \nto‘lgunicha quyildi. Kub shaklidagi idishda qancha suv qoldi? Javobni santimetr \nkubda ifodalang.\n^V\nТЯ Я"
+    },
+    {
+      "page": 142,
+      "chars": 692,
+      "text": "Q Azimjon kuboid shaklidagi idishni yarmigacha to'ldirish uchun 880 cm3 suv quydi. \nIdishning sig‘imini toping va natijani litrda ifodalang.\nOlimjonda kuboid shaklidagi ikkita A va В idish bor. A idishning o‘ Ichamla ri: \n10 cm, 5 cm, 4 cm. В idishning o'lchamla ri: 20 cm, 10 cm, 8 cm.\nOlimjonning fikricha, В idishning sig‘imi A idishning sig‘imidan 2 baravar katta. \nlining fikriga qo'shilasizmi?\n10 cm\n20 cm\nO‘zingizni tekshiring\nMashq daftariga o'ting 153-160\na) \nMen litr (yoki ml) va santimetr kub (cm3) o'rtasidagi bog'liqlikni bilaman. \nb) Men kuboid shaklidagi idishdagi suv hajmini qanday o'lchashni bilaman.\nc) Men suyuqliklar hajmi va sig'imiga oid masalalarni yechishni bilaman."
+    },
+    {
+      "page": 143,
+      "chars": 540,
+      "text": "0‘ylab ko‘ring\nJasurbek quyida ko'rsatiIgan shakldagi jismlarni yasash uchun qirrasi 1 cm bo'lgan \nkublardan foydalandi. 1-jismda bitta kub joylashgan. 2-jismda kvadrat asos hosil qilish \nuchun yangi kublar qo'shilgan. 3-jismda yanada kattaroq kvadrat asos hosil qilish uchun \nyana bitta qatlam qo'shilgan. Agar Jasurbek shu usulda qatlamlarni qo‘shishda davom \netsa, 6-jismning hajmi qancha bo'ladi?\nQirrasi 1 cm bo'lgan kublardan iborat har \nbir qatlam hajmini toping. Jadvaltuzing \nva qonuniyatni aniqlang.\nMashq daftariga o'ting 161-164"
+    },
+    {
+      "page": 144,
+      "chars": 386,
+      "text": "Nisbatlar\nAgar 6 ta bananli shirinlik \nsotib olsam, nechta olmali \ns»(.nli* \n10l bolin4 \nЙ‘^ \npulb«riladi\nKarim aka \nshirin kulchalari\nAgar2ta qaymoqli \nkulcha sotib olsam, nechta \nshokoladli kulchani bepul \nolaman?\nк^510<!в \n2tashokoladi4lnsa> \n^^Ьег^’\nBolalar bayram saylida\nШ1\nMastura opa\nISSIQ\nSOMSALAR\nBu yerda 10 ta ko'katli \nsomsa va 6 ta go‘shtli \nsomsa borekan.\nMuhokama qiling"
+    },
+    {
+      "page": 145,
+      "chars": 305,
+      "text": "Nisbat tushunchasi\nQarang va o‘rganing\nQ Quyida to'rtta ko‘k va bitta qizil kepka tasvirlangan.\nV^ <^—\nKo'k kepkalar sonining qizil kepkalar soniga -nisbati 4:1 ga teng.\nQalamlarsonining ruchkalarsoniga nisbati 2:3.\nRuchkalarsonining \nqalamlar soniga \nnisbati 3:2 deyishimiz \nham mumkin.\n• Me\n■НИ fW\nж HIM"
+    },
+    {
+      "page": 146,
+      "chars": 657,
+      "text": "^ 5 kg piyoz va 6 kg kartoshka bor.\nPiyoz massasining kartoshka massasiga nisbati 5 :6.\nPiyoz massasining \nkartoshka \nmassasiga nisbati \nqanday?\nQ 5 ^ olma sharbati va 2 £ apelsin sharbati bor.\nolma sharbati\napelsin sharbati\nOlma sharbati hajmining apelsin sharbati hajmiga nisbati 5 :2.\nOlma sharbati \nhajmining apelsin \nsharbati hajmiga nisbati \nqanday?\nQ Akmalda 3 ta qizil va 5 ta yashil, jami 8 ta shar bor.\nYashil sharlar sonining \nqizil sharlar soniga nisbati \nqanday?\nYashil sharlarsoniningjami \nsharlar soniga nisbati qanday?\n\\\\i \n^\nQizil sharlar sonining yashil sharlar soniga nisbati 3 : 5.\nQizil sharlar sonining jami sharlar soniga nisbati 3:8."
+    },
+    {
+      "page": 147,
+      "chars": 441,
+      "text": "Q Yeryong'oq moyi to'plamining murabbolar to'plamiga nisbati 3 : 2.\nYeryong'oq moyi \nMurabbo\nMurabbolar to'plamining \nyeryong'oq \nmoyi to'plamiga nisbati \nqanday?\nф Paketlarga birxil miqdordagi mevalarsolingan. 3 paket olma va 4 paket apelsin bor.\n1 bo'lak\nOlma paketi sonining apelsin paketi soniga nisbati 3:4.\nOlma paketi sonining jami mevalar paketi soniga nisbati 3:7.\nApelsin paketi soniningjami \nmevalar paketi soniga nisbati \nqanday?"
+    },
+    {
+      "page": 148,
+      "chars": 701,
+      "text": "Sitora Jamilaga qaraganda 4 marta ko‘p pul jamg'ardi.\nSitora \n_________\nJamila\na) \nSitora jamg'argan pulning Jamilaning puliga nisbati qanday? \nSitora jamg'argan pulning Jamilaning puliga nisbati 4:1.\nb) \nJamila jamg'argan pulning qizlardagi jami pulga nisbati qanday?\nJamila jamg'argan pulning qizlardagi jami pulga nisbati 1: 5.\nJuftlikda ishlang\nJuftlikda muhokama qiling.\na) \nKomila ichimlik tayyorlash uchun 1 piyola apelsin sharbatiga 5 piyola suv \naralashtirdi. Apelsin sharbati miqdorining suv miqdoriga nisbati qanday?\nApelsin \nsharbati\nSuv\nb) \nJamila ichimlik tayyorlash uchun 2 piyola apelsin sharbatiga 5 piyola suv \naralashtirdi. Apelsin sharbati miqdorining suv miqdoriga nisbati qanday?"
+    },
+    {
+      "page": 149,
+      "chars": 578,
+      "text": "Bajaring va o‘rganing ,^^\nQ Quyida 3 ta doira va 5 ta uchburchak berilgan.\nDoiralarsonining uchburchaklarsoniga nisbati\nQ Quyida 10 ta mol go'shtili va 7 ta tovuq go'shtili burger tasvirlangan.\na) Tovuq go'shtili burgerlarning mol go'shtili burgerlar soniga nisbati\nb) \nMol go'shtili burgerlarning tovuq go'shtili burgerlar soniga nisbati\nQ Quyida 4 ta yashil va 5 ta qizil tugma berilgan.\noooo ooooo\na) \nYashil tugmalar sonining qizil tugmalar soniga nisbati\nb) \nQizil tugmalar sonining yashil tugmalar soniga nisbati\nc) \nQizil tugmalar sonining jami tugmalar soniga nisbati\n’'"
+    },
+    {
+      "page": 150,
+      "chars": 420,
+      "text": "$ Qutilarga ikkitadan meva solindi.\n— ЙТЙ ЙIй Й\nOlmalar\nNok qutilari sonining olma qutilari soniga nisbati\nTo‘g‘ri to'rtburchakning bo‘yi 13 cm, eni 8 cm.\n13 cm\n8 cm ;\na) \nTo‘g‘rito‘rtburchakbo‘yiningeniga nisbati :\nb) \nTo‘g‘ri to'rtburchak bo'yining perimetriga nisbati\nb) \nOq kataklar soniningjami kataklar soniga nisbati\nc) \nJami kataklar sonining yashil kataklar soniga nisbati\nMashq daftariga o'ting 165-168\n’aV\nva®"
+    },
+    {
+      "page": 151,
+      "chars": 761,
+      "text": "Teng kuchli nisbatlar\nTeng kuchli nisbatlarni aniqlash va qisqarmas ko‘rinishda yozish\nQ a) Quyida 12 ta uchburchak va 8 ta kvadrat berilgan.\n△△△△△△△△△△△A\nUchburchaklar sonining kvadratlar soniga nisbati 12 :8.\nb)\nUchburchak va kvadratlarni ikkitadan qilib guruhlarga ajrating.\nUchburchaklar guruhi sonining kvadratlar guruhi soniga nisbati 6:4.\nc) Uchburchak va kvadratlarni to'rttadan qilib guruhlarga ajrating.\nААЛА АЛЛА AAAA\nUchburchaklar guruhi sonining kvadratlar guruhi soniga nisbati 3 :2.\n12:8,6:4 va 3:2 teng kuchli nisbatlardir.\n12:8 = 6:4 = 3:2.\nQaysi nisbat uchburchak \nva kvadratlarningsonini \ntaqqoslayapti?\n12:8 nisbatning qisqarmas shakli 3:2 bo'ladi.\n12 : 8 nisbat 3 :2 nisbatga \no'zgartirildi. Uchburchak va \nkvadratlar soni o'zgardimi?\n* i&V"
+    },
+    {
+      "page": 152,
+      "chars": 602,
+      "text": "Q Quyida 4 ta kvadrat va 8 ta doira berilgan.\n4: 8 ga teng kuchli nisbatlarni toping.\nNisbatni uning hadlari \n(sonlari)ni umumiy \nbo'luvchiga bo'lish orqali \nqisqarmas ko'rinishga \nkeltirish mumkin.\na) \n4:8 nisbatning hadlarini umumiy bo'luvchiga bo'lish orqali teng kuchli \nnisbatlarni hosil qiling.\n4:8=2:4=1:2\nDemak, 4:8,2 :4 va 1:2 nisbatlar teng kuchli nisbatlardir.\n4:8nisbatdagi4va8ni \numumiy bo'luvchi \n2ga bo'lishorqali2:4 \nteng kuchli nisbatni \ntopish mumkin.\n2:4 nisbatdagi 2 va \n4 ni umumiy bo'luvchi \n2 ga bo'lishimiz \nmumkin. Demak, \n2 :4 nisbat4 : 8 \nnisbatning qisqarmas \nshakli emas.\nй"
+    },
+    {
+      "page": 153,
+      "chars": 495,
+      "text": "b) \n4:8 nisbatdagi 4 va 8 ni umumiy bo‘luvchi 4 ga bo'lish orqali nisbatni \nqisqarmas ko'rinishga keltiring.\n4:8 nisbatning qisqarmas shakli 1:2 nisbatdir.\nQ Quyidagi nisbatlarni qisqarmas shaklda ifodalang.\na) 4:12\n= 1:3\n4va 12 ning umumiy \nbo‘luvchisi 4. Shuning uchun \n4 va 12 ni 4 ga bo'ling.\n4:12 nisbatning qisqarmas shakli 1:3 nisbatdir.\nb) \n15:6\n15 va 6 ning umumiy\n15-6 \nbo‘luvchisi3. Shuning uchun\n/ \n\\ \n15 va 6 ni 3 ga bo'ling.\n=5:2 \nЖъ\n15:6 nisbatning qisqarmas shakli 5:2 nisbatdir."
+    },
+    {
+      "page": 154,
+      "chars": 658,
+      "text": "Qo‘lda bajariladigan mashq\n31 •\nGuruh bo'lib ishlang.\nTeng kuchli nisbatlarni hosil qilish uchun kublarni ikki xil rangdagi \nguruhlarga ajrating. Har bitta nisbatning qisqarmas shaklini toping.\na) \n6 ta qizil, 12 ta ko‘k kub\nb) \n4tasariq,20tayashilkub\nc) \n15taqizil, 20tayashilkub\nQiziqarli matematika\nO‘rganing va bolishing\nGuruh bo'lib ishlang.\nSinfxonadagi turli buyumlar sonini taqqoslang va ularning nisbatini ayting. \nNisbatni qisqarmas shaklda qanday ifodalaganingizni sinfdoshlaringiz bilan \no'rtoqlashing.\nMisol\nChizg'ichlar sonining o'chirg'ichlar soniga nisbati 40:25.\n40 : 25 = 8:5\n40:25 nisbatning qisqarmas shakli 8:5 nisbat hisoblanadi.\n**V\na^"
+    },
+    {
+      "page": 155,
+      "chars": 583,
+      "text": "Juftlikda ishlang\nJuftlikda muhokama qiling.\nStol tennisi va tennis koptoklarining sonini taqqoslash uchun ikki xil nisbatni yozing.\nQ Berilgan nisbatlarni qisqarmas shaklda ifodalang.\na) 2000 so'mlik qog'oz pullar sonining 1000 so'mlik tangalar soniga nisbati qanday?\nb) 5000 so'mlik qog'oz pullar sonining 2000 so'mlik qog'oz pullar soniga nisbati \nqanday?\nQ Quyida 8 ta ko'k, 16 ta qizil shar berilgan.\nKo‘k sharlar sonining qizil sharlar soniga nisbatini qaysi teng kuchli nisbatlar \nifodalaydi?\nNisbatning qisqarmas shakli qanday bo'ladi?\n^ $* $* ^»* $* $> $• ^\n••••••••••••••••"
+    },
+    {
+      "page": 156,
+      "chars": 659,
+      "text": "Q Teng kuchli nisbatlarni toping.\nQ Nisbatlarni qisqarmas shaklda yozing.\na) \n10:5 \nb) \n15:18 \nc) \n24:36\nd) \n15:5 \ne) \n24:18 \nf) \n16:10\nQ 5-“A” sinfda 22 nafar qizva 18 nafar o‘g‘il bola o'qiydi. 0'g‘il bolalar sonining qizlar \nsoniga nisbatini qisqarmas shaklga ifodalang.\nQ Azizning 100 ta, Rahimning esa 250 ta markasi bor. Azizdagi markalar sonining \nRahimdagi markalar soniga nisbati qanday? Ushbu nisbatni qisqarmas shaklda \nifodalang.\nMashq daftariga o'ting 169-174\n0‘zingizni tekshiring\na) \nMen nisbatlarni qanday yozishni bilaman.\nb) \nMen teng kuchli nisbatlarni qanday topishni bilaman.\nc) \nMen nisbatni qisqarmas shaklda ifodalashni bilaman.\nr ^jvl"
+    },
+    {
+      "page": 157,
+      "chars": 337,
+      "text": "Qarang va o‘rganing\nTeng kuchli nisbatlardagi noma’lum hadni topish\n5:20 = 1:4\n4-5\nNoma’lum had: 4.\nTeng kuchli kasrlardagi \ntushirib qoldirilgan hadni \ntopish usulini eslang.\nф 2:3= ? : 18\n=12 : 18\n2:3 = 12:18\nHar ikki sonni 6 ga ko‘paytiring.\nNoma’lum had 12 ekan.\nО\n? : 3 = 20:15\nv5\nHar ikki sonni 5 ga bo‘lib, \nnoma’lum hadni toping."
+    },
+    {
+      "page": 158,
+      "chars": 499,
+      "text": "Ichida 2 ta shokolad va 1 ta ichimlik bo'lgan paketlar bor. \nRahim, Aziz va Jamila turli xil miqdordagi paketlarni oldi.\na) \nRahim 3ta ichimlik olgan. \nU nechta shokolad olgan?\nshokolad \n2\nshokolad \n2\n= 12\nichimlik\n1\nx3\n3\nRahim 6 ta shokolad olgan.\nb) \nJamila 12 ta shokolad oldi. \nU nechta ichimlik olgan?\nichimlik\n1\nX 6\n6\nJamila 6 ta ichimlik olgan.\nc) \nAziz4ta paketoldi.\nU nechta shokolad va ichimlik olgan?\nshokolad\n2\nX 4\n= 8\nichimlik\n1\nX 4\n4\nAziz 8 ta shokolad va 4 ta ichimlik olgan.\n^ \n^ A ^"
+    },
+    {
+      "page": 159,
+      "chars": 558,
+      "text": "Juftlikda ishlang\nMuhokama qiling.\nQ Berilgan teng kuchli kasrlardagi tushirib qoldirilgan sonni toping.\nBu usul teng kuchli nisbatlardagi noma’lum hadni topishga o'xshashmi?\na) 1 = 2\n20 ”\nb)\n2 _____\n9 ~ 18\n, \n3 \n12\nc> T=-\nQuyidagi kasrva nisbatlardagi noma’lum hadni toping.\nKasrva nisbatlardagi noma’lum hadni topish usuli birxitmi?\nNoma’lum hadni toping.\na) 2:7= \n: 28 b) : 5 = 10:25\nd) 3: \n=18:48 e) 6: \n=24:40\n0‘zingizni tekshiring\nc) 4:9 = 20 :\nf) 5:4 = 35 :\nMashq daftariga o'ting 175-178\nMen teng kuchli nisbatlardagi noma’lum hadni topishni bilaman."
+    },
+    {
+      "page": 160,
+      "chars": 801,
+      "text": "Berilgan miqdor va nisbatga ko‘ra \nboshqa miqdorni topish\nQarang va o‘rganing\nQ Birinchi idishdagi suv hajmining ikkinchi idishdagi suv hajmiga nisbati 4:5 ga teng.\nAgar birinchi idishda 800 ml suv bo'lsa, ikkinchi idishdagi suv hajmi necha millilitrga \nteng?\n1-usul\n2-usul\n1-idish : 2-idish\n4:5\n«200 \ni x 200\n800 : 1000\n800\nl-idish\n2-idish\n4 bo‘lak = 8Q0 ml\n1 bo'lak = 800 - 4\n= 200 ml\n5 bo‘lak = 5 x 200\n= 1000 ml\nIkkinchi idishdagi suv hajmi 1000 ml.\nQ Sitoradagi markaning Jamiladagi markaga nisbati 3 :4. Sitorada 18 ta marka bo'lsa, \nikkala qizda jami nechta marka bor?\n1-usul\n2-usul\nSitoradagi . Jamiladagi \nmarka \nmarka\n3 \n: \n4\nX 6 \nX 6\n18 : 24\n18 + 24 = 42 marka\n18\nJamila\n3 bo‘lak = 18 ta marka \nlbo‘lak = 18 + 3\n= 6 ta marka\n7 bo'lak = 7 x6\n= 42 ta marka\nIkkalalarida 42 ta marka bor.\nv \nW^"
+    },
+    {
+      "page": 161,
+      "chars": 962,
+      "text": "Juftlikda ishlang\nMuhokama qiling.\nQuyidagi jadvalda Azizadagi pulning Salimadagi pulga bo‘Igan turli nisbatlari berilgan.\nNisbatlar asosida tushirib qoldirilgan miqdorlarni toping.\nAzizaning puli: Salimaning puli\nAzizaning \npuli\nSalimaning \npuli\nPulning umumiy \nmiqdori\n1:3\n15 000so‘m\n20 000 so'm\n3:5\n7500 so‘m\n5:7\n2520 so‘m\nBajaring va o‘rganing\nQ Noma’lum miqdor (qiymat)ni toping.\na) \nBirinchi jo'natma massasining ikkinchi jo'natma massasiga nisbati 1:4 ga teng.\nb) \nBirinchi tasma uzunligining ikkinchi tasma uzunligiga nisbati 3 : 6 ga teng.\nAdham va Bahrom tog'asi bergan pulni bo'lishib oldi. Adham olgan pulning Bahrom \nolgan pulga nisbati 4:5. Agar Bahrom 4000 so‘m olgan bo'lsa, Adham qancha pul \nolgan?\nMaktabdagi o‘g‘il bolalar sonining qiz bolalar soniga nisbati 5:7. Agar maktabda 455 \nnafar qiz bola bor bo‘lsa, o‘g‘il bolalar sonini toping.\nMashq daftariga o'ting 179-180\nMen miqdorning berilgan nisbatdagi qismlarini topishni bilaman.\n\"W\nT Я F"
+    },
+    {
+      "page": 162,
+      "chars": 449,
+      "text": "Berilgan jami miqdor va nisbatga ko‘ra \nuning qismlarini topish\nQarang va o‘rganing\nJamila va Sitora 24 ta pishiriqni 3 :5 nisbatda bo‘Ushib oldi.\nJamila 9 ta, Sitora esa 15 ta pishiriq oldi.\nQ Lobar opa 12 ta olmani 2 :1 nisbatda ikkita xaltaga soldi. Har bir xaltada nechta \nolma bor?\nl-xalta\n2-xalta\nJami 3 ta bo'lak berilgan.\n3 bo‘lak = 12 \nlbo‘lak = 12v3\n= 4\n12 ta\n2 bo'lak = 2x4 \n= 8\nBirinchi xaltada 8 ta, ikkinchi xaltada 4 ta olma bor.\nrifl"
+    },
+    {
+      "page": 163,
+      "chars": 510,
+      "text": "i Aziz va Rahim 50 000 so‘m pulni bo‘lib oldi. Aziz olgan pulning Rahim olgan puiga\nnisbati 2 : 3. Rahim qancha pul olgan?\n50 000so‘m\n5 bo‘lak = 50 000 so‘m\n= 10 000 so‘m\n1 bo‘lak = 50 000 = 5\nMuhokama qiling.\nQuyidagi jadvalda 12 000 so‘m Hamida va Salima o‘rtasida qanday nisbatda bo‘lib \nolingani ko'rsatilgan. Nisbatlarasosida qizlar olgan pul miqdorini toping.\nJami pul\nHamidaning puli: Salimaning puli\nHamidaning \npuli\nSalimaning \npuli\n12 000 so‘m\n1:2\n12 000 so‘m\n3:2\n12 000 so‘m\n5:3\n^ V' Ц r m т' \nц R ^"
+    },
+    {
+      "page": 164,
+      "chars": 563,
+      "text": "Q a) 10 000 so‘mni 3: 7 nisbatda Jasur va Botir o'rtasida boding. Har bir bola \noladigan pul miqdorini toping.\n10 000 so‘m\nb) 600 ml apelsin sharbatini 8:4 nisbatda boding va har birining hajmini toping.\n600 ml\nQ 5-sinfda 90 nafar o‘quvchi bodib, o'g'il bolalar sonining qiz bolatar soniga nisbati 3 :7.\na) \nO'gdl bolalar soni nechta?\nb) \nQiz bolalar soni nechta?\nQ Do'konda jami 156 ta sutli va shokoladli pechenye bor.\nSutli pechenyelar sonining shokoladli pechenyelar soniga nisbati 8 : 5.\nDo'konda nechta sutli pechenye bor?\nMashq daftariga o'ting 181-182\n*Л^"
+    },
+    {
+      "page": 165,
+      "chars": 692,
+      "text": "Ikkita miqdorning nisbatiga doir matnli \nmasalalar\nQarang va o‘rganing\nQ Katakdagi tovuq va o‘rdaklar soni 40 ta. Ulardan 16 tasi - o'rdak.\na) \nTovuqlarsoni nechta?\nb) \nTovuqlar sonining o‘rdaklar soniga nisbatini toping.\nNisbatni qisqarmas shaklda yozing.\nQ 12ta ko'kva 18 ta qizil qalam bor.\na) \nKo‘k qalamlar sonining qizil qalamlar soniga nisbatini toping.\nb) \nQizil qalamlar soniningjami qalamlar soniga nisbatini toping.\na)\nKo‘k qalamlar\nQizil qalamlar\nsoni\nsoni\n= \n12\n: \n18\n= \n2\n: \n3\nKo‘k qalamlarsonining qizil qalamlar soniga nisbati 2:3.\nb) \nQizil qalamlar . Jami qalamlar \nsoni ' soni\n= \n18 \n: \n30\n= \n3 \n: \n5\nQizil qalamlar soniningjami qalamlar soniga nisbati 3:5.\n:Ra V \nw MUt Wl"
+    },
+    {
+      "page": 166,
+      "chars": 542,
+      "text": "Q Maktab faollar zalida bir qancha bola bor. Zaldagi o‘g‘il bolalar soni qiz bolalar \nsonidan 16 nafarga ko‘p va ularning o‘zaro nisbati 5:3. Faollar zalida necha nafar qiz \nbola bor?\n2 bo‘lak = 16\nlbo‘lak = 16-^2\n= 8\n3 bo'lak = 3 x 8\n= 24\nMaktab faollar zalida 24 nafar qiz bola bor.\nQ Sarvar va Farhod 21000 so‘mni 2:5 nisbatda bo‘lib oldi. Sarvar Farhoddan qancha\nkam pul olgan?\nSarvar\n?\nFarhod\n21000 so‘m\n7 bo‘lak = 21 OOOso'm\nlbo‘lak = 21000 v 7\n= 3000 so‘m\n3 bo‘lak = 3 x 3000\n= 9000 so‘m\nSarvar Farhoddan 9000 so‘m kam olgan.\nгл V \nУл^"
+    },
+    {
+      "page": 167,
+      "chars": 741,
+      "text": "Uch nafar bola ota-onasi bilan konsertga bordi. Kattalar chiptasi narxining bolalar \nchiptasi narxiga nisbati 5:3. Ota barcha chiptalar uchun 76 000 so‘m to‘lagan bo‘Isa, \nkattalar chiptasining narxini toping.\n19 bo‘lak = 76 000so‘m \n4\n1 bo'lak = 76 000 v 19 = 4000 so‘m\n5 bo'lak = 5 x 4000 = 20 000 so‘m\nKattalar chiptasining narxi 20 000 so‘m.\nQ Jamilada Yunusdan to'rt marta ko‘p pul bor. Jamilada Yunusning pulidan 21000 \nso‘m ko‘p pul bor.\na) \nJamiladagi pulningYunusdagi pulga nisbati qanday?\nb) \nUlarning ikkalasida qancha pul bor?\na) \nJamiladagi pul miqdorining Yunusdagi pul miqdoriga nisbati 4:1.\nb) \n3 bo'lak =21 OOOso'm\n1 bo'lak =21 000-3 = 7000 so‘m\n5 bo'lak = 5 x 7000 = 35 000 so'm\nUlarning ikkalasida 35 000 so'm pul bor.\n WW"
+    },
+    {
+      "page": 168,
+      "chars": 1207,
+      "text": "Juftlikda ishlang\nMatnli masalalarni birgalikdayeching.\nQ Guldastada 15 ta atirgul va 12 ta Iola bor. Guldastadagi atirgullar sonining lolalar \nsoniga nisbatini toping va qisqarmas shaklda ifodalang.\nQ 5tsuvga 22sharbatqo'shib, ichimliktayyorlanadi. Shunday ichimliktayyorlash \nuchun 40 £ suvga qancha sharbat qo'shish kerak?\nQ Maktabda 160 nafar o‘g‘il bola bor. Ular sonining qiz bolalar soniga nisbati 2:3.\na) \nQiz bolalar necha nafar?\nb) \nMaktabda necha nafar o'quvchi bor?\nQ Ota yoshining o‘g‘li yoshiga nisbati 7:3.0‘g‘il otasidan 24 yoshga kichik.\nOtaningyoshini toping.\nBajaring va o'\nMatnli masalalarni yeching.\nBayram tadbiridagi o‘g‘il bolalar sonining qiz bolalar soniga nisbati 3:2. Tadbirda \njami 125 nafar bola ishtirok etmoqda. Tadbirdagi qiz bolalar sonini toping.\nQ 15tashar 1:4nisbatda ikkita qutiga solindi. Harbirqutidagisharlarsoninitoping.\nQ MahmudyoshiningAnvaryoshiga nisbati 3:5. Anvar Mahmuddan 14yosh katta. \nMahmud necha yoshda?\nQ Aziz va Rahim tog'asi bergan pulni 4:7 nisbatda bo‘lishib oldi. Rahim Azizdan \n6000 so'm ko'proq pul oldi. Rahim qancha pul olgan?\nQ 42 cm uzunlikdagi tasma 3:4 nisbatda 2 ta bo‘lakka bo'lindi. Tasmaning uzunroq \nqismi uzunligini toping.\nгл V\na^ *"
+    },
+    {
+      "page": 169,
+      "chars": 1177,
+      "text": "ф Sotib olingan har 5 ta ko‘k ruchkaga 2 ta qizil ruchka qo'shib beriladi. Agar 20 ta ko‘k \nruchka sotib olingan bo‘Isa,...\na) \nqizil ruchkalar sonining olingan jami ruchkalar soniga nisbati qanday?\nb) \nnechta qizil ruchka qo'shib berilgan?\nc) \nko'k ruchkalar qizil ruchkalardan nechta ko'p?\nQ Sitora o'zidagi tugmalarning rangini ko'rsatish uchun ustunli diagramma chizdi.\nLekin u ko'ktugmalarsonini ko'rsatuvchi ustunni chizishni unutdi.\na) \nYashil tugmalar sonining qizil tugmalar soniga nisbati qanday?\nb) \nYashiltugmalarsoniningko'ktugmalarsoniga nisbati5:7 bo'lsa, \nSitorada nechta ko'ktugma bor?\nc) \nQiziltugmalarsoniningjami tugmalarsoniga nisbati qanday?\nQ Farruxamaki va turmush o'rtog'i ikki nafarfarzandini hayvonot bog'iga olib bordi. \nHayvonot bog'iga kirish uchun kattalar chiptasi narxining bolalar chiptasi narxiga \nnisbati 2:1.\na) \nFarrux amaki bitta kattalar chiptasi narxiga nechta bolalar chiptasi sotib olishi \nmumkin? Javobingizni tushuntiring.\nb) \nFarrux amaki chiptalar uchun jami 96 000 so'm to'ladi.\nBitta bolalar chiptasining narxi qancha?\nO‘zingizni tekshiring\nMashq daftariga o'ting\n183-188\nMen ikki miqdor nisbatiga doir masalalarni yecha olaman."
+    },
+    {
+      "page": 170,
+      "chars": 527,
+      "text": "Uchta miqdorning nisbati\nQarang va o‘rganing\nQ a) Quyida 4 ta ko'k, 6 ta qizil va 12 ta yashil qisqich berilgan.\nKo'k, qizil va yashil qisqichlar sonining nisbati 4:6:12.\nb) 4,6 va 12 sonlarining umumiy bo'luvchisi - 2. \nQisqichlarni 2 tadan qilib teng guruhlarga bo'ling.\n2:3:6 nisbatdagi ko'k, qizil va yashil qisqichlar guruhi paydo bo'ldi.\n4 : 6 : 12\nt2\n*2\n+ 2\n= 2:3:6\n4:6:12=2:3:6 \nи\nHWwili\n4:6:12=2:3:6\nDemak, 4:6:12 va 2:3:6 teng kuchli nisbatlardir.\n2:3:6 nisbat 4:6:12 nisbatning qisqarmas shakli bo'ladi.\n V лЖ\ni»' aW"
+    },
+    {
+      "page": 171,
+      "chars": 357,
+      "text": "15:24:18 nisbatni qisqarmas shaklda ifodalang.\n15 : 24 : 18\n= 5:8:6\n5:8:6 nisbat 15:24:18 nisbatning qisqarmas shakli bo‘ladi.\nQuyidagi teng kuchli nisbatlardagi noma’lum hadni toping.\na) 2:4:5 = 8: ? :20\nb) 7:3:4= ? : ? :28\n?Д\n2:4:5\n= 8 : 16 : 20\n= 49 : 21 : 28\n2:4:5=8:16:20\n7:3:4 = 49 : 21:28\nc) ? :5: ? =24:20:32\n= 24 : 20 : 32\n6:5:8 = 24:20 : 32\n^ Hl W"
+    },
+    {
+      "page": 172,
+      "chars": 551,
+      "text": "Bajaring va o'rganing\nQ Nisbatlarni qisqarmas shaklda ifodalang.\na) \n4: 6:30 \nb) \n10: 25:40\nc) \n28:16:32 \nd) \n12:36:18\n^ Tushirib qoldirilgan sonlarni yozing.\na) \n5:3:4\nb)\n8\n: 2\n: 3\n= \n: 18 : 24\n-\n: 12\nc) \n: \n: 7\nd)\n: 35\n= 12 : 20 : 28\n= 6\n: 5\n: 2\ne) 8 : 9 : 15 = \n:\n: 30 \nf)\n: 3 = 30 : 20 : 15\ng) 4 : 2 : 3 = 32 :\nh)\n8 :\n= 24 : 27 : 33\nMashq daftariga o'ting 189-192\nO‘zingizni tekshiring\na) \nMen 3 ta miqdorning teng kuchli nisbatlaridagi noma’lum hadni topishni bilaman.\nb) \nMen 3 ta miqdor nisbatini qisqarmas shaklda ifodalashni bilaman.\n• aV\nVa?"
+    },
+    {
+      "page": 173,
+      "chars": 798,
+      "text": "Uchta miqdorning nisbatiga doir matnli masalalar\nQarang va o‘rganing\nSayyora xola o‘g‘liningtug‘ilgan kuni uchun 48 ta xonim, 16 ta somsa va 36 ta manti \ntayyorladi. Xonimlarsoniningsomsalarva mantilarsoniga nisbati qanday?\nXonimlarsoni : Somsalarsoni : Mantilarsoni\n48\n12\n16 \n: \n36\n4 \n: \n9\nXonimlarsoniningsomsalarva mantilarsoniga nisbati 12:4:9.\nQ Arqon 3:2:5 nisbatda uchta A, В va C bo'laklarga bo‘lindi. Eng qisqa bo‘lakning \nuzunligi 14 m ga teng.\na) \nEng uzun bo'lakning uzunligini toping.\nb) \nEng uzun va eng qisqa bo'laklar bir-biridan qanchaga farq qiladi?\nb)\nEng uzun arqon bo'lagi 35 m.\n2bo‘lak = 14m\n1 bo'lak = 14 4- 2 \n= 7 m\n5bo‘lak = 5x7 \n= 35 m\n1-usul\n2-usul\n35 - 14 = 21\n5-2 =3\n3bo‘lak = 3x7\n= 21m\nEng uzun va eng qisqa bo'laklar bir-biridan 21 m ga farq qiladi.\nЖ Va\nrar нам\nV «Н"
+    },
+    {
+      "page": 174,
+      "chars": 757,
+      "text": "Q Aziza, Bahora va Komila jami pulni 5:4:2 nisbatda bo'lib olishdi. Aziza Komiladan \n81000 so‘m ko‘proq pul olgan bo'lsa, Bahora qancha pul olgan?\n3 bo'lak = 81 000 so‘m\n1 bo'lak = 81000-3\n= 27 OOOso'm\n4 bo'lak =4x27\n= 108 OOOso'm\nBahora 108 so'm olgan.\nQ Azizning 12 ta shari bor. Rahimning shariari Aziznikidan 8 ta ko'p, \nRustamnikidan esa 6 ta kam.\na) \nRustamning nechta shari bor?\nb) \nAzizdagi sharlarning Rahim va Rustamning sharlariga nisbatini toping. \nNisbatni qisqarmas shaklda ifodalang.\na) \n12 + 8 + 6 = 26\nRustamda 26 ta shar bor.\nb) \n12 + 8 = 20\nRahimning 20 ta shari bor.\nAzizning : Rahimning : Rustamning \nshariari shariari shariari \n= \n12 \n: \n20 \n: \n26\n= \n6 \n: \n10 \n: \n13\nAzizdagi sharlarning Rahim va Rustamning sharlariga nisbati 6:10:13."
+    },
+    {
+      "page": 175,
+      "chars": 487,
+      "text": "Q Jamila, Sitora va Halimada jami 36 000 so‘m pul bor. Halima 9000 so‘m pul sarfladi. \nJamila sarflagan pullarning Sitora va Halima sarflagan pullarga nisbati 2:3:6 ga \nteng. Shundan keyin uchta qizda birxil miqdorda pul qoldi.\na) \nUlar jami qancha pul sarflagan? \nb) Ularda jami qancha pul qoldi?\na) 6bo‘lak = 9000so‘m\n1 bo‘ la к = 9000 ^6 = 1500 so‘m\n11 bo‘ la к = 11 x 1500 = 16 500 so‘m\nUlar jami 16 500 so‘m sarflagan.\nb) \n36 000-16 500 = 19 500 so‘m\nUlarda jami 19 500 so‘m qolgan."
+    },
+    {
+      "page": 176,
+      "chars": 1260,
+      "text": "Bajaring va o'rganing\nMatnli masalalarni yeching.\ng Q Uchta savatdagi mevalar massasining nisbati 6:5:4 ga teng. Savatlardagi jami \nmevalarning massasi 75 kg bo'lsa, eng og‘ir savatda qancha meva bor?\nQ Kinoteatrda 54 nafar katta yoshii kishi bo‘lib, ularning zaldagi o‘g‘il va qiz bolalar \nsoniga nisbati 3:4:6. Qiz bolalar soni o‘g‘il bolalar sonidan necha nafar ko‘p?\nQ Arqon 5:2:9 nisbatda uchta bo‘ lakka bo'lingan. Eng qisqa bo‘ la к uzunligi 18 cm \nbo'lsa, arqonning asl uzunligini toping.\nQ Uchburchakning tomonlari nisbati 5:4:7 ga teng. Uchburchakning eng uzun tomoni \nuzunligi 77 cm bo'lsa, uning eng qisqa tomoni uzunligini toping.\nQ Ali, Bahrom va Sarvarning stikerlari soni 4:6:3 nisbatda. Sarvarda 15 ta stiker bo'lsa, \nularda jami nechta stiker bor?\nQ Azizda 80 so'm, Rahimda undan 50 so'm ko'p pul bor. Jasurda Rahimdan 100 so'm \nko'p pul bo'lsa, Aziz, Rahim va Jasurdagi pullarning nisbatini toping.\nQ Rasmda uchta bo'lakka bo'lingan kvadrat ko'rsatilgan. X qism yuzining Y qism \nyuziga nisbati 4:1.\na) \nX qism yuzining Z qism yuziga nisbati qanday? Tushuntiring.\nb) \nAgarYqismningyuzi 10 cm2 ga teng bo'lsa, kvadrat yuzini toping.\n0‘zingizni tekshiring\nMashq daftariga o'ting 193-200\nMen uchta miqdor nisbatiga doir masalalarni yecha olaman."
+    },
+    {
+      "page": 177,
+      "chars": 281,
+      "text": "^^ttBtb^i^^\nO‘ylab ko'ring\nSohibda o'zbek va ingliz tilidagi kitoblar bor. Ingliz tilidagi kitoblar sonining \no‘zbek tilidagi kitoblar soniga nisbati 2:5. O'zbek tilidagi kitoblar \ningliz tilidagi kitoblardan 15 ta ko'p bo'lsa, Sohibda jami nechta kitob bor?\nMashq daftariga o'ting"
+    },
+    {
+      "page": 178,
+      "chars": 754,
+      "text": "0‘quv nashri\nErik Chan Chun Ming\nAHA! MATEMATIKA \n5-sinf \nI qism\nUmumiy o'rta ta’lim maktablari uchun darslik\n“Novda Edutainment” \nToshkent-2024\nMuharrir:\nBadiiy muharrir:\nMusahhih:\nRassomlar:\nXurshid Ibrohimov\nMixail Zaimbetov\nOrifjon Madvaliyev\nRa'no Ismailova, Anton Pan, Tursun Daminov, \nVladimir Frolov, Sevilina Mamedova\nKompyuterda sahifalovchi: Rustamir Mirakov\nNashriyot litsenziyasi Al №158.\n26.07.2024-yilda original-maketdan bosishga ruxsat etildi. \nBichimi 60x90 1/8. Kegli 14 n/shponli. “Source Sans 3” garniturasi.\nOfset bosma usulida bosildi.\nMashinada yengil bo'rlangan (Machine Finished Coated) 80 g/m2 qog'oz. \nShartli b.t. 22,85. Hisob-nashriyot t. 13,08.\nAdadi 635 186 nusxa. Buyurtma raqami 24-313.\n“O'zbekiston\" NMIUda chop etildi."
+    },
+    {
+      "page": 179,
+      "chars": 948,
+      "text": "Darslik holati haqida ma’lumot\n№\n0‘quvchining \nF.I.O\nO'quv \nyili\nDarslikning \nolingan vaqtdagi \nholati\nSinf rahbarining \nimzosi\nDarslikning \nqaytarib berilgan \nvaqtdagi holati\nSinf rahbarining \nimzosi\n1\n2\n3\n4\n5\n6\n1\nDarslikni olish va o‘quv yili oxirida uni qaytarishda yuqoridagi jadval \nsinf rahbari tomonidan quyidagi mezonlarga muvofiq to'ldiriladi\nYangi\nDarslikning holati a'lo darajada.\nYaxshi\nMuqovasi butun, kitobning asosiy qismidan uzilmagan. Barcha sahifalar mavjud, butun, \nyirtilmagan, yelimi ko'chmagan.\nQoniqarli\nMuqovasi ezilgan, shikastlangan, kitobning asosiy qismidan qisman ajralgan va \nfoydalanuvchi tomonidan tiklangan. Qayta tikiash ishlari qoniqarli. Yirtilgan sahifalar \nyopishtirilgan, ba’zi sahifalari yirtilgan.\nQoniqarsiz\nMuqovasiga chizilgan, kitobning asosiy qismidan to'liq yoki qisman yirtilib, uzilgan, qoniqarli \ntiklangan. Sahifalari yirtilgan, ba’zi sahifalari yo'q, bo’yalgan, ifloslangan, tikiash mumkin \nemas."
+    },
+    {
+      "page": 180,
+      "chars": 0,
+      "text": ""
+    }
+  ]
+}

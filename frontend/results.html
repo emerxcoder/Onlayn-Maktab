@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natijalarim — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="container" style="padding-top:22px;padding-bottom:56px;">
+    <h1 style="margin:0 0 6px;font-size:1.6rem;">Mening natijalarim</h1>
+    <p style="margin:0 0 20px;color:var(--text-secondary);font-size:0.93rem;">
+      Topshirilgan barcha oraliq va yakuniy nazorat testlari tarixi hamda xatolar tahlili.
+    </p>
+
+    <div id="results-root">
+      <div class="card">Yuklanmoqda...</div>
+    </div>
+  </main>
+
+  <!-- Urinish tahlili modali -->
+  <div class="modal-backdrop" id="attempt-detail-modal">
+    <div class="modal-box" id="attempt-detail-body"></div>
+  </div>
+
+  <script src="/static/js/common.js"></script>
+  <script>
+    const LETTERS = ["A", "B", "C", "D"];
+
+    async function openAttemptModal(attemptId) {
+      const modal = document.getElementById("attempt-detail-modal");
+      const body = document.getElementById("attempt-detail-body");
+      body.innerHTML = `<div style="padding:20px;text-align:center;">Tahlil yuklanmoqda...</div>`;
+      modal.classList.add("open");
+
+      try {
+        const data = await OM.api(`/api/results/${attemptId}`);
+        const a = data.attempt;
+        const questionsHtml = data.review.map((r) => {
+          const opts = r.options.map((opt, idx) => {
+            let cls = "option-label";
+            if (idx === r.correct_index) cls += " correct";
+            else if (r.selected_index === idx && !r.is_correct) cls += " wrong";
+            return `
+              <div class="${cls}" style="cursor:default;padding:9px 12px;">
+                <span><strong>${LETTERS[idx]})</strong> ${OM.escapeHtml(opt)}</span>
+              </div>
+            `;
+          }).join("");
+
+          return `
+            <div class="question-card" style="padding:16px;">
+              <div style="margin-bottom:6px;">
+                <span class="badge ${r.is_correct ? "badge-success" : "badge-danger"}">
+                  ${r.order_index}-savol • ${r.is_correct ? "✓ To‘g‘ri" : "✗ Xato"}
+                </span>
+              </div>
+              <div style="font-weight:700;font-size:0.95rem;">${OM.escapeHtml(r.question_text)}</div>
+              <div>${opts}</div>
+              ${r.explanation ? `<div style="margin-top:8px;font-size:0.86rem;color:var(--text-secondary);"><strong>Izoh:</strong> ${OM.escapeHtml(r.explanation)}</div>` : ""}
+            </div>
+          `;
+        }).join("");
+
+        body.innerHTML = `
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px;">
+            <div>
+              <span class="badge ${a.passed ? "badge-success" : "badge-danger"}">
+                ${a.score_percent}% • ${a.passed ? "O‘tdi" : "O‘tmadi"}
+              </span>
+              <h3 style="margin:6px 0 2px;">${OM.escapeHtml(a.test_title)}</h3>
+              <div style="font-size:0.85rem;color:var(--text-muted);">
+                ${a.grade_number}-sinf «${OM.escapeHtml(a.subject_name)}» • To‘g‘ri: ${a.correct_answers}/${a.total_questions} • Sana: ${OM.escapeHtml(a.created_at)}
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="close-att-modal-btn">Yopish ✕</button>
+          </div>
+          <div>${questionsHtml}</div>
+        `;
+        document.getElementById("close-att-modal-btn").onclick = () => modal.classList.remove("open");
+      } catch (err) {
+        body.innerHTML = `<div class="alert alert-error">${OM.escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    document.getElementById("attempt-detail-modal").addEventListener("click", (e) => {
+      if (e.target.id === "attempt-detail-modal") {
+        e.currentTarget.classList.remove("open");
+      }
+    });
+
+    (async () => {
+      const auth = await OM.requireAuth({ requireOnboarded: true });
+      if (!auth) return;
+      OM.renderNavbar("results", auth.user);
+
+      const root = document.getElementById("results-root");
+      try {
+        const data = await OM.api("/api/results");
+        const s = data.summary;
+
+        const subjBars = data.subject_progress.length > 0
+          ? data.subject_progress.map((sp) => `
+              <div style="margin-bottom:12px;">
+                <div style="display:flex;justify-content:space-between;font-size:0.89rem;font-weight:600;margin-bottom:4px;">
+                  <a href="/subject?id=${sp.id}" style="color:var(--primary);">${OM.escapeHtml(sp.name)}</a>
+                  <span>${sp.completed_lessons}/${sp.total_lessons} dars • Oraliq: ${sp.passed_midterms}/${sp.total_midterms} • <strong>${sp.mastery_percent}%</strong></span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width:${sp.mastery_percent}%;"></div>
+                </div>
+              </div>
+            `).join("")
+          : `<div style="color:var(--text-muted);font-size:0.9rem;">Joriy ${s.current_grade}-sinfda faol fanlar tez orada qo‘shiladi.</div>`;
+
+        const attemptsHtml = data.attempts.length > 0
+          ? data.attempts.map((att) => `
+              <div class="card" style="margin-bottom:12px;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+                <div>
+                  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+                    <span class="badge ${att.test_type === "midterm" ? "badge-midterm" : "badge-final"}">
+                      ${att.test_type === "midterm" ? "Oraliq nazorat" : "Yakuniy nazorat"}
+                    </span>
+                    <span class="badge ${att.passed ? "badge-success" : "badge-danger"}">
+                      ${att.score_percent}% • ${att.passed ? "O‘tdi" : "O‘tmadi"}
+                    </span>
+                    <span style="font-size:0.82rem;color:var(--text-muted);">📅 ${OM.escapeHtml(att.created_at)}</span>
+                  </div>
+                  <div style="font-weight:700;font-size:1rem;">
+                    ${att.grade_number}-sinf «${OM.escapeHtml(att.subject_name)}» — ${OM.escapeHtml(att.test_title)}
+                  </div>
+                  <div style="font-size:0.85rem;color:var(--text-secondary);margin-top:2px;">
+                    To‘g‘ri: <strong>${att.correct_answers}</strong> • Xato: <strong>${att.wrong_answers}</strong> (Jami ${att.total_questions} ta savol) • Vaqt: ${OM.formatDuration(att.time_spent_seconds)}
+                  </div>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm view-attempt-btn" data-id="${att.id}">
+                  Tahlilni ko‘rish
+                </button>
+              </div>
+            `).join("")
+          : `
+            <div class="card" style="text-align:center;padding:32px;color:var(--text-secondary);">
+              Hozircha birorta ham oraliq yoki yakuniy nazorat testi topshirilmagan.
+              <div style="margin-top:14px;">
+                <a href="/dashboard" class="btn btn-primary btn-sm">Darslarga o‘tish</a>
+              </div>
+            </div>
+          `;
+
+        root.innerHTML = `
+          <div class="stats-grid" style="margin-bottom:22px;">
+            <div class="stat-card">
+              <div class="stat-value">${s.total_attempts}</div>
+              <div class="stat-label">Topshirilgan testlar</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value" style="color:var(--success-dark);">${s.passed_attempts}</div>
+              <div class="stat-label">Muvaffaqiyatli o‘tilgan</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value" style="color:var(--primary);">${s.average_score_percent}%</div>
+              <div class="stat-label">O‘rtacha test natijasi</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">${s.grade_overall_percent}%</div>
+              <div class="stat-label">${s.current_grade}-sinf umumiy o‘zlashtirish</div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-bottom:24px;">
+            <h2 style="margin:0 0 14px;font-size:1.12rem;">${s.current_grade}-sinf faol fanlari o‘zlashtirilishi</h2>
+            ${subjBars}
+          </div>
+
+          <h2 style="margin:0 0 12px;font-size:1.18rem;">Topshirilgan nazoratlar tarixi</h2>
+          <div>${attemptsHtml}</div>
+        `;
+
+        document.querySelectorAll(".view-attempt-btn").forEach((btn) => {
+          btn.addEventListener("click", () => openAttemptModal(Number(btn.getAttribute("data-id"))));
+        });
+      } catch (err) {
+        root.innerHTML = `<div class="alert alert-error">${OM.escapeHtml(err.message)}</div>`;
+      }
+    })();
+  </script>
+</body>
+</html>

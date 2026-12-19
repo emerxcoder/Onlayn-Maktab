@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fan dasturi — Online Maktab</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="container" style="padding-top:20px;padding-bottom:48px;">
+    <div style="margin-bottom:14px;">
+      <a href="/dashboard" class="btn btn-outline btn-sm" id="back-to-dash-link">← Kabinetga qaytish</a>
+    </div>
+
+    <div id="subject-root">
+      <div class="card">Yuklanmoqda...</div>
+    </div>
+  </main>
+
+  <script src="/static/js/common.js"></script>
+  <script>
+    (async () => {
+      const auth = await OM.requireAuth({ requireOnboarded: true });
+      if (!auth) return;
+      OM.renderNavbar("dashboard", auth.user);
+
+      const params = new URLSearchParams(window.location.search);
+      const subjectId = Number(params.get("id"));
+      const root = document.getElementById("subject-root");
+
+      if (!subjectId) {
+        root.innerHTML = `<div class="alert alert-error">Fan identifikatori ko‘rsatilmadi.</div>`;
+        return;
+      }
+
+      try {
+        const data = await OM.api(`/api/subjects/${subjectId}`);
+        const s = data.subject;
+        document.title = `${s.grade_number}-sinf ${s.name} — Online Maktab`;
+        document.getElementById("back-to-dash-link").href = `/dashboard?grade=${s.grade_number}`;
+
+        if (data.is_coming_soon) {
+          root.innerHTML = `
+            <div class="card" style="text-align:center;padding:36px 24px;">
+              <div style="width:60px;height:60px;border-radius:16px;background:#f1f5f9;color:#475569;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;">
+                ${OM.iconSvg("lock")}
+              </div>
+              <div><span class="badge badge-neutral">Tez orada</span></div>
+              <h1 style="margin:10px 0 8px;font-size:1.5rem;">${s.grade_number}-sinf — «${OM.escapeHtml(s.name)}»</h1>
+              <p style="max-width:520px;margin:0 auto 20px;color:var(--text-secondary);">
+                ${OM.escapeHtml(data.coming_soon_message)}
+              </p>
+              <a href="/dashboard?grade=${s.grade_number}" class="btn btn-primary">Kabinetga qaytish</a>
+            </div>
+          `;
+          return;
+        }
+
+        let chaptersHtml = data.chapters.map((ch) => {
+          const lessonsHtml = ch.lessons.map((ls) => {
+            let statusBadge = `<span class="badge badge-neutral">Boshlanmagan</span>`;
+            if (ls.is_completed) {
+              statusBadge = `<span class="badge badge-success">✓ Tugatilgan (${ls.quiz_score_percent}%)</span>`;
+            } else if (ls.is_read) {
+              statusBadge = `<span class="badge badge-primary">O‘qilgan • Savollar qoldi</span>`;
+            }
+            return `
+              <a href="/lesson?id=${ls.id}" class="lesson-row">
+                <div>
+                  <div style="font-weight:700;font-size:0.98rem;">
+                    ${ch.order_index}.${ls.order_index}-dars. ${OM.escapeHtml(ls.title)}
+                  </div>
+                  <div style="font-size:0.84rem;color:var(--text-muted);margin-top:2px;">
+                    ${ls.book_page ? `📖 ${OM.escapeHtml(ls.book_page)} • ` : ""}⏱ ~${ls.estimated_minutes} daqiqa
+                    ${ls.summary ? ` • ${OM.escapeHtml(ls.summary)}` : ""}
+                  </div>
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+                  ${statusBadge}
+                  <span style="color:var(--primary);font-weight:700;">→</span>
+                </div>
+              </a>
+            `;
+          }).join("");
+
+          let midtermHtml = "";
+          if (ch.midterm_test) {
+            const mt = ch.midterm_test;
+            const mtStatus = mt.is_passed
+              ? `<span class="badge badge-success">✓ Topshirilgan (Eng yaxshi: ${mt.best_score}%)</span>`
+              : (mt.best_score !== null
+                  ? `<span class="badge badge-danger">O‘tilmagan (${mt.best_score}% / kamida ${mt.passing_percent}%)</span>`
+                  : `<span class="badge badge-midterm">Oraliq nazorat • ${mt.duration_minutes} daqiqa</span>`);
+
+            const mtAction = mt.unlocked
+              ? `<a href="/test?id=${mt.id}" class="btn btn-midterm btn-sm">${mt.is_passed ? "Qayta ishlash" : "Oraliq testni boshlash"}</a>`
+              : `<button type="button" class="btn btn-outline btn-sm" disabled>🔒 Qulflangan</button>`;
+
+            midtermHtml = `
+              <div class="midterm-box">
+                <div>
+                  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+                    <strong style="color:#92400e;">📝 ${OM.escapeHtml(mt.title)}</strong>
+                    ${mtStatus}
+                  </div>
+                  <div style="font-size:0.85rem;color:#78350f;">
+                    ${mt.question_count} ta savol • ⏱ ${mt.duration_minutes} daqiqa • O‘tish bali: ${mt.passing_percent}%
+                    ${!mt.unlocked ? `<br><strong>Shart:</strong> ${OM.escapeHtml(mt.lock_reason)}` : ""}
+                  </div>
+                </div>
+                <div>${mtAction}</div>
+              </div>
+            `;
+          }
+
+          return `
+            <div class="chapter-card">
+              <div class="chapter-head">
+                <div>
+                  <div style="font-size:0.78rem;font-weight:700;color:var(--primary);text-transform:uppercase;">
+                    ${ch.order_index}-bob ${ch.page_range ? `• ${OM.escapeHtml(ch.page_range)}` : ""}
+                  </div>
+                  <h2 style="margin:2px 0 0;font-size:1.14rem;">${OM.escapeHtml(ch.title)}</h2>
+                  ${ch.description ? `<div style="font-size:0.86rem;color:var(--text-secondary);margin-top:3px;">${OM.escapeHtml(ch.description)}</div>` : ""}
+                </div>
+                <span class="badge ${ch.completed_lessons >= ch.total_lessons && ch.total_lessons > 0 ? "badge-success" : "badge-primary"}">
+                  ${ch.completed_lessons} / ${ch.total_lessons} dars
+                </span>
+              </div>
+              <div>${lessonsHtml}</div>
+              ${midtermHtml}
+            </div>
+          `;
+        }).join("");
+
+        let finalHtml = "";
+        if (data.final_test) {
+          const ft = data.final_test;
+          const ftBadge = ft.is_passed
+            ? `<span class="badge badge-success">✓ Muvaffaqiyatli topshirilgan (${ft.best_score}%)</span>`
+            : `<span class="badge badge-final">Yakuniy imtihon • ${ft.duration_minutes} daqiqa</span>`;
+          const ftBtn = ft.unlocked
+            ? `<a href="/test?id=${ft.id}" class="btn btn-final">${ft.is_passed ? "Qayta topshirish" : "Yakuniy nazoratni boshlash"}</a>`
+            : `<button type="button" class="btn btn-outline" disabled>🔒 Qulflangan</button>`;
+
+          finalHtml = `
+            <div class="final-box">
+              <div style="max-width:680px;">
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+                  <h3 style="margin:0;font-size:1.2rem;color:#4c1d95;">🎓 ${OM.escapeHtml(ft.title)}</h3>
+                  ${ftBadge}
+                </div>
+                <p style="margin:0 0 6px;font-size:0.91rem;color:#5b21b6;">
+                  ${ft.question_count} ta umumlashtiruvchi savol • ⏱ ${ft.duration_minutes} daqiqa • O‘tish bali: ${ft.passing_percent}% (25% o‘zlashtirish ulushi)
+                </p>
+                ${!ft.unlocked ? `<div style="font-size:0.86rem;color:#6d28d9;font-weight:600;">🔒 ${OM.escapeHtml(ft.lock_reason)}</div>` : ""}
+              </div>
+              <div>${ftBtn}</div>
+            </div>
+          `;
+        }
+
+        root.innerHTML = `
+          <div class="card" style="margin-bottom:22px;padding:24px;">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+              <div style="flex:1;min-width:260px;">
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap;">
+                  <span class="badge badge-primary">${s.grade_number}-sinf</span>
+                  <span class="badge badge-success">Faol darslik</span>
+                  ${s.pdf_source ? `<a href="/api/subjects/${s.id}/pdf" target="_blank" class="badge badge-neutral" style="cursor:pointer;">📄 Asl PDF darslikni ko‘rish ↗</a>` : ""}
+                </div>
+                <h1 style="margin:0 0 8px;font-size:1.65rem;">${OM.escapeHtml(s.name)}</h1>
+                <p style="margin:0 0 16px;color:var(--text-secondary);font-size:0.95rem;">
+                  ${OM.escapeHtml(s.description)}
+                </p>
+
+                <div class="stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));">
+                  <div style="background:#f8fafc;padding:12px;border-radius:10px;border:1px solid var(--border-light);">
+                    <div style="font-size:0.78rem;color:var(--text-muted);font-weight:700;">MAVZULAR (50%)</div>
+                    <div style="font-size:1.1rem;font-weight:800;margin-top:2px;">
+                      ${s.completed_lessons}/${s.total_lessons} dars • ${s.lesson_share_percent}%
+                    </div>
+                  </div>
+                  <div style="background:var(--midterm-soft);padding:12px;border-radius:10px;border:1px solid var(--midterm-border);">
+                    <div style="font-size:0.78rem;color:var(--midterm);font-weight:700;">ORALIQ NAZORAT (25%)</div>
+                    <div style="font-size:1.1rem;font-weight:800;margin-top:2px;">
+                      ${s.passed_midterms}/${s.total_midterms} bob • ${s.midterm_share_percent}%
+                    </div>
+                  </div>
+                  <div style="background:var(--final-soft);padding:12px;border-radius:10px;border:1px solid var(--final-border);">
+                    <div style="font-size:0.78rem;color:var(--final);font-weight:700;">YAKUNIY NAZORAT (25%)</div>
+                    <div style="font-size:1.1rem;font-weight:800;margin-top:2px;">
+                      ${s.final_passed ? "Topshirildi" : (s.final_unlocked ? "Ochiq" : "Qulflangan")} • ${s.final_share_percent}%
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-direction:column;align-items:center;gap:8px;min-width:140px;">
+                ${OM.renderCircleProgress(s.mastery_percent, false)}
+                <div style="width:100%;" class="progress-track">
+                  <div class="progress-fill" style="width:${s.mastery_percent}%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          ${chaptersHtml}
+          ${finalHtml}
+        `;
+      } catch (err) {
+        root.innerHTML = `<div class="alert alert-error">${OM.escapeHtml(err.message)}</div>`;
+      }
+    })();
+  </script>
+</body>
+</html>
